@@ -69,6 +69,9 @@ exclude = [
   "kompas\\.com",
   "nacsa\\.gov\\.my",
   "daisan\\.vn",
+  # thevibes.com answers automated checkers with 403 Forbidden; the article opens normally in a browser
+  # (checked by hand, 29 November 2026)
+  '^https://www\\.thevibes\\.com/',
   # Time out for automated requests (checked on the GitHub Actions runs of
   # PR #12, 23 Nov 2026, and from here); the rows were verified against
   # these sources when added, so this is a checker limit, not a dead link.
