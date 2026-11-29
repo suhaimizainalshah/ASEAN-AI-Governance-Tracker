@@ -26,6 +26,11 @@ exclude = [
   # Serves error pages to automated requests.
   "calendly\\.com",
   # Bot protection: 403 even with a browser user-agent (checked 23 Nov 2026).
+    # Your other sites on aibenar.dev: real pages, but not part of this repository's local copy
+  '^file://.*/site/?$',
+  '^file://.*/site/(MENAT-AI-Governance-Tracker|EU-AI-Governance-Tracker|ASEAN-AI-Governance-Atlas|AI-Benar-Advisory|blog|sitemap|AI-Jawab|Square-Mile|Phygital-Wellness|little-light-lit|if-leaves-weave|brain-boost-timer)(/|$)',
+  # GitHub often refuses automated checkers (429 or 503); links to your own repositories are safe to skip
+  '^https://github\.com/suhaimizainalshah/',
   "archive\\.opengovasia\\.com",
   "businessmirror\\.com\\.ph",
   "engagemedia\\.org",
