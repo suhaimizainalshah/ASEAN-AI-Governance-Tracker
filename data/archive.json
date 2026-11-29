@@ -1,19 +1,73 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-11-26",
- "sources": 346,
- "archived": 84,
+ "updated": "2026-11-29",
+ "sources": 347,
+ "archived": 183,
  "links": {
+  "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
+   "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
+   "timestamp": "20260508142109",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "http://www.multilaw.com/Multilaw/Data_Protection_Laws_Guide/DataProtection_Guide_Laos.aspx": {
+   "snapshot": "https://web.archive.org/web/20260903101810/http://www.multilaw.com/Multilaw/Data_Protection_Laws_Guide/DataProtection_Guide_Laos.aspx",
+   "timestamp": "20260903101810",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "http://www.usasean.org/article/brunei-releases-voluntary-ai-guidelines-enhance-responsibility-and-trust": {
+   "snapshot": "https://web.archive.org/web/20260517172701/http://www.usasean.org/article/brunei-releases-voluntary-ai-guidelines-enhance-responsibility-and-trust",
+   "timestamp": "20260517172701",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "http://www.usasean.org/article/recent-developments-myanmars-cybersecurity-and-citizens-privacy-law": {
+   "snapshot": "https://web.archive.org/web/20260516022605/http://www.usasean.org/article/recent-developments-myanmars-cybersecurity-and-citizens-privacy-law",
+   "timestamp": "20260516022605",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://78460737.flowpaper.com/AITIGuideonAIGovernanceandEthicsforBruneiDarussalam/#page=1": {
+   "snapshot": "https://web.archive.org/web/20261017043724/https://78460737.flowpaper.com/AITIGuideonAIGovernanceandEthicsforBruneiDarussalam/#page=1",
+   "timestamp": "20261017043724",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018": {
    "snapshot": "https://web.archive.org/web/20261008081932/https://abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018",
    "timestamp": "20261008081932",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://aipolicytracker.org/policies/malaysia-national-artificial-intelligence-roadmap-2021-2025": {
+   "snapshot": "https://web.archive.org/web/20261129112903/https://aipolicytracker.org/policies/malaysia-national-artificial-intelligence-roadmap-2021-2025",
+   "timestamp": "20261129112903",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://airiskwire.com/cases/LR-2026-0773": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://akp.gov.kh/post/detail/366953": {
+   "snapshot": "https://web.archive.org/web/20260419013216/https://akp.gov.kh/post/detail/366953",
+   "timestamp": "20260419013216",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://archive.opengovasia.com/2025/05/22/the-philippines-president-approves-comprehensive-ai-roadmap/": {
+   "snapshot": "https://web.archive.org/web/20251206103926/https://archive.opengovasia.com/2025/05/22/the-philippines-president-approves-comprehensive-ai-roadmap/",
+   "timestamp": "20251206103926",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://asean.org/book/asean-responsible-ai-roadmap-2025-2030/": {
+   "snapshot": "https://web.archive.org/web/20260113083906/https://asean.org/book/asean-responsible-ai-roadmap-2025-2030/",
+   "timestamp": "20260113083906",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
   },
   "https://asean.org/wp-content/uploads/2024/07/ASEAN-for-Business-Bulletin-Special-Edition.pdf": {
    "snapshot": "https://web.archive.org/web/20260630183412/https://asean.org/wp-content/uploads/2024/07/ASEAN-for-Business-Bulletin-Special-Edition.pdf",
@@ -21,15 +75,45 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://asean.org/wp-content/uploads/2025/10/11.-Declaration-on-the-Establishment-of-an-ASEAN-AI-Safe.pdf": {
+   "snapshot": "https://web.archive.org/web/20260722133019/https://asean.org/wp-content/uploads/2025/10/11.-Declaration-on-the-Establishment-of-an-ASEAN-AI-Safe.pdf",
+   "timestamp": "20260722133019",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://asiadaily.org/news/19102/": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://asianews.network/?p=235388": {
+   "snapshot": "https://web.archive.org/web/20261129111242/https://asianews.network/ai-rules-pushed-to-2026-as-indonesian-government-charts-next-move/",
+   "timestamp": "20261129111242",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://asianewstoday.com/akps-denies-authenticity-of-viral-video-of-director-general-supporting-aid-distribution/": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Acts%20Supplement/26acts21.pdf": {
+   "snapshot": "https://web.archive.org/web/20261015075253/https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Acts%20Supplement/26acts21.pdf",
+   "timestamp": "20261015075253",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://aws2.campaignasia.com/article/philippines-follows-indonesia-malaysia-to-ban-grok-over-ai-deepfakes/507070": {
+   "snapshot": "https://web.archive.org/web/20260223150149/https://aws2.campaignasia.com/article/philippines-follows-indonesia-malaysia-to-ban-grok-over-ai-deepfakes/507070",
+   "timestamp": "20260223150149",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://b-company.jp/?p=25713": {
+   "snapshot": "https://web.archive.org/web/20261129111702/https://b-company.jp/vietnams-ai-law-a-review-of-the-current-regulatory-framework-in-2026/",
+   "timestamp": "20261129111702",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://blackbird.ai/blog/deepfakes-softfakes-social-media-indonesian-presidential-election/": {
    "snapshot": "https://web.archive.org/web/20251208132619/https://blackbird.ai/blog/deepfakes-softfakes-social-media-indonesian-presidential-election/",
@@ -37,15 +121,45 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://britchamvn.com/wp-content/uploads/2026/01/260102-Legal-Update-on-Decree-356-Dec2025-Detailing-PDPL-Final-Jan-2026-1.pdf": {
+   "snapshot": "https://web.archive.org/web/20260610132841/https://britchamvn.com/wp-content/uploads/2026/01/260102-Legal-Update-on-Decree-356-Dec2025-Detailing-PDPL-Final-Jan-2026-1.pdf",
+   "timestamp": "20260610132841",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://bworldonline.com/opinion/2026/10/13/786676/a-privacy-caution-on-ai-generated-images/": {
+   "snapshot": "https://web.archive.org/web/20261016050331/https://bworldonline.com/opinion/2026/10/13/786676/a-privacy-caution-on-ai-generated-images/",
+   "timestamp": "20261016050331",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://cafebiz.vn/bat-dau-so-nguyen-tien-dat-sn-2004-trong-chuyen-an-dac-biet-lien-quan-1000-tai-khoan-ngan-hang-176260626145803904.chn": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://cambodiacounsel.com/data-privacy/": {
+   "snapshot": "https://web.archive.org/web/20250722063254/https://cambodiacounsel.com/data-privacy/",
+   "timestamp": "20250722063254",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://congthuong.vn/ai-va-chuyen-doi-so-ngan-hang-truoc-nhung-rui-ro-phi-truyen-thong-ky-i-khi-ke-gian-biet-dung-ai-479152.html": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/": {
+   "snapshot": "https://web.archive.org/web/20260311195103/https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/",
+   "timestamp": "20260311195103",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://csb.gov.bn/cybersecurity-act-chapter-272": {
+   "snapshot": "https://web.archive.org/web/20250509065525/https://csb.gov.bn/cybersecurity-act-chapter-272",
+   "timestamp": "20250509065525",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
   },
   "https://cw-prod-gblgws-a-cm.cushwake.com/en/singapore/news/2026/08/apac-dc-h1-2026": {
    "checked": "2026-11-26",
@@ -57,6 +171,30 @@
    "timestamp": "20260507094016",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://dig.watch/resource/laos-law-on-electronic-data-protection-no-25-na": {
+   "snapshot": "https://web.archive.org/web/20260421143756/https://dig.watch/resource/laos-law-on-electronic-data-protection-no-25-na",
+   "timestamp": "20260421143756",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://dig.watch/resource/myanmars-cyber-security-policy-2023": {
+   "snapshot": "https://web.archive.org/web/20260618172208/https://dig.watch/resource/myanmars-cyber-security-policy-2023",
+   "timestamp": "20260618172208",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://dig.watch/updates/malaysia-online-safety-codes": {
+   "snapshot": "https://web.archive.org/web/20260703090415/https://dig.watch/updates/malaysia-online-safety-codes",
+   "timestamp": "20260703090415",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://digitalpolicyalert.org/change/10322-mosti-national-artificial-intelligence-roadmap-2021-2025": {
+   "snapshot": "https://web.archive.org/web/20261129112831/https://digitalpolicyalert.org/change/10322-mosti-national-artificial-intelligence-roadmap-2021-2025",
+   "timestamp": "20261129112831",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://digitalpolicyalert.org/change/10876-elections-integrity-of-online-advertising-amendment-bill-no-292024": {
    "snapshot": "https://web.archive.org/web/20260608090247/https://digitalpolicyalert.org/change/10876-elections-integrity-of-online-advertising-amendment-bill-no-292024",
@@ -70,16 +208,57 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://digitalpolicyalert.org/change/13589-asean-responsible-ai-roadmap-2025-2030": {
+   "snapshot": "https://web.archive.org/web/20260611073431/https://digitalpolicyalert.org/change/13589-asean-responsible-ai-roadmap-2025-2030",
+   "timestamp": "20260611073431",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://digitalpolicyalert.org/event/22856-adopted-mosti-national-guidelines-on-ai-governance-and-ethics": {
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 404): <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2 Final//EN\">\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you"
+  },
+  "https://digitalpolicyalert.org/event/23503-adopted-comelec-guidelines-on-the-use-of-social-media-artificial-intelligence-and-internet-technology-for-the-2025-elections-and-the-barmm-parliamentary-elections": {
+   "snapshot": "https://web.archive.org/web/20250115082008/https://digitalpolicyalert.org/event/23503-adopted-comelec-guidelines-on-the-use-of-social-media-artificial-intelligence-and-internet-technology-for-the-2025-elections-and-the-barmm-parliamentary-elections",
+   "timestamp": "20250115082008",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://digitalpolicyalert.org/event/37123-online-safety-act-including-content-moderation-authority-governance-enters-into-force": {
+   "snapshot": "https://web.archive.org/web/20261129111522/https://digitalpolicyalert.org/event/37123-online-safety-act-including-content-moderation-authority-governance-enters-into-force",
+   "timestamp": "20261129111522",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://digitalpolicyalert.org/event/37863-hanoi-digital-declaration-6th-asean-digital-ministers-meeting-including-artificial-intelligence-commitments": {
    "snapshot": "https://web.archive.org/web/20260521144433/https://digitalpolicyalert.org/event/37863-hanoi-digital-declaration-6th-asean-digital-ministers-meeting-including-artificial-intelligence-commitments",
    "timestamp": "20260521144433",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/": {
+   "snapshot": "https://web.archive.org/web/20261129111605/https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/",
+   "timestamp": "20261129111605",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://eastasiaforum.org/?p=2350792": {
+   "snapshot": "https://web.archive.org/web/20261129111853/https://eastasiaforum.org/?p=2350792",
+   "timestamp": "20261129111853",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://edgeprop.my/content/1917257/johor-leads-apac-data-centre-boom-malaysia-tops-construction-—-cw": {
    "snapshot": "https://web.archive.org/web/20261012123628/https://edgeprop.my/content/1917257/johor-leads-apac-data-centre-boom-malaysia-tops-construction-—-cw",
    "timestamp": "20261012123628",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://en.antaranews.com/news/304374/kominfo-pushes-for-comprehensive-ai-regulation": {
+   "snapshot": "https://web.archive.org/web/20250725070426/https://en.antaranews.com/news/304374/kominfo-pushes-for-comprehensive-ai-regulation",
+   "timestamp": "20250725070426",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://en.tempo.co/read/2041186/sri-mulyani-denies-video-calling-teachers-state-burden-hoax-deepfake": {
@@ -105,6 +284,11 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://engagemedia.org/?p=71318": {
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://engagemedia.org/?p=71318\",\"job_id\":null,\"message\":\"The same snapshot had been made 403 hours, 9 minutes ago. You can make new capture of this UR"
+  },
   "https://epoch.ai/data/ai-data-centers/directory/dayone-nusajaya": {
    "snapshot": "https://web.archive.org/web/20261015173125/https://epoch.ai/data/ai-data-centers/directory/dayone-nusajaya",
    "timestamp": "20261015173125",
@@ -120,6 +304,12 @@
    "snapshot": "https://web.archive.org/web/20261118075846/https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/",
    "timestamp": "20261118075846",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://iapp.org/news/a/notes-from-the-asia-pacific-region-check-up-reveals-new-prescriptions-for-compliance": {
+   "snapshot": "https://web.archive.org/web/20260812234838/https://iapp.org/news/a/notes-from-the-asia-pacific-region-check-up-reveals-new-prescriptions-for-compliance",
+   "timestamp": "20260812234838",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://incidentdatabase.ai/cite/1127/": {
@@ -230,6 +420,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://indonesiabusinesspost.com/5992/cyber-and-espionage/indonesia-prioritizes-ai-regulation-in-2026-says-communications-minister": {
+   "snapshot": "https://web.archive.org/web/20261007233852/https://indonesiabusinesspost.com/5992/cyber-and-espionage/indonesia-prioritizes-ai-regulation-in-2026-says-communications-minister",
+   "timestamp": "20261007233852",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://insiderph.com/npc-issues-cease-and-desist-against-world-app-in-ph": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -251,6 +447,18 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://limgroup.com.kh/overview-of-the-law-on-technology-enabled-scams/": {
+   "snapshot": "https://web.archive.org/web/20260609015116/https://limgroup.com.kh/overview-of-the-law-on-technology-enabled-scams/",
+   "timestamp": "20260609015116",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://malaysia-ai.my/glossary/ai-roadmap/": {
+   "snapshot": "https://web.archive.org/web/20261129112936/https://malaysia-ai.my/glossary/ai-roadmap/",
+   "timestamp": "20261129112936",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://malaysiantribune.com/akps-viral-video-of-dg-supporting-aid-fake/": {
    "snapshot": "https://web.archive.org/web/20260108045254/https://malaysiantribune.com/akps-viral-video-of-dg-supporting-aid-fake/",
    "timestamp": "20260108045254",
@@ -268,6 +476,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://mohdatasha.com/frameworks/": {
+   "snapshot": "https://web.archive.org/web/20261129113136/https://mohdatasha.com/credentials/",
+   "timestamp": "20261129113136",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://mothership.sg/2026/05/pm-wong-zoom-deepfake-scam/": {
    "snapshot": "https://web.archive.org/web/20260522160143/https://mothership.sg/2026/05/pm-wong-zoom-deepfake-scam/",
    "timestamp": "20260522160143",
@@ -284,10 +498,22 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://newsbytes.ph/2026/04/14/dict-pco-doj-formalize-oplan-kontra-fake-news-amid-rising-deepfake-threats/": {
+   "snapshot": "https://web.archive.org/web/20260419085733/https://newsbytes.ph/2026/04/14/dict-pco-doj-formalize-oplan-kontra-fake-news-amid-rising-deepfake-threats/",
+   "timestamp": "20260419085733",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://newsinfo.inquirer.net/1933697/remulla-on-deep-fake-audio": {
    "snapshot": "https://web.archive.org/web/20250725075953/https://newsinfo.inquirer.net/1933697/remulla-on-deep-fake-audio",
    "timestamp": "20250725075953",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://newsinfo.inquirer.net/1984734/comelec-releases-guidelines-for-digital-election-campaign": {
+   "snapshot": "https://web.archive.org/web/20250122195208/https://newsinfo.inquirer.net/1984734/comelec-releases-guidelines-for-digital-election-campaign",
+   "timestamp": "20250122195208",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://nope.net/incidents/2025-semarang-university-student-ai-edited-sexual-images-of-former-schools-students-and-teacher-one-year-sentence": {
@@ -405,6 +631,12 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://opendevelopmentcambodia.net/cambodias-path-to-a-personal-data-protection-law-highlights-from-cambodias-first-national-conference-on-personal-data-protection-2025/": {
+   "snapshot": "https://web.archive.org/web/20260307091450/https://opendevelopmentcambodia.net/cambodias-path-to-a-personal-data-protection-law-highlights-from-cambodias-first-national-conference-on-personal-data-protection-2025/",
+   "timestamp": "20260307091450",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://parliament.gov.sg/docs/default-source/bills-introduced/elections-(integrity-of-online-advertising)-(amendment)-bill-29-2024.pdf": {
    "snapshot": "https://web.archive.org/web/20251206130753/https://parliament.gov.sg/docs/default-source/bills-introduced/elections-(integrity-of-online-advertising)-(amendment)-bill-29-2024.pdf",
    "timestamp": "20251206130753",
@@ -416,10 +648,58 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://pia.gov.ph/news/pco-dict-doj-forge-pact-vs-fake-news-deepfakes/": {
+   "snapshot": "https://web.archive.org/web/20260415140708/https://pia.gov.ph/news/pco-dict-doj-forge-pact-vs-fake-news-deepfakes/",
+   "timestamp": "20260415140708",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://privacy.gov.ph/notice-to-the-public-use-of-real-persons-likenesses-in-ai-generated-images/": {
+   "snapshot": "https://web.archive.org/web/20261110091323/https://privacy.gov.ph/notice-to-the-public-use-of-real-persons-likenesses-in-ai-generated-images/",
+   "timestamp": "20261110091323",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://production.marketing-interactive.com/halimah-yacob-files-police-report-over-deepfake-criticising-government": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025": {
+   "snapshot": "https://web.archive.org/web/20261129111344/https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025",
+   "timestamp": "20261129111344",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://regulations.ai/regulations/RAI-PH-NA-CRN1PXX-2024": {
+   "snapshot": "https://web.archive.org/web/20261129112019/https://regulations.ai/regulations/RAI-PH-NA-CRN1PXX-2024",
+   "timestamp": "20261129112019",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://regulations.ai/regulations/RAI-PH-NA-HN1AUXX-2024": {
+   "snapshot": "https://web.archive.org/web/20261129112100/https://regulations.ai/regulations/RAI-PH-NA-HN1AUXX-2024",
+   "timestamp": "20261129112100",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://regulations.ai/regulations/RAI-PH-NA-SUMMARY-2026": {
+   "snapshot": "https://web.archive.org/web/20260917064535/https://regulations.ai/regulations/RAI-PH-NA-SUMMARY-2026",
+   "timestamp": "20260917064535",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://regulations.ai/regulations/RAI-TH-NA-SUMMARY-2026": {
+   "snapshot": "https://web.archive.org/web/20261129112140/https://regulations.ai/regulations/RAI-TH-NA-SUMMARY-2026",
+   "timestamp": "20261129112140",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://regulations.ai/regulations/thailand-summary": {
+   "snapshot": "https://web.archive.org/web/20261129112140/https://regulations.ai/regulations/RAI-TH-NA-SUMMARY-2026",
+   "timestamp": "20261129112140",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://rsis.edu.sg/wp-content/uploads/2026/01/CO26015.pdf": {
    "snapshot": "https://web.archive.org/web/20260202133133/https://rsis.edu.sg/wp-content/uploads/2026/01/CO26015.pdf",
@@ -454,6 +734,18 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://timor-leste.gov.tl/?p=32649&print=1&lang=en": {
+   "snapshot": "https://web.archive.org/web/20240810104932/https://timor-leste.gov.tl/?p=32649&print=1&lang=en",
+   "timestamp": "20240810104932",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://timor-leste.gov.tl/?p=50838&lang=en": {
+   "snapshot": "https://web.archive.org/web/20260808105530/https://timor-leste.gov.tl/?p=50838&lang=en",
+   "timestamp": "20260808105530",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://verihubs.com/blog/kasus-deepfake-indonesia": {
    "snapshot": "https://web.archive.org/web/20260716072921/https://verihubs.com/blog/kasus-deepfake-indonesia",
    "timestamp": "20260716072921",
@@ -464,6 +756,18 @@
    "snapshot": "https://web.archive.org/web/20251205060224/https://vietnaminsiders.com/vietnam-arrests-three-south-korean-fugitives-running-a-deepfake-scam-operation-in-cambodia/",
    "timestamp": "20251205060224",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://vietnamlawmagazine.vn/10-laws-on-science-and-technology-adopted-in-2025-76350.html": {
+   "snapshot": "https://web.archive.org/web/20260616091655/https://vietnamlawmagazine.vn/10-laws-on-science-and-technology-adopted-in-2025-76350.html",
+   "timestamp": "20260616091655",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://vietnamnet.vn/en/vietnams-new-laws-tag347419.html": {
+   "snapshot": "https://web.archive.org/web/20250912110201/https://vietnamnet.vn/en/vietnams-new-laws-tag347419.html",
+   "timestamp": "20250912110201",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://vietnamnews.vn/politics-laws/1763904/asean-digital-ministers-meeting-adopts-hanoi-declaration-on-digital-cooperation.html": {
@@ -494,16 +798,46 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://vn.andersen.com/wp-content/uploads/2026/01/Laws-That-Entered-into-Force-as-of-1-January-2026.pdf": {
+   "snapshot": "https://web.archive.org/web/20260314093740/https://vn.andersen.com/wp-content/uploads/2026/01/Laws-That-Entered-into-Force-as-of-1-January-2026.pdf",
+   "timestamp": "20260314093740",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://vn.rajahtannasia.com/?p=64089": {
+   "snapshot": "https://web.archive.org/web/20261129111759/https://vn.rajahtannasia.com/viewpoints/regional-round-up-vietnam-q1-2026/",
+   "timestamp": "20261129111759",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/singapore-sports-school-students-attacked-with-nude-deepfakes": {
    "snapshot": "https://web.archive.org/web/20260217203527/https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/singapore-sports-school-students-attacked-with-nude-deepfakes",
    "timestamp": "20260217203527",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.aiti.gov.bn/reference-documents/list-of-legislations/": {
+   "snapshot": "https://web.archive.org/web/20261012162340/https://www.aiti.gov.bn/reference-documents/list-of-legislations/",
+   "timestamp": "20261012162340",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.aiti.gov.bn/regulatory/ai-governance-and-ethics/": {
+   "snapshot": "https://web.archive.org/web/20260930110242/https://www.aiti.gov.bn/regulatory/ai-governance-and-ethics/",
+   "timestamp": "20260930110242",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal": {
    "snapshot": "https://web.archive.org/web/20261118000446/https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
    "timestamp": "20261118000446",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.article19.org/wp-content/uploads/2021/03/Thailand_Truth_be_told_decriminalise_defamation-1.pdf": {
+   "snapshot": "https://web.archive.org/web/20260208152356/https://www.article19.org/wp-content/uploads/2021/03/Thailand_Truth_be_told_decriminalise_defamation-1.pdf",
+   "timestamp": "20260208152356",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://www.asiaone.com/malaysia/malaysia-says-data-centres-must-comply-us-ai-chip-rules": {
@@ -532,6 +866,18 @@
    "snapshot": "https://web.archive.org/web/20260515024918/https://www.bernama.com/en/news.php?id=2557146",
    "timestamp": "20260515024918",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.bikin.studio/case-study/indonesia-ai-regulation-map": {
+   "snapshot": "https://web.archive.org/web/20261129112755/https://www.bikin.studio/case-study/indonesia-ai-regulation-map",
+   "timestamp": "20261129112755",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.biometricupdate.com/202604/philippines-launches-broad-crackdown-on-deepfakes-as-ai-drives-identity-fraud-surge": {
+   "snapshot": "https://web.archive.org/web/20260622220727/https://www.biometricupdate.com/202604/philippines-launches-broad-crackdown-on-deepfakes-as-ai-drives-identity-fraud-surge",
+   "timestamp": "20260622220727",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://www.brokersview.com/news/singapore-officials-extorted-by-email-scam-using-deepfake-technology-253082": {
@@ -569,6 +915,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.coe.int/en/web/octopus/-/lao-people-s-democratic-republic": {
+   "snapshot": "https://web.archive.org/web/20240424071535/https://www.coe.int/en/web/octopus/-/lao-people-s-democratic-republic",
+   "timestamp": "20240424071535",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/": {
    "snapshot": "https://web.archive.org/web/20260612135410/https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/",
    "timestamp": "20260612135410",
@@ -592,11 +944,46 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.digital.gov.my/api/file/file/17012026_PRESS%20RELEASE_ADGMIN%20WELCOMES%20THE%20ADOPTION%20OF%20DECLARATION%20ON%20ESTABLISHMENT%20OF%20ASEAN%20AI%20SAFETY%20NETWORK.docx.pdf": {
+   "snapshot": "https://web.archive.org/web/20261129112538/https://www.digital.gov.my/api/file/file/17012026_PRESS%20RELEASE_ADGMIN%20WELCOMES%20THE%20ADOPTION%20OF%20DECLARATION%20ON%20ESTABLISHMENT%20OF%20ASEAN%20AI%20SAFETY%20NETWORK.docx.pdf",
+   "timestamp": "20261129112538",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.digital.gov.my/en-GB/pencapaian": {
+   "snapshot": "https://web.archive.org/web/20261107173110/https://www.digital.gov.my/en-GB/pencapaian",
+   "timestamp": "20261107173110",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.digital.gov.my/en-GB/siaran/AI-Malaysia-Pemacu-Utama-Menuju-Negara-AI-2030": {
+   "snapshot": "https://web.archive.org/web/20261016201248/https://www.digital.gov.my/en-GB/siaran/AI-Malaysia-Pemacu-Utama-Menuju-Negara-AI-2030",
+   "timestamp": "20261016201248",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.dlapiperdataprotection.com/index.html?t=law&c=BN": {
+   "snapshot": "https://web.archive.org/web/20261103230013/https://www.dlapiperdataprotection.com/index.html?t=law&c=BN",
+   "timestamp": "20261103230013",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.drewnetworkasia.com/media/jlsl2os4/dna-asean-guide-to_data-protection-cybersecurity_3rd-edition.pdf": {
+   "snapshot": "https://web.archive.org/web/20260809010944/https://www.drewnetworkasia.com/media/jlsl2os4/dna-asean-guide-to_data-protection-cybersecurity_3rd-edition.pdf",
+   "timestamp": "20260809010944",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.drewnetworkasia.com/media/xpsfsiou/dna-asean-guide-to_how-the-use-of-artificial-intelligence-is-regulated-in-southeast-asia_3rd-edition.pdf": {
    "snapshot": "https://web.archive.org/web/20260809015037/https://www.drewnetworkasia.com/media/xpsfsiou/dna-asean-guide-to_how-the-use-of-artificial-intelligence-is-regulated-in-southeast-asia_3rd-edition.pdf",
    "timestamp": "20260809015037",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.dti.gov.ph/dti-archives/dti-news-archived/dti-dti-launches-national-ai-strategy-roadmap-2-0-center-ai-research-positioning-philippines-center-excellence-ai-rampd": {
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "error": "The target server blocks access to https://www.dti.gov.ph/dti-archives/dti-news-archived/dti-dti-launches-national-ai-strategy-roadmap-2-0-center-ai-research-positioning-philippines-center-excellence-"
   },
   "https://www.eco-business.com/ms/opinion/the-us-china-ai-chip-war-southeast-asias-compliance-dilemma/": {
    "snapshot": "https://web.archive.org/web/20260716135546/https://www.eco-business.com/ms/opinion/the-us-china-ai-chip-war-southeast-asias-compliance-dilemma/",
@@ -609,11 +996,46 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year": {
+   "snapshot": "https://web.archive.org/web/20260724014047/https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year",
+   "timestamp": "20260724014047",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.fyt.ph/stories/deepfake-videos-pang-red-tag-na-rin": {
    "snapshot": "https://web.archive.org/web/20260615102739/https://www.fyt.ph/stories/deepfake-videos-pang-red-tag-na-rin",
    "timestamp": "20260615102739",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.gizguide.com/2026/08/akbayan-lawmakers-file-house-bill-10362.html": {
+   "snapshot": "https://web.archive.org/web/20260811092828/https://www.gizguide.com/2026/08/akbayan-lawmakers-file-house-bill-10362.html",
+   "timestamp": "20260811092828",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.gnlm.com.mm/amendment-to-protection-of-personal-privacy-and-personal-security-of-citizens-law-2025-enacted/": {
+   "snapshot": "https://web.archive.org/web/20250802053639/https://www.gnlm.com.mm/amendment-to-protection-of-personal-privacy-and-personal-security-of-citizens-law-2025-enacted/",
+   "timestamp": "20250802053639",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.gnlm.com.mm/amendment-to-the-law-protecting-the-privacy-and-security-of-the-citizen/": {
+   "snapshot": "https://web.archive.org/web/20260309100828/https://www.gnlm.com.mm/amendment-to-the-law-protecting-the-privacy-and-security-of-the-citizen/",
+   "timestamp": "20260309100828",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.gnlm.com.mm/myanmar-to-develop-strategy-for-establishment-of-safe-stable-cyberspace/": {
+   "snapshot": "https://web.archive.org/web/20240909155843/https://www.gnlm.com.mm/myanmar-to-develop-strategy-for-establishment-of-safe-stable-cyberspace/",
+   "timestamp": "20240909155843",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.hsfkramer.com/es/insights/reports/ai-tracker/indonesia": {
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "error": "The target server blocks access to https://www.hsfkramer.com/es/insights/reports/ai-tracker/indonesia. (HTTP status=403)"
   },
   "https://www.hukumonline.com/berita/a/deepfake-menyebar-cepat--hukum-bergerak-lambat-lt68f065103ad53": {
    "snapshot": "https://web.archive.org/web/20261115152221/https://www.hukumonline.com/berita/a/deepfake-menyebar-cepat--hukum-bergerak-lambat-lt68f065103ad53",
@@ -627,11 +1049,23 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/codes-of-practice-media/code-of-practice-for-online-safety-social-media-services.pdf": {
+   "snapshot": "https://web.archive.org/web/20251213090548/https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/codes-of-practice-media/code-of-practice-for-online-safety-social-media-services.pdf",
+   "timestamp": "20251213090548",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.imda.gov.sg/ai": {
    "snapshot": "https://web.archive.org/web/20221007001258/https://www.imda.gov.sg/ai",
    "timestamp": "20221007001258",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.imda.gov.sg/assets/0dec0cad-26fd-4bd8-a5bb-594a2981ba26.pdf": {
+   "snapshot": "https://web.archive.org/web/20261129112644/https://www.imda.gov.sg/assets/0dec0cad-26fd-4bd8-a5bb-594a2981ba26.pdf",
+   "timestamp": "20261129112644",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://www.instagram.com/p/DZwKrAsEvzv/": {
    "checked": "2026-11-26",
@@ -664,6 +1098,18 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729": {
+   "snapshot": "https://web.archive.org/web/20250826191321/https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729",
+   "timestamp": "20250826191321",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.lincolnmyanmar.com/wp-content/uploads/2025/01/Cybersecurity-Law.pdf": {
+   "snapshot": "https://web.archive.org/web/20261004121314/https://www.lincolnmyanmar.com/wp-content/uploads/2025/01/Cybersecurity-Law.pdf",
+   "timestamp": "20261004121314",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.liputan6.com/cek-fakta/read/6178364/": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -687,6 +1133,18 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.malaymail.com/news/malaysia/2024/12/12/pm-anwar-launches-national-ai-office-to-turn-malaysia-into-regional-digital-hub/159614": {
+   "snapshot": "https://web.archive.org/web/20260214022255/https://www.malaymail.com/news/malaysia/2024/12/12/pm-anwar-launches-national-ai-office-to-turn-malaysia-into-regional-digital-hub/159614",
+   "timestamp": "20260214022255",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.malaymail.com/news/malaysia/2026/03/03/scammers-paying-to-target-malaysians-fahmi-vows-crackdown-on-deepfake-social-media-ads-under-new-law/211170": {
+   "snapshot": "https://web.archive.org/web/20260307203438/https://www.malaymail.com/news/malaysia/2026/03/03/scammers-paying-to-target-malaysians-fahmi-vows-crackdown-on-deepfake-social-media-ads-under-new-law/211170",
+   "timestamp": "20260307203438",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -702,6 +1160,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.marketing-interactive.com/x-pledges-safeguards-in-response-to-grok-safety-concerns-says-fahmi": {
+   "snapshot": "https://web.archive.org/web/20260608083505/https://www.marketing-interactive.com/x-pledges-safeguards-in-response-to-grok-safety-concerns-says-fahmi",
+   "timestamp": "20260608083505",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
   },
   "https://www.mddi.gov.sg/newsroom/041223/": {
    "snapshot": "https://web.archive.org/web/20260719064739/https://www.mddi.gov.sg/newsroom/041223/",
@@ -727,11 +1191,59 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-online-criminal-harms-act-ocha-on-1-february-2024/": {
+   "snapshot": "https://web.archive.org/web/20260812060024/https://www.mha.gov.sg/media-room/newsroom/commencement-of-the-online-criminal-harms-act-ocha-on-1-february-2024/",
+   "timestamp": "20260812060024",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.mha.gov.sg/media-room/newsroom/provisions-in-the-online-criminal-harms-act-on-codes-of-practice-and-implementation-directives-to-come-into-force-on-24-june-2024/": {
+   "snapshot": "https://web.archive.org/web/20260524161107/https://www.mha.gov.sg/media-room/newsroom/provisions-in-the-online-criminal-harms-act-on-codes-of-practice-and-implementation-directives-to-come-into-force-on-24-june-2024/",
+   "timestamp": "20260524161107",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.mha.gov.sg/media-room/newsroom/reports-and-enforcement-actions-involving-ai-generated-deepfake-content-impersonating-public-figures-businesses-or-government-agencies/": {
+   "snapshot": "https://web.archive.org/web/20260712052948/https://www.mha.gov.sg/media-room/newsroom/reports-and-enforcement-actions-involving-ai-generated-deepfake-content-impersonating-public-figures-businesses-or-government-agencies/",
+   "timestamp": "20260712052948",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.midf.com.my/sites/corporate/files/2026-07/thematic-national_ai_policy-mbsbr-300726_0.pdf": {
+   "snapshot": "https://web.archive.org/web/20261129113015/https://www.midf.com.my/sites/corporate/files/2026-07/thematic-national_ai_policy-mbsbr-300726_0.pdf",
+   "timestamp": "20261129113015",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.mj.gov.tl/files/2026/Esbosu%20Lei%20Protesaun%20Dadus%20Pessoais.pdf": {
+   "snapshot": "https://web.archive.org/web/20261003033100/https://www.mj.gov.tl/files/2026/Esbosu%20Lei%20Protesaun%20Dadus%20Pessoais.pdf",
+   "timestamp": "20261003033100",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.mondaq.com/new-technology/1767362/comprehensive-policy-thailands-ai-governance-framework": {
+   "snapshot": "https://web.archive.org/web/20260609205353/https://www.mondaq.com/new-technology/1767362/comprehensive-policy-thailands-ai-governance-framework",
+   "timestamp": "20260609205353",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.morganlewis.com/pubs/2024/07/singapore-expands-its-ai-governance-approach-to-include-generative-ai": {
    "snapshot": "https://web.archive.org/web/20260511090824/https://www.morganlewis.com/pubs/2024/07/singapore-expands-its-ai-governance-approach-to-include-generative-ai",
    "timestamp": "20260511090824",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.myanmar-responsiblebusiness.org/news/legal-framework-for-cybersecurity.html": {
+   "snapshot": "https://web.archive.org/web/20251001030104/https://www.myanmar-responsiblebusiness.org/news/legal-framework-for-cybersecurity.html",
+   "timestamp": "20251001030104",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.nacsa.gov.my/doc/AISCF.pdf": {
+   "snapshot": "https://web.archive.org/web/20261129113050/https://www.nacsa.gov.my/doc/AISCF.pdf",
+   "timestamp": "20261129113050",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://www.nst.com.my/amp/news/nation/2026/01/1362886/mcmc-lifts-temporary-restriction-grok-app": {
    "snapshot": "https://web.archive.org/web/20260211232021/https://www.nst.com.my/amp/news/nation/2026/01/1362886/mcmc-lifts-temporary-restriction-grok-app",
@@ -745,10 +1257,22 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.philstar.com/headlines/2026/11/15/2570252/asean-ministers-sign-digital-economy-pact": {
+   "snapshot": "https://web.archive.org/web/20261115141728/https://www.philstar.com/headlines/2026/11/15/2570252/asean-ministers-sign-digital-economy-pact",
+   "timestamp": "20261115141728",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.phnompenhpost.com/national/suspect-who-used-ai-generated-fake-news-to-solicit-funds-arrested": {
    "snapshot": "https://web.archive.org/web/20260423111602/https://www.phnompenhpost.com/national/suspect-who-used-ai-generated-fake-news-to-solicit-funds-arrested",
    "timestamp": "20260423111602",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.pofmaoffice.gov.sg/resources/": {
+   "snapshot": "https://web.archive.org/web/20260810113454/https://www.pofmaoffice.gov.sg/resources/",
+   "timestamp": "20260810113454",
+   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://www.police.gov.sg/media-hub/news/2025/04/20250407_singapore_and_hong_kong_police_force_recover_over_-670000_in_a_scam": {
@@ -766,6 +1290,36 @@
    "timestamp": "20260612232842",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.rahmatlim.com/publication/articles/32341/online-safety-in-malaysia-what-you-should-know-about-the-online-safety-act-2025-and-its-subsidiary-legislation": {
+   "snapshot": "https://web.archive.org/web/20260613085116/https://www.rahmatlim.com/publication/articles/32341/online-safety-in-malaysia-what-you-should-know-about-the-online-safety-act-2025-and-its-subsidiary-legislation",
+   "timestamp": "20260613085116",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill": {
+   "snapshot": "https://web.archive.org/web/20260807114152/https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
+   "timestamp": "20260807114152",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.rajahtannasia.com/viewpoints/regional-round-up-lao-pdr-q1-2026/": {
+   "snapshot": "https://web.archive.org/web/20260518130745/https://www.rajahtannasia.com/viewpoints/regional-round-up-lao-pdr-q1-2026/",
+   "timestamp": "20260518130745",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.rajahtannasia.com/wp-content/uploads/2026/02/FINAL-YIR-RRU-2025_Vietnam-31.01.2026.pdf": {
+   "snapshot": "https://web.archive.org/web/20260204220154/https://www.rajahtannasia.com/wp-content/uploads/2026/02/FINAL-YIR-RRU-2025_Vietnam-31.01.2026.pdf",
+   "timestamp": "20260204220154",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.recordinglaw.com/world-laws/world-data-privacy-laws/indonesia-pdp-law-vs-gdpr/": {
+   "snapshot": "https://web.archive.org/web/20261129112705/https://www.recordinglaw.com/world-laws/world-data-privacy-laws/indonesia-pdp-law-vs-gdpr/",
+   "timestamp": "20261129112705",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
   },
   "https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/": {
    "snapshot": "https://web.archive.org/web/20250917100631/https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/",
@@ -817,6 +1371,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/14/asean-states-sign-digital-economy-framework-agreement-which-kicks-in-from-early-2027": {
+   "snapshot": "https://web.archive.org/web/20261115051053/https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/14/asean-states-sign-digital-economy-framework-agreement-which-kicks-in-from-early-2027",
+   "timestamp": "20261115051053",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.thestar.com.my/business/business-news/2026/11/16/american-curbs-threaten-south-east-asias-ai-boom": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -827,10 +1387,64 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://www.tilleke.com/insights/comprehensive-policy-thailands-ai-governance-framework/5/": {
+   "snapshot": "https://web.archive.org/web/20261129112331/https://www.tilleke.com/insights/comprehensive-policy-thailands-ai-governance-framework/",
+   "timestamp": "20261129112331",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.tilleke.com/insights/myanmar-cybersecurity-law-takes-effect/": {
+   "snapshot": "https://web.archive.org/web/20260814221145/https://www.tilleke.com/insights/myanmar-cybersecurity-law-takes-effect/",
+   "timestamp": "20260814221145",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/29/": {
+   "snapshot": "https://web.archive.org/web/20261129112258/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
+   "timestamp": "20261129112258",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/35/": {
+   "snapshot": "https://web.archive.org/web/20261129112222/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
+   "timestamp": "20261129112222",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/38/": {
+   "snapshot": "https://web.archive.org/web/20261129112405/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
+   "timestamp": "20261129112405",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
+  "https://www.tilleke.com/insights/thailand-resumes-development-of-ai-regulatory-framework/?page=15": {
+   "snapshot": "https://web.archive.org/web/20261129112439/https://www.tilleke.com/insights/thailand-resumes-development-of-ai-regulatory-framework/",
+   "timestamp": "20261129112439",
+   "checked": "2026-11-29",
+   "how": "saved by this tracker"
+  },
   "https://www.toswo.com/events/aiid-1127": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://www.unesco.org/en/articles/lao-pdr-sets-course-national-ai-strategy-guided-unesco-ethics-framework": {
+   "snapshot": "https://web.archive.org/web/20261023081810/https://www.unesco.org/en/articles/lao-pdr-sets-course-national-ai-strategy-guided-unesco-ethics-framework",
+   "timestamp": "20261023081810",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.unesco.org/ethics-ai/en/timor-leste": {
+   "snapshot": "https://web.archive.org/web/20260624105854/https://www.unesco.org/ethics-ai/en/timor-leste",
+   "timestamp": "20260624105854",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.wipo.int/wipolex/fr/legislation/details/7613": {
+   "snapshot": "https://web.archive.org/web/20260903134832/https://www.wipo.int/wipolex/fr/legislation/details/7613",
+   "timestamp": "20260903134832",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
   },
   "https://www.withersworldwide.com/en-gb/insight/read/deepfakes-in-singapore-legal-recourse-regulatory-powers-and-building-long-term-corporate-resilien": {
    "snapshot": "https://web.archive.org/web/20260608235203/https://www.withersworldwide.com/en-gb/insight/read/deepfakes-in-singapore-legal-recourse-regulatory-powers-and-building-long-term-corporate-resilien",
