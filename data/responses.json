@@ -486,12 +486,12 @@
   "legal_basis": "none_stated",
   "instrument_id": "",
   "summary": "Said police had information on the possible source of the deepfake technology used; the DOJ had directed the NBI to hold those responsible accountable.",
-  "source_title": "Manila Bulletin via PressReader, 29 Apr 2024",
-  "source_url": "https://www.pressreader.com/philippines/manila-bulletin/20240429/281560885862217",
-  "more_sources": "",
+  "source_title": "BusinessWorld, 28 Apr 2024",
+  "source_url": "https://bworldonline.com/the-nation/2024/04/28/591407/marcos-deepfake-probe-sought/",
+  "more_sources": "https://thefilipinoamericanpost.com/alarm-raised-over-marcos-deepfake-audio-calling-for-attack-on-foreign-country/",
   "confidence": "medium",
-  "verified_on": "2026-10-28",
-  "notes": ""
+  "verified_on": "2026-11-29",
+  "notes": "Re-sourced 29 Nov 2026: the Manila Bulletin PressReader link was dead (404), and the original Manila Bulletin article could not be found on manilabulletin.com; replaced with BusinessWorld (28 Apr 2024), which reports the PNP identifying a possible source. The Filipino American Post (2 May 2024) is a second source covering the DOJ/NBI direction."
  },
  {
   "id": "PH-R-04",
