@@ -2,9 +2,10 @@ name: Check links
 
 # Checks every link in the built page and the docs. Runs on pull requests
 # (against a freshly built index.html, so new source links are checked) and
-# once a week, so link rot in older rows is caught too. A failed weekly run
-# is the alert: fix or replace the link, or add the host to .lychee.toml
-# with a comment saying why it cannot be checked automatically.
+# once a week, so link rot in older rows is caught too. Pull requests fail on
+# broken links. The weekly run never fails: if it finds broken links, it opens
+# an issue listing them. Fix or replace each link, or add the host to
+# .lychee.toml with a comment saying why it cannot be checked automatically.
 on:
   pull_request:
     paths:
@@ -14,9 +15,14 @@ on:
       - "PRIVACY.md"
       - "build.py"
       - ".lychee.toml"
+      - ".github/workflows/links.yml"
   schedule:
     - cron: "0 9 * * 0" # Sundays, 09:00 UTC
   workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write   # so the weekly run can open an issue
 
 jobs:
   lychee:
@@ -32,20 +38,28 @@ jobs:
         # The pages link to sister sites with short addresses such as / and /EU-AI-Governance-Tracker/.
         # Checking local files, the link checker needs a root folder shaped like the live site to resolve them.
         # This repository goes in its real folder; the sister sites get placeholders, since each is checked
-        # by its own repository's link check.
+        # by its own repository's link check. Add a new site's folder name here when the tracker links to it.
         run: |
           S="$RUNNER_TEMP/site"; mkdir -p "$S"
           cp -r "$GITHUB_WORKSPACE" "$S/${GITHUB_REPOSITORY#*/}"
-          for p in "" AI-Benar-Advisory ASEAN-AI-Governance-Tracker EU-AI-Governance-Tracker little-light-lit if-leaves-weave brain-boost-timer ai-asli/classroom; do
+          for p in "" blog sitemap AI-Benar-Advisory ASEAN-AI-Governance-Tracker EU-AI-Governance-Tracker MENAT-AI-Governance-Tracker ASEAN-AI-Governance-Atlas AI-Jawab Square-Mile Phygital-Wellness little-light-lit if-leaves-weave brain-boost-timer ai-asli/classroom; do
             mkdir -p "$S/$p"; [ -f "$S/$p/index.html" ] || echo '<!doctype html><title>Sister site, checked by its own repository</title>' > "$S/$p/index.html"
           done
           echo "SITE_ROOT=$S" >> "$GITHUB_ENV"
       - name: Check links
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           # Pull requests accept timeouts, so one slow foreign site can't block a merge; they still fail on
-          # real breakage (404s, missing sites). The weekly run is strict, and is the alert to check by hand.
+          # real breakage (404s, missing sites). The weekly run is strict, but reports by opening an issue.
           # The version is pinned so that a future release can't silently change how these options behave.
           lycheeVersion: v0.24.2
           args: --verbose --no-progress ${{ github.event_name == 'pull_request' && '--accept-timeouts' || '' }} --root-dir ${{ env.SITE_ROOT }} --config .lychee.toml index.html README.md PRIVACY.md
-          fail: true
+          fail: ${{ github.event_name != 'schedule' }}
+      - name: Open an issue if the weekly run finds broken links
+        if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Broken links found by the weekly check
+          content-filepath: ./lychee/out.md
+          labels: links
