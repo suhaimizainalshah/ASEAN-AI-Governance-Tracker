@@ -1727,5 +1727,24 @@
   "confidence": "high",
   "verified_on": "2026-12-01",
   "notes": "Date is the DFA statement (late 16 Jul 2026); the formal protest was lodged 17 Jul."
+ },
+ {
+  "id": "TH-R-05",
+  "incident_id": "TH-I-07",
+  "date": "2026-11-10",
+  "date_precision": "day",
+  "actor": "Thailand Computer Emergency Response Team (ThaiCERT)",
+  "actor_role": "National computer emergency response team",
+  "type": "advisory",
+  "binding": "no",
+  "legal_basis": "none_stated",
+  "instrument_id": "",
+  "summary": "ThaiCERT issued a warning based on the Acronis Threat Research Unit's findings on the BOSSAI campaign, urging universities, education agencies, government bodies, financial organisations and operators of public-facing web or database systems to audit internet-exposed assets, patch software, restrict database privileges, review logs for anomalous queries or bulk scans, compare indicators against the Acronis indicators of compromise, and start incident response if unauthorised access is detected. It did not name the institutions and stressed that being scanned does not equal compromise.",
+  "source_title": "ThaiCERT warning, reported 10 Nov 2026 (PlodScam summary)",
+  "source_url": "https://www.facebook.com/plodscam/posts/pfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l",
+  "more_sources": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+  "confidence": "medium",
+  "verified_on": "2026-12-01",
+  "notes": "The advisory itself is on ThaiCERT's Facebook page and was not opened directly; this row rests on a detailed summary of it, cross-checked against the Acronis report it is based on. The 10 Nov date is the date the warning was reported."
  }
 ]

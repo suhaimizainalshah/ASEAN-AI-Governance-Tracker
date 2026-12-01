@@ -1222,5 +1222,23 @@
   "verified_on": "2026-12-01",
   "notes": "The video was watermarked as AI-generated. China's foreign ministry said the video did not represent China's official position.",
   "aim_url": "https://oecd.ai/en/incidents/2026-07-14-30f1"
+ },
+ {
+  "id": "TH-I-07",
+  "country": "TH",
+  "date": "2026-11-04",
+  "date_precision": "day",
+  "onset_certainty": "approximate",
+  "title": "AI agent mesh BOSSAI breaches three Thai universities",
+  "themes": "online-safety;data-protection",
+  "event_id": "",
+  "summary": "A single operator based in Taiwan ran a mesh of 12 AI agents (nine active) that scanned hundreds of organisations in 11 countries. In Thailand the agents identified 489 potential targets across 45 institutions and ran automated SQL-injection testing against the highest-scored ones. Confirmed SQL injection with data extraction occurred at three universities: an Oracle database yielded a 2,563-row administrator table, an eastern university's tables were fully extracted, and a private university's student information was extracted. Two more universities had confirmed injection points without confirmed data extraction. Thai government agencies appeared on target lists but were only reconnoitred.",
+  "source_title": "Acronis Threat Research Unit, 4 Nov 2026",
+  "source_url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+  "more_sources": "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/;https://www.facebook.com/plodscam/posts/pfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l",
+  "confidence": "high",
+  "verified_on": "2026-12-01",
+  "notes": "Date is the Acronis publication date, the earliest public record found; the campaign activity was observed before that, including an exchange dated 25 July 2026. The universities are not named in the report. No Thai official response beyond the ThaiCERT advisory (TH-R-05) was found. Relevant policy: TH-P-07 (Personal Data Protection Act) and TH-P-08 (Computer-Related Crime Act).",
+  "aim_url": ""
  }
 ]

@@ -472,7 +472,7 @@
   "verified_on": "2026-12-01",
   "next_milestone": "Presidential signature of both Perpres",
   "next_check": "2026-12-15",
-  "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees."
+  "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees. Re-checked 1 Dec 2026 (second check): still unsigned — Katadata reported 7 Oct 2026 that Deputy Minister Nezar Patria said the roadmap regulation was still under discussion between ministries, and AIPolicyTracker (verified 26 Sep 2026) lists both drafts as proposed with no enacted Perpres number found. No 26–28 Nov statement by the Deputy Minister confirming the status was located; the latest dated confirmation of non-signing remains 15 Nov 2026."
  },
  {
   "id": "MY-P-01",
@@ -592,12 +592,12 @@
   "summary": "Consultation paper for what would be Malaysia's first horizontal AI statute, covering AI across sectors. Submissions closed 31 July 2026 (317 submissions from 218 entities); draft Bill completed by Sep 2026. Digital Minister Gobind Singh Deo told the Dewan Rakyat 29 Oct 2026 the Bill will go to Cabinet and is targeted for tabling by early 2027 — the earlier 2026 tabling expectation has slipped. Bill text not yet published.",
   "source_title": "Rahmat Lim & Partners, 29 Jul 2026",
   "source_url": "https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
-  "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year",
+  "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
   "confidence": "high",
-  "verified_on": "2026-11-20",
+  "verified_on": "2026-12-01",
   "next_milestone": "Bill tabled in Parliament (government target: early 2027)",
   "next_check": "2027-03-31",
-  "notes": ""
+  "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published."
  },
  {
   "id": "VN-P-01",

@@ -1232,6 +1232,24 @@
    "verified_on": "2026-12-01",
    "notes": "The video was watermarked as AI-generated. China's foreign ministry said the video did not represent China's official position.",
    "aim_url": "https://oecd.ai/en/incidents/2026-07-14-30f1"
+  },
+  {
+   "id": "TH-I-07",
+   "country": "TH",
+   "date": "2026-11-04",
+   "date_precision": "day",
+   "onset_certainty": "approximate",
+   "title": "AI agent mesh BOSSAI breaches three Thai universities",
+   "themes": "online-safety;data-protection",
+   "event_id": "",
+   "summary": "A single operator based in Taiwan ran a mesh of 12 AI agents (nine active) that scanned hundreds of organisations in 11 countries. In Thailand the agents identified 489 potential targets across 45 institutions and ran automated SQL-injection testing against the highest-scored ones. Confirmed SQL injection with data extraction occurred at three universities: an Oracle database yielded a 2,563-row administrator table, an eastern university's tables were fully extracted, and a private university's student information was extracted. Two more universities had confirmed injection points without confirmed data extraction. Thai government agencies appeared on target lists but were only reconnoitred.",
+   "source_title": "Acronis Threat Research Unit, 4 Nov 2026",
+   "source_url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+   "more_sources": "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/;https://www.facebook.com/plodscam/posts/pfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "notes": "Date is the Acronis publication date, the earliest public record found; the campaign activity was observed before that, including an exchange dated 25 July 2026. The universities are not named in the report. No Thai official response beyond the ThaiCERT advisory (TH-R-05) was found. Relevant policy: TH-P-07 (Personal Data Protection Act) and TH-P-08 (Computer-Related Crime Act).",
+   "aim_url": ""
   }
  ],
  "responses": [
@@ -2963,6 +2981,25 @@
    "confidence": "high",
    "verified_on": "2026-12-01",
    "notes": "Date is the DFA statement (late 16 Jul 2026); the formal protest was lodged 17 Jul."
+  },
+  {
+   "id": "TH-R-05",
+   "incident_id": "TH-I-07",
+   "date": "2026-11-10",
+   "date_precision": "day",
+   "actor": "Thailand Computer Emergency Response Team (ThaiCERT)",
+   "actor_role": "National computer emergency response team",
+   "type": "advisory",
+   "binding": "no",
+   "legal_basis": "none_stated",
+   "instrument_id": "",
+   "summary": "ThaiCERT issued a warning based on the Acronis Threat Research Unit's findings on the BOSSAI campaign, urging universities, education agencies, government bodies, financial organisations and operators of public-facing web or database systems to audit internet-exposed assets, patch software, restrict database privileges, review logs for anomalous queries or bulk scans, compare indicators against the Acronis indicators of compromise, and start incident response if unauthorised access is detected. It did not name the institutions and stressed that being scanned does not equal compromise.",
+   "source_title": "ThaiCERT warning, reported 10 Nov 2026 (PlodScam summary)",
+   "source_url": "https://www.facebook.com/plodscam/posts/pfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l",
+   "more_sources": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "The advisory itself is on ThaiCERT's Facebook page and was not opened directly; this row rests on a detailed summary of it, cross-checked against the Acronis report it is based on. The 10 Nov date is the date the warning was reported."
   }
  ],
  "instruments": [
@@ -3439,7 +3476,7 @@
    "verified_on": "2026-12-01",
    "next_milestone": "Presidential signature of both Perpres",
    "next_check": "2026-12-15",
-   "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees."
+   "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees. Re-checked 1 Dec 2026 (second check): still unsigned — Katadata reported 7 Oct 2026 that Deputy Minister Nezar Patria said the roadmap regulation was still under discussion between ministries, and AIPolicyTracker (verified 26 Sep 2026) lists both drafts as proposed with no enacted Perpres number found. No 26–28 Nov statement by the Deputy Minister confirming the status was located; the latest dated confirmation of non-signing remains 15 Nov 2026."
   },
   {
    "id": "MY-P-01",
@@ -3559,12 +3596,12 @@
    "summary": "Consultation paper for what would be Malaysia's first horizontal AI statute, covering AI across sectors. Submissions closed 31 July 2026 (317 submissions from 218 entities); draft Bill completed by Sep 2026. Digital Minister Gobind Singh Deo told the Dewan Rakyat 29 Oct 2026 the Bill will go to Cabinet and is targeted for tabling by early 2027 — the earlier 2026 tabling expectation has slipped. Bill text not yet published.",
    "source_title": "Rahmat Lim & Partners, 29 Jul 2026",
    "source_url": "https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
-   "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year",
+   "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
    "confidence": "high",
-   "verified_on": "2026-11-20",
+   "verified_on": "2026-12-01",
    "next_milestone": "Bill tabled in Parliament (government target: early 2027)",
    "next_check": "2027-03-31",
-   "notes": ""
+   "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published."
   },
   {
    "id": "VN-P-01",
@@ -5590,6 +5627,16 @@
    "rows": "changelog"
   },
   {
+   "date": "2026-12-01",
+   "change": "Supplement (verification pass, same run): Compute tab — BIS Entity List additions as CM-10 (seven Megaspeed-linked entities in Malaysia, Singapore and Thailand, effective 23 Nov 2026), MITI/MIDA operator notice as CM-11 (24 Nov 2026), Nvidia's reported AI server shipment pause as CM-12 (26 Nov 2026, reported by FT and WSJ, not confirmed by Nvidia). CM-01 re-sourced to the Federal Register primary text (91 FR 74970) and dated to the 19 Nov effective date; CM-02 re-sourced to the primary MDDI-METI joint statement of 16 Nov 2026. New incident TH-I-07 (BOSSAI AI agent mesh breaches three Thai universities, Acronis TRU report 4 Nov 2026) with ThaiCERT advisory TH-R-05 (10 Nov 2026). Watch list: ID-P-05 re-checked (still unsigned; no 26–28 Nov Deputy Minister statement located); MY-P-05 re-checked (ISEAS 2026/70 corroborates the end-2026 completion target; tabling targeted early 2027). Totals now 69 incidents, 92 responses, 104 instruments; backlog 89; compute measures 12.",
+   "rows": "incidents;responses;instruments;backlog;compute"
+  },
+  {
+   "date": "2026-12-01",
+   "change": "Checked but not added in the verification pass: ThaiCERT GT13 advisory (28 Nov 2026) — held in the backlog because GreyNoise, the primary source for the campaign, calls the AI-agentic attribution an assessment, explicitly 'not confirmed AI use', while ThaiCERT's account is more categorical. Correction: the verification pass described a 'Singapore AI Governance Bill targeted for completion by end-2026 (ISEAS Perspective 2026/70)' — checked against the paper itself, that target belongs to Malaysia's AI Governance Bill (ISEAS 2026/70, p. 4); the same paper says Singapore has no omnibus AI statute and governs sector by sector, so no Singapore Bill row was added. Thailand's draft AI Act (TH-P-06) needed no further change: the public hearing closed 14 Aug 2026 and it is moving toward Cabinet, as already recorded. The 27 Nov Cabinet instruction reported by Fahmi Fadzil (Malaysian companies directed not to transact with US-blacklisted firms) was noted but not added as a separate row. worldngayon.com's Southeast Asia AI regulation guide was used only as a cross-check lead and is not cited as a source anywhere.",
+   "rows": "changelog"
+  },
+  {
    "date": "2026-11-29",
    "change": "Fixed the weekly Check links failure: re-sourced PH-R-03 (the Manila Bulletin PressReader link was dead) to BusinessWorld, and excluded three hosts that block automated requests (Kompas, NACSA, Daisan News) from the link check. No other data changed.",
    "rows": "responses"
@@ -6233,6 +6280,12 @@
    "country": "ID",
    "why": "Possible sectoral instruments identified in this sweep. Neither has been verified against a primary source; check the Ministry of Health decree text and the OJK handbook before adding.",
    "priority": "low"
+  },
+  {
+   "item": "Thailand: GT13 campaign — threat actor using autonomous agentic AI to attack enterprise systems (ThaiCERT urgent advisory, 28 Nov 2026)",
+   "country": "TH",
+   "why": "ThaiCERT issued an urgent advisory on 28 Nov 2026 saying threat actor GreyNoise Threat 13 (GT13) uses autonomous agentic AI, combined with human oversight, to accelerate vulnerability scanning, forge administrator session cookies and seize domain-level control, exploiting flaws in Check Point SmartConsole, Citrix NetScaler, Ivanti and Rejetto HFS; at least 22 critical organisations affected via 99+ IP addresses, with Thai government agencies, banks and corporates urged to patch. The AI-agentic attribution is contested: GreyNoise, the primary source for the campaign (confirmed attack activity 17 Oct–2 Nov 2026; 24 Check Point servers compromised across 22 organisations), calls AI use an assessment and explicitly 'not confirmed AI use'; ThaiCERT's account is more categorical. Held until the AI attribution is confirmed by a second primary source, or the campaign can be recorded in a way that separates the confirmed intrusion from the AI claim. Do not assert the AI-agentic claim as fact on ThaiCERT's account alone.",
+   "priority": "high"
   }
  ],
  "compute": {
@@ -6698,6 +6751,74 @@
   ],
   "measures": [
    {
+    "id": "CM-12",
+    "jurisdiction": "INTL",
+    "date": "2026-11-26",
+    "date_precision": "day",
+    "kind": "export_control",
+    "actor": "Nvidia",
+    "title": "Nvidia reportedly pauses AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
+    "summary": "Nvidia reportedly told manufacturing partners including Dell and Supermicro to pause deliveries of AI servers to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it checks compliance with the new US licensing requirements, according to the Financial Times and The Wall Street Journal on 26 November 2026. Nvidia has not publicly confirmed the move, and Singapore's Deputy Prime Minister Gan Kim Yong said Singapore could not confirm the reported halt.",
+    "binding": "no",
+    "source_title": "TechResearchOnline, 30 Nov 2026 (reporting FT and WSJ, 26 Nov 2026)",
+    "source_url": "https://techresearchonline.com/news/nvidia-malaysia-singapore-server-shipments-pause/",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-01",
+    "confidence": "medium"
+   },
+   {
+    "id": "CM-11",
+    "jurisdiction": "MY",
+    "date": "2026-11-24",
+    "date_precision": "day",
+    "kind": "government_response",
+    "actor": "Ministry of Investment, Trade and Industry (MITI)",
+    "title": "Malaysia tells data-centre operators not to serve the seven listed entities",
+    "summary": "MITI said the Malaysian Investment Development Authority (MIDA) will issue a notice to all data-centre operators in Malaysia informing them of the US listing and advising them not to host, lease space to or provide services to the seven listed entities. MITI named Speedmatrix Sdn Bhd and MSFusion Sdn. Bhd. as the two Malaysian entities (Speedmatrix is a wholly owned subsidiary of Singapore-incorporated Megaspeed International Pte. Ltd.) and said MIDA's records show PT Megaspeed International is not a Malaysian entity nor a data-centre operator or tenant in Malaysia. MITI said Malaysia will not allow itself to be used as a channel to circumvent export controls.",
+    "binding": "no",
+    "source_title": "MITI media release, 24 Nov 2026",
+    "source_url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-01",
+    "confidence": "high"
+   },
+   {
+    "id": "CM-10",
+    "jurisdiction": "US",
+    "date": "2026-11-23",
+    "date_precision": "day",
+    "kind": "export_control",
+    "actor": "US Bureau of Industry and Security",
+    "title": "Seven Megaspeed-linked entities in Malaysia, Singapore and Thailand added to the Entity List",
+    "summary": "BIS added seven entities to the Entity List because of the significant risk of their being or becoming involved in the diversion of advanced computing commodities to unauthorised end uses or end users: MSFusion Sdn. Bhd., PT Megaspeed International and Speedmatrix Sdn Bhd (listed under Malaysia); Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd. and Swiftdata Pte. Ltd. (Singapore); and Megaspeed (Thailand) Co., Ltd. A licence is required for all items subject to the Export Administration Regulations, reviewed under a presumption of denial. Alibaba has said the listing of its Apex unit is a mistake.",
+    "binding": "yes",
+    "source_title": "Bureau of Industry and Security, Additions to the Entity List (91 FR 76148)",
+    "source_url": "https://public-inspection.federalregister.gov/2026-23999.pdf",
+    "more_sources": "https://techresearchonline.com/news/nvidia-malaysia-singapore-server-shipments-pause/",
+    "source_language": "en",
+    "verified_on": "2026-12-01",
+    "confidence": "high"
+   },
+   {
+    "id": "CM-01",
+    "jurisdiction": "US",
+    "date": "2026-11-19",
+    "date_precision": "day",
+    "kind": "foreign_rule",
+    "actor": "US Bureau of Industry and Security",
+    "title": "Licences required for advanced AI chips to four ASEAN countries",
+    "summary": "An interim final rule, announced 16 November 2026 and effective on publication on 19 November 2026, requires export licences for advanced semiconductors (advanced Super Intelligence items) shipped to Indonesia, Malaysia, Singapore, Thailand and Brazil, as places with a higher-than-normal risk of diversion. Data centres already providing more than 12 million aggregate total processing performance of remote compute to companies headquartered in Country Group D:5 or Macau have 90 days to obtain authorisation. The rule also formally rescinds the regulations implementing the January 2025 AI Diffusion Rule.",
+    "binding": "yes",
+    "source_title": "Bureau of Industry and Security, interim final rule (91 FR 74970)",
+    "source_url": "https://www.federalregister.gov/d/2026-23529",
+    "more_sources": "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal;https://theedgemalaysia.com/node/826272",
+    "source_language": "en",
+    "verified_on": "2026-12-01",
+    "confidence": "high"
+   },
+   {
     "id": "CM-03",
     "jurisdiction": "MY",
     "date": "2026-11-19",
@@ -6717,36 +6838,19 @@
    {
     "id": "CM-02",
     "jurisdiction": "SG",
-    "date": "2026-11-17",
+    "date": "2026-11-16",
     "date_precision": "day",
     "kind": "government_response",
     "actor": "Government of Singapore",
     "title": "Singapore engages US authorities on the new rule",
-    "summary": "Singapore defended its standing as a trusted business hub, and said it was engaging US authorities to review the details of the new measure.",
+    "summary": "Singapore said it was studying the details of the new US measure, engaging affected companies to understand the potential impact on their businesses, engaging the relevant US authorities on its scope and implementation, and exploring how to facilitate trusted access to advanced semiconductors for Singapore companies. The ministries said Singapore does not condone companies using Singapore to circumvent or violate the laws of other countries, including export controls.",
     "binding": "no",
-    "source_title": "Fortune",
-    "source_url": "https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/",
-    "more_sources": "",
+    "source_title": "MDDI-METI joint media statement, 16 Nov 2026",
+    "source_url": "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/",
+    "more_sources": "https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/",
     "source_language": "en",
-    "verified_on": "2026-11-25",
-    "confidence": "medium"
-   },
-   {
-    "id": "CM-01",
-    "jurisdiction": "US",
-    "date": "2026-11-16",
-    "date_precision": "day",
-    "kind": "foreign_rule",
-    "actor": "US Bureau of Industry and Security",
-    "title": "Licences required for advanced AI chips to four ASEAN countries",
-    "summary": "An interim final rule, effective 19 November 2026, requires export licences for advanced chips and servers shipped to Malaysia, Singapore, Thailand and Indonesia (reports also name Brazil), as places with an \"unacceptable risk of diversion\". Existing data centres providing such services have 90 days to obtain authorisation, and there are global controls on computing access above 12 million aggregate TPP for designated entities, including Chinese companies.",
-    "binding": "yes",
-    "source_title": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal",
-    "more_sources": "https://theedgemalaysia.com/node/826272",
-    "source_language": "en",
-    "verified_on": "2026-11-25",
-    "confidence": "medium"
+    "verified_on": "2026-12-01",
+    "confidence": "high"
    },
    {
     "id": "CM-04",

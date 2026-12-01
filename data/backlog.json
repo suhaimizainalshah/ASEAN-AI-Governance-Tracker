@@ -526,5 +526,11 @@
   "country": "ID",
   "why": "Possible sectoral instruments identified in this sweep. Neither has been verified against a primary source; check the Ministry of Health decree text and the OJK handbook before adding.",
   "priority": "low"
+ },
+ {
+  "item": "Thailand: GT13 campaign — threat actor using autonomous agentic AI to attack enterprise systems (ThaiCERT urgent advisory, 28 Nov 2026)",
+  "country": "TH",
+  "why": "ThaiCERT issued an urgent advisory on 28 Nov 2026 saying threat actor GreyNoise Threat 13 (GT13) uses autonomous agentic AI, combined with human oversight, to accelerate vulnerability scanning, forge administrator session cookies and seize domain-level control, exploiting flaws in Check Point SmartConsole, Citrix NetScaler, Ivanti and Rejetto HFS; at least 22 critical organisations affected via 99+ IP addresses, with Thai government agencies, banks and corporates urged to patch. The AI-agentic attribution is contested: GreyNoise, the primary source for the campaign (confirmed attack activity 17 Oct–2 Nov 2026; 24 Check Point servers compromised across 22 organisations), calls AI use an assessment and explicitly 'not confirmed AI use'; ThaiCERT's account is more categorical. Held until the AI attribution is confirmed by a second primary source, or the campaign can be recorded in a way that separates the confirmed intrusion from the AI claim. Do not assert the AI-agentic claim as fact on ThaiCERT's account alone.",
+  "priority": "high"
  }
 ]
