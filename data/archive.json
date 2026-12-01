@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-11-29",
- "sources": 347,
- "archived": 183,
+ "updated": "2026-12-01",
+ "sources": 411,
+ "archived": 228,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -133,6 +133,12 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://bworldonline.com/the-nation/2026/07/17/764161/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-as-monkeys/": {
+   "snapshot": "https://web.archive.org/web/20260718221040/https://bworldonline.com/the-nation/2026/07/17/764161/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-as-monkeys/",
+   "timestamp": "20260718221040",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://cafebiz.vn/bat-dau-so-nguyen-tien-dat-sn-2004-trong-chuyen-an-dac-biet-lien-quan-1000-tai-khoan-ngan-hang-176260626145803904.chn": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -148,6 +154,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://constructionreviewonline.com/kul2-hyperscale-data-center-cyberjaya-malaysia/": {
+   "snapshot": "https://web.archive.org/web/20260521205446/https://constructionreviewonline.com/kul2-hyperscale-data-center-cyberjaya-malaysia/",
+   "timestamp": "20260521205446",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
   },
   "https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/": {
    "snapshot": "https://web.archive.org/web/20260311195103/https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/",
@@ -170,6 +182,12 @@
    "snapshot": "https://web.archive.org/web/20260507094016/https://danviet.vn/tin-showbiz-24h-nsnd-xuan-bac-ve-tham-que-ly-hai-buc-xuc-vi-bi-gia-mao-d1423272.html",
    "timestamp": "20260507094016",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://dci-indonesia.com/data-centers": {
+   "snapshot": "https://web.archive.org/web/20261012135930/https://dci-indonesia.com/data-centers",
+   "timestamp": "20261012135930",
+   "checked": "2026-12-01",
    "how": "already in the archive"
   },
   "https://dig.watch/resource/laos-law-on-electronic-data-protection-no-25-na": {
@@ -312,6 +330,12 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://iesr.or.id/en/iesr-supports-temporary-shutdown-of-bdx-data-center-in-jatiluhur-urges-government-to-immediately-issue-ai-safeguard-regulations-and-green-data-center-standards/": {
+   "snapshot": "https://web.archive.org/web/20261007161248/https://iesr.or.id/en/iesr-supports-temporary-shutdown-of-bdx-data-center-in-jatiluhur-urges-government-to-immediately-issue-ai-safeguard-regulations-and-green-data-center-standards/",
+   "timestamp": "20261007161248",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://incidentdatabase.ai/cite/1127/": {
    "snapshot": "https://web.archive.org/web/20261031012919/https://incidentdatabase.ai/cite/1127/",
    "timestamp": "20261031012919",
@@ -436,6 +460,18 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://jawawa.id/newsitem/hoax-video-of-purbaya-banning-public-from-joining-non-government-grant-programmes-1783497960": {
+   "snapshot": "https://web.archive.org/web/20261201094018/https://jawawa.id/newsitem/hoax-video-of-purbaya-banning-public-from-joining-non-government-grant-programmes-1783497960",
+   "timestamp": "20261201094018",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784": {
+   "snapshot": "https://web.archive.org/web/20261201094214/https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784",
+   "timestamp": "20261201094214",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "https://journal.privietlab.org/index.php/IJLGR/article/view/2300": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -447,11 +483,29 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://kiripost.com/stories/cambodia-deepfake-porn-targets-cambodian-women-calls-grow-data-protection-law": {
+   "snapshot": "https://web.archive.org/web/20260617135811/https://kiripost.com/stories/cambodia-deepfake-porn-targets-cambodian-women-calls-grow-data-protection-law",
+   "timestamp": "20260617135811",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://lifenewsagency.com/election-deepfakes-dangerously-accessible-mcca/": {
+   "snapshot": "https://web.archive.org/web/20261201094443/https://lifenewsagency.com/election-deepfakes-dangerously-accessible-mcca/",
+   "timestamp": "20261201094443",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "https://limgroup.com.kh/overview-of-the-law-on-technology-enabled-scams/": {
    "snapshot": "https://web.archive.org/web/20260609015116/https://limgroup.com.kh/overview-of-the-law-on-technology-enabled-scams/",
    "timestamp": "20260609015116",
    "checked": "2026-11-29",
    "how": "already in the archive"
+  },
+  "https://malaysia-ai.my/?p=3490": {
+   "snapshot": "https://web.archive.org/web/20261201094547/https://malaysia-ai.my/barisan-nasional-deputy-warns-of-ai-made-fake-video-offering-rm25000/",
+   "timestamp": "20261201094547",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://malaysia-ai.my/glossary/ai-roadmap/": {
    "snapshot": "https://web.archive.org/web/20261129112936/https://malaysia-ai.my/glossary/ai-roadmap/",
@@ -581,20 +635,74 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://oecd.ai/en/incidents/2026-02-25-6b6d": {
+   "snapshot": "https://web.archive.org/web/20260711180107/https://oecd.ai/en/incidents/2026-02-25-6b6d",
+   "timestamp": "20260711180107",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://oecd.ai/en/incidents/2026-05-01-a290": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://oecd.ai/en/incidents/2026-05-18-40c8": {
+   "snapshot": "https://web.archive.org/web/20261201093349/https://oecd.ai/en/incidents/2026-05-18-40c8",
+   "timestamp": "20261201093349",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-06-18-27a2": {
+   "snapshot": "https://web.archive.org/web/20261201093818/https://oecd.ai/en/incidents/2026-06-18-27a2",
+   "timestamp": "20261201093818",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-06-21-2ada": {
+   "snapshot": "https://web.archive.org/web/20261201093855/https://oecd.ai/en/incidents/2026-06-21-2ada",
+   "timestamp": "20261201093855",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-06-30-859a": {
+   "snapshot": "https://web.archive.org/web/20261201093937/https://oecd.ai/en/incidents/2026-06-30-859a",
+   "timestamp": "20261201093937",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-07-07-5a78": {
+   "snapshot": "https://web.archive.org/web/20261201093524/https://oecd.ai/en/incidents/2026-07-07-5a78",
+   "timestamp": "20261201093524",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-07-10-acb9": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://oecd.ai/en/incidents/2026-07-14-30f1": {
+   "snapshot": "https://web.archive.org/web/20261201094734/https://oecd.ai/en/incidents/2026-07-14-30f1",
+   "timestamp": "20261201094734",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-07-22-0c74": {
+   "snapshot": "https://web.archive.org/web/20261201094114/https://oecd.ai/en/incidents/2026-07-22-0c74",
+   "timestamp": "20261201094114",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "https://oecd.ai/en/incidents/2026-07-22-813e": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oecd.ai/en/incidents/2026-07-31-b86c": {
+   "snapshot": "https://web.archive.org/web/20261201093433/https://oecd.ai/en/incidents/2026-07-31-b86c",
+   "timestamp": "20261201093433",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-09-11-3c86": {
    "checked": "2026-11-26",
@@ -605,6 +713,18 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oecd.ai/en/incidents/2026-09-30-bf92": {
+   "snapshot": "https://web.archive.org/web/20261201093713/https://oecd.ai/en/incidents/2026-09-30-bf92",
+   "timestamp": "20261201093713",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-10-02-69a4": {
+   "snapshot": "https://web.archive.org/web/20261201094336/https://oecd.ai/en/incidents/2026-10-02-69a4",
+   "timestamp": "20261201094336",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-10-03-5696": {
    "checked": "2026-11-26",
@@ -630,6 +750,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/": {
+   "snapshot": "https://web.archive.org/web/20261029175119/https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/",
+   "timestamp": "20261029175119",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
   },
   "https://opendevelopmentcambodia.net/cambodias-path-to-a-personal-data-protection-law-highlights-from-cambodias-first-national-conference-on-personal-data-protection-2025/": {
    "snapshot": "https://web.archive.org/web/20260307091450/https://opendevelopmentcambodia.net/cambodias-path-to-a-personal-data-protection-law-highlights-from-cambodias-first-national-conference-on-personal-data-protection-2025/",
@@ -664,6 +790,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://public-inspection.federalregister.gov/2026-23999.pdf": {
+   "snapshot": "https://web.archive.org/web/20261124015138/https://public-inspection.federalregister.gov/2026-23999.pdf",
+   "timestamp": "20261124015138",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
   },
   "https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025": {
    "snapshot": "https://web.archive.org/web/20261129111344/https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025",
@@ -716,6 +848,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://techresearchonline.com/news/nvidia-malaysia-singapore-server-shipments-pause/": {
+   "snapshot": "https://web.archive.org/web/20261201093128/https://techresearchonline.com/news/nvidia-malaysia-singapore-server-shipments-pause/",
+   "timestamp": "20261201093128",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://theedgemalaysia.com/node/812609": {
    "snapshot": "https://web.archive.org/web/20260730064201/https://theedgemalaysia.com/node/812609",
@@ -810,6 +948,42 @@
    "checked": "2026-11-29",
    "how": "saved by this tracker"
   },
+  "https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/": {
+   "snapshot": "https://web.archive.org/web/20260210191924/https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/",
+   "timestamp": "20260210191924",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://w.media/digital-edge-tops-out-cgk1-inks-1-45gw-power-deal/": {
+   "snapshot": "https://web.archive.org/web/20260710174511/https://w.media/digital-edge-tops-out-cgk1-inks-1-45gw-power-deal/",
+   "timestamp": "20260710174511",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://w.media/edgeconnex-expands-footprint-into-malaysia-with-plans-for-300-mw-data-centers-in-3-key-locations/": {
+   "snapshot": "https://web.archive.org/web/20251007073619/https://w.media/edgeconnex-expands-footprint-into-malaysia-with-plans-for-300-mw-data-centers-in-3-key-locations/",
+   "timestamp": "20251007073619",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://w.media/firmus-dayone-to-co-develop-360mw-nvidia-ai-factory-in-batam/": {
+   "snapshot": "https://web.archive.org/web/20260722103136/https://w.media/firmus-dayone-to-co-develop-360mw-nvidia-ai-factory-in-batam/",
+   "timestamp": "20260722103136",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/": {
+   "snapshot": "https://web.archive.org/web/20261122145847/https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/",
+   "timestamp": "20261122145847",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/": {
+   "snapshot": "https://web.archive.org/web/20261122145931/https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
+   "timestamp": "20261122145931",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/singapore-sports-school-students-attacked-with-nude-deepfakes": {
    "snapshot": "https://web.archive.org/web/20260217203527/https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/singapore-sports-school-students-attacked-with-nude-deepfakes",
    "timestamp": "20260217203527",
@@ -826,6 +1000,18 @@
    "snapshot": "https://web.archive.org/web/20260930110242/https://www.aiti.gov.bn/regulatory/ai-governance-and-ethics/",
    "timestamp": "20260930110242",
    "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
+  "https://www.akp.gov.kh/post/detail/366934": {
+   "snapshot": "https://web.archive.org/web/20260419025945/https://www.akp.gov.kh/post/detail/366934",
+   "timestamp": "20260419025945",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.akp.gov.kh/post/detail/367017": {
+   "snapshot": "https://web.archive.org/web/20260419014905/https://www.akp.gov.kh/post/detail/367017",
+   "timestamp": "20260419014905",
+   "checked": "2026-12-01",
    "how": "already in the archive"
   },
   "https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal": {
@@ -891,6 +1077,22 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.businesstoday.com.my/2026/10/02/mcmc-probes-ai-manipulated-footage-of-tun-mahathir-grieving-tun-siti/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "The target server blocks access to https://www.businesstoday.com.my/2026/10/02/mcmc-probes-ai-manipulated-footage-of-tun-mahathir-grieving-tun-siti/. (HTTP status=403)"
+  },
+  "https://www.bw-digital.com/solutions/": {
+   "snapshot": "https://web.archive.org/web/20260807112531/https://www.bw-digital.com/solutions/",
+   "timestamp": "20260807112531",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.byteseu.com/2126649/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "The target server returned a service unavailable error for https://www.byteseu.com/2126649/. (HTTP status=503)"
+  },
   "https://www.channelnewsasia.com/singapore/singapore-sports-school-deepfake-nude-images-students-police-investigating-4742506": {
    "snapshot": "https://web.archive.org/web/20261023065057/https://www.channelnewsasia.com/singapore/singapore-sports-school-deepfake-nude-images-students-police-investigating-4742506",
    "timestamp": "20261023065057",
@@ -932,6 +1134,12 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://www.datacenterdynamics.com/en/news/dci-indonesia-launches-second-building-at-600mw-campus-outside-jakarta/": {
+   "snapshot": "https://web.archive.org/web/20250607063510/https://www.datacenterdynamics.com/en/news/dci-indonesia-launches-second-building-at-600mw-campus-outside-jakarta/",
+   "timestamp": "20250607063510",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.datacenterdynamics.com/en/news/singapore-govt-allocates-200mw-of-power-for-four-data-center-developers-on-jurong-island/": {
    "snapshot": "https://web.archive.org/web/20261021182250/https://www.datacenterdynamics.com/en/news/singapore-govt-allocates-200mw-of-power-for-four-data-center-developers-on-jurong-island/",
    "timestamp": "20261021182250",
@@ -943,6 +1151,12 @@
    "timestamp": "20261019131443",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.detectdeepfakes.com/examples/datuk-seri-mohamad-hasan-1i4qtz": {
+   "snapshot": "https://web.archive.org/web/20261201094610/https://www.detectdeepfakes.com/examples/datuk-seri-mohamad-hasan-1i4qtz",
+   "timestamp": "20261201094610",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://www.digital.gov.my/api/file/file/17012026_PRESS%20RELEASE_ADGMIN%20WELCOMES%20THE%20ADOPTION%20OF%20DECLARATION%20ON%20ESTABLISHMENT%20OF%20ASEAN%20AI%20SAFETY%20NETWORK.docx.pdf": {
    "snapshot": "https://web.archive.org/web/20261129112538/https://www.digital.gov.my/api/file/file/17012026_PRESS%20RELEASE_ADGMIN%20WELCOMES%20THE%20ADOPTION%20OF%20DECLARATION%20ON%20ESTABLISHMENT%20OF%20ASEAN%20AI%20SAFETY%20NETWORK.docx.pdf",
@@ -995,6 +1209,17 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.facebook.com/plodscam/posts/pfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l": {
+   "snapshot": "https://web.archive.org/web/20261201094832/https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fplodscam%2Fposts%2Fpfbid0MJVtLaFoCDxjrrVdog6mxaV5jQ7a6yNsKFBiTrrCRLUqEeP1XWjx4HyWnhAPG1D6l",
+   "timestamp": "20261201094832",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://www.federalregister.gov/d/2026-23529": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.federalregister.gov/d/2026-23529\",\"job_id\":null,\"message\":\"The same snapshot had been made 90 hours, 4 minutes ago. You can make new capture"
   },
   "https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year": {
    "snapshot": "https://web.archive.org/web/20260724014047/https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year",
@@ -1087,6 +1312,12 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf": {
+   "snapshot": "https://web.archive.org/web/20261201094903/https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf",
+   "timestamp": "20261201094903",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "https://www.khaleejtimes.com/world/asia/malaysian-customs-foil-13-million-ai-chip-smuggling": {
    "snapshot": "https://web.archive.org/web/20260711053237/https://www.khaleejtimes.com/world/asia/malaysian-customs-foil-13-million-ai-chip-smuggling",
    "timestamp": "20260711053237",
@@ -1097,6 +1328,12 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026": {
+   "snapshot": "https://web.archive.org/web/20261201094931/https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
+   "timestamp": "20261201094931",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729": {
    "snapshot": "https://web.archive.org/web/20250826191321/https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729",
@@ -1173,6 +1410,18 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/": {
+   "snapshot": "https://web.archive.org/web/20261117050144/https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/",
+   "timestamp": "20261117050144",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-pofma-action-on-allegedly-ai-generated-youtube-video-on-17-january-2026-about-prime-minister-wong/": {
+   "snapshot": "https://web.archive.org/web/20261201093612/https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-pofma-action-on-allegedly-ai-generated-youtube-video-on-17-january-2026-about-prime-minister-wong/",
+   "timestamp": "20261201093612",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "https://www.mddi.gov.sg/newsroom/national-artificial-intelligence-strategy-unveiled/": {
    "snapshot": "https://web.archive.org/web/20260715160858/https://www.mddi.gov.sg/newsroom/national-artificial-intelligence-strategy-unveiled/",
    "timestamp": "20260715160858",
@@ -1197,6 +1446,12 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://www.mha.gov.sg/media-room/newsroom/investigation-findings-on-social-media-posts-targeting-singapore-indian-community-and-measures-against-external-influences/": {
+   "snapshot": "https://web.archive.org/web/20260829011520/https://www.mha.gov.sg/media-room/newsroom/investigation-findings-on-social-media-posts-targeting-singapore-indian-community-and-measures-against-external-influences/",
+   "timestamp": "20260829011520",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.mha.gov.sg/media-room/newsroom/provisions-in-the-online-criminal-harms-act-on-codes-of-practice-and-implementation-directives-to-come-into-force-on-24-june-2024/": {
    "snapshot": "https://web.archive.org/web/20260524161107/https://www.mha.gov.sg/media-room/newsroom/provisions-in-the-online-criminal-harms-act-on-codes-of-practice-and-implementation-directives-to-come-into-force-on-24-june-2024/",
    "timestamp": "20260524161107",
@@ -1214,6 +1469,12 @@
    "timestamp": "20261129113015",
    "checked": "2026-11-29",
    "how": "saved by this tracker"
+  },
+  "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf": {
+   "snapshot": "https://web.archive.org/web/20261126060629/https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf",
+   "timestamp": "20261126060629",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
   },
   "https://www.mj.gov.tl/files/2026/Esbosu%20Lei%20Protesaun%20Dadus%20Pessoais.pdf": {
    "snapshot": "https://web.archive.org/web/20261003033100/https://www.mj.gov.tl/files/2026/Esbosu%20Lei%20Protesaun%20Dadus%20Pessoais.pdf",
@@ -1245,10 +1506,22 @@
    "checked": "2026-11-29",
    "how": "saved by this tracker"
   },
+  "https://www.nextdc.com/news/nextdc-goes-live-with-kl1-kuala-lumpur-launching-strategic-ai-ready-data-centre-in-southeast-asia": {
+   "snapshot": "https://web.archive.org/web/20261114012627/https://www.nextdc.com/news/nextdc-goes-live-with-kl1-kuala-lumpur-launching-strategic-ai-ready-data-centre-in-southeast-asia",
+   "timestamp": "20261114012627",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.nst.com.my/amp/news/nation/2026/01/1362886/mcmc-lifts-temporary-restriction-grok-app": {
    "snapshot": "https://web.archive.org/web/20260211232021/https://www.nst.com.my/amp/news/nation/2026/01/1362886/mcmc-lifts-temporary-restriction-grok-app",
    "timestamp": "20260211232021",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.petromindo.com/news/article/dcii-launches-9-mw-data-center-in-surabaya-to-expand-eastern-indonesia-footprint": {
+   "snapshot": "https://web.archive.org/web/20260414063256/https://www.petromindo.com/news/article/dcii-launches-9-mw-data-center-in-surabaya-to-expand-eastern-indonesia-footprint",
+   "timestamp": "20260414063256",
+   "checked": "2026-12-01",
    "how": "already in the archive"
   },
   "https://www.philstar.com/headlines/2026/02/04/2505550/pnp-warns-public-vs-ai-love-scams": {
@@ -1327,6 +1600,16 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.reuters.com/world/asia-pacific/indonesian-governor-orders-halt-data-centre-project-by-singapores-bdx-due-lack-2026-09-30/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "The target server requires authentication to access https://www.reuters.com/world/asia-pacific/indonesian-governor-orders-halt-data-centre-project-by-singapores-bdx-due-lack-2026-09-30/. (HTTP status="
+  },
+  "https://www.reuters.com/world/china/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-2026-07-16/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "The target server requires authentication to access https://www.reuters.com/world/china/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-2026-07-16/. (HTTP status=401)"
+  },
   "https://www.rfi.fr/en/international-news/20250115-thai-pm-says-nearly-fell-for-foreign-leader-phone-scam": {
    "snapshot": "https://web.archive.org/web/20261031005402/https://www.rfi.fr/en/international-news/20250115-thai-pm-says-nearly-fell-for-foreign-leader-phone-scam",
    "timestamp": "20261031005402",
@@ -1338,6 +1621,18 @@
    "timestamp": "20250929132436",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.scoop.my/news/299810/mcmc-probes-ai-manipulated-footage-of-grieving-tun-mahathir/": {
+   "snapshot": "https://web.archive.org/web/20261002093104/https://www.scoop.my/news/299810/mcmc-probes-ai-manipulated-footage-of-grieving-tun-mahathir/",
+   "timestamp": "20261002093104",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://www.sgpc.gov.sg/api/file/getfile/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf?path=/sgpcmedia/media_releases/ccs/press_release/P-20260930-1/attachment/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf": {
+   "snapshot": "https://web.archive.org/web/20261201093650/https://www.sgpc.gov.sg/api/file/getfile/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf?path=/sgpcmedia/media_releases/ccs/press_release/P-20260930-1/attachment/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf",
+   "timestamp": "20261201093650",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://www.telecompaper.com/news/deepfake-images-sent-to-multiple-government-agencies-in-singapore--1520694": {
    "checked": "2026-11-26",
