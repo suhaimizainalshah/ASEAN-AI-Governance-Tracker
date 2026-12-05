@@ -148,6 +148,24 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .glance div:last-child{border-right:0}
 .glance b{display:block;font:700 1.7rem/1.1 var(--serif);font-variant-numeric:tabular-nums}
 .glance span{font-size:.85rem;color:var(--muted)}
+/* Question-led summary (Cases and Compute tabs, December 2026): a
+ * plain-language question, a one-sentence answer, large stat cards with a
+ * one-line explanation each, then the records the data supports. Numbers are
+ * computed from the tracker's own rows at render time, never typed in. */
+.qblock{border:1px solid var(--line);background:var(--surface);border-radius:8px;box-shadow:var(--sh-card);padding:1.1rem 1.2rem;margin-bottom:1.1rem}
+.qblock .q{font:700 1.35rem/1.3 var(--serif);margin:0 0 .35rem}
+.qblock .a{margin:0 0 .9rem;max-width:78ch}
+.qcards{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin:0 0 .9rem}
+.qcard{border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:.8rem .95rem}
+.qcard .n{display:block;font:700 1.9rem/1.15 var(--serif);font-variant-numeric:tabular-nums}
+.qcard .l{display:block;font-size:.88rem;color:var(--muted);margin-top:.3rem;line-height:1.45}
+.qblock .records{margin:0}
+.qblock .records h3{font:700 1rem var(--sans);margin:0 0 .35rem}
+.qblock .records ul{margin:0;padding-left:1.15rem}
+.qblock .records li{margin:.18rem 0;font-size:.93rem}
+.qblock .src-line{margin:.8rem 0 0;font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.6rem}
+@media (max-width:980px){.qcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.qcards{grid-template-columns:1fr}.qblock .q{font-size:1.2rem}}
 /* tile map: "Where the rows are" box above the Cases and Policies lists */
 .map-box{border:1px solid var(--line);background:var(--surface);border-radius:4px;box-shadow:var(--sh-card);padding:1rem 1.1rem;margin-bottom:1.1rem}
 .map-box h2{font-size:1.15rem;margin-bottom:.6rem}
@@ -831,11 +849,65 @@ function renderMap(container) {
   });
 }
 
+/* Question-led summary for the main tracker view (December 2026): a
+ * plain-language question, a one-sentence answer, large stat cards with a
+ * one-line explanation each, then the records the data supports. Every
+ * number is computed from the tracker's own rows here, so the block stays
+ * right as the data grows; verified rows and the backlog queue are kept
+ * separate and labelled. Shown only when no filter is active. */
+function renderIntro() {
+  const answered = INC.filter(i => i.responses.length).length;
+  const bindR = RESP.filter(r => r.binding === 'yes').length;
+  const inForce = POL.filter(p => p.status === 'in_force').length;
+  const bindP = POL.filter(p => p.binding === 'yes').length;
+  const nCountries = new Set(INC.map(i => i.country)).size;
+  const nJur = new Set(POL.filter(p => p.jurisdiction !== 'ASEAN').map(p => p.jurisdiction)).size;
+  const highQ = DATA.backlog.filter(b => b.priority === 'high').length;
+  const firstCase = [...INC].sort((a, b) => a.ts - b.ts)[0];
+  const lastCase = [...INC].sort((a, b) => b.ts - a.ts)[0];
+  const firstPol = [...POL].sort((a, b) => a.ts - b.ts)[0];
+  const byCountry = {};
+  INC.forEach(i => { byCountry[i.country] = (byCountry[i.country] || 0) + 1; });
+  const mostCases = Object.entries(byCountry).sort((a, b) => b[1] - a[1])[0];
+  const maxResp = Math.max(0, ...INC.map(i => i.responses.length));
+  const mostResp = INC.filter(i => i.responses.length === maxResp).map(i => i.id);
+  const lags = INC.map(i => i.firstLag).filter(x => x !== null);
+  const sameDay = lags.filter(x => x === 0).length;
+  const slowest = INC.filter(i => i.firstLag !== null).sort((a, b) => b.firstLag - a.firstLag)[0];
+  const longest = INC.filter(i => i.restrictDays !== null).sort((a, b) => b.restrictDays - a.restrictDays)[0];
+  const byTheme = {};
+  INC.forEach(i => i.themes.forEach(t => { byTheme[t] = (byTheme[t] || 0) + 1; }));
+  const topTheme = Object.entries(byTheme).sort((a, b) => b[1] - a[1])[0];
+  const rowLink = id => `<a href="#cases?q=${encodeURIComponent(id)}">${esc(id)}</a>`;
+  const card = (n, l) => `<div class="qcard"><span class="n num">${n}</span><span class="l">${l}</span></div>`;
+  const records = [
+    mostCases ? `<li><b>Most cases:</b> ${esc(CT[mostCases[0]])} — ${mostCases[1]}.</li>` : '',
+    maxResp ? `<li><b>Most responses on one case:</b> ${mostResp.map(rowLink).join(' and ')} — ${maxResp} each.</li>` : '',
+    lags.length ? `<li><b>Fastest first response:</b> same day, in ${sameDay} of ${lags.length} cases where both dates are known to the day. (The official statement can itself be the earliest record.)</li>` : '',
+    slowest ? `<li><b>Longest wait for a first response:</b> ${rowLink(slowest.id)} — ${plural(slowest.firstLag, 'day')}.</li>` : '',
+    longest ? `<li><b>Longest access restriction:</b> ${rowLink(longest.id)} — ${plural(longest.restrictDays, 'day')}.</li>` : '',
+    topTheme ? `<li><b>Biggest theme:</b> ${esc(THEME[topTheme[0]])} — ${topTheme[1]} of ${INC.length} cases.</li>` : '',
+    firstCase ? `<li><b>Earliest case:</b> ${rowLink(firstCase.id)} — ${esc(fmt(firstCase.date, firstCase.date_precision))}.</li>` : ''
+  ].filter(Boolean).join('');
+  return `<section class="qblock" aria-label="The tracker at a glance">
+    <p class="q">When AI goes wrong in Southeast Asia, who acts — and how fast?</p>
+    <p class="a">Governments answered ${answered} of the ${INC.length} recorded cases, with ${bindR} binding actions among ${RESP.length} official responses, while ${DATA.backlog.length} further items are still queued for verification.</p>
+    <div class="qcards" role="group" aria-label="Headline counts">
+      ${card(INC.length, `cases — recorded across ${nCountries} of the 11 member states, from ${esc(fmt(firstCase.date, firstCase.date_precision))} to ${esc(fmt(lastCase.date, lastCase.date_precision))}.`)}
+      ${card(RESP.length, `official responses — ${bindR} binding, ${RESP.length - bindR} non-binding; ${INC.length - answered} cases have no recorded response.`)}
+      ${card(POL.length, `policies — ${inForce} in force and ${bindP} binding, across ${nJur === 11 ? 'all 11 member states' : nJur + ' of the 11 member states'} and ASEAN regional action.`)}
+      ${card(DATA.backlog.length, `queued for verification — ${highQ} of them high priority; nothing in the queue is asserted.`)}
+    </div>
+    <div class="records"><h3>Records in this version</h3><ul>${records}</ul></div>
+    <p class="src-line">Counts from the tracker&rsquo;s own rows, verified ${esc(fmt(DATA.meta.verified, 'day'))}. Cases cover ${esc(fmt(firstCase.date, firstCase.date_precision))} to ${esc(fmt(lastCase.date, lastCase.date_precision))}; the earliest policy dates to ${esc(fmt(firstPol.date, firstPol.date_precision))}.</p>
+  </section>`;
+}
 function renderCases() {
   const all = INC.filter(i => matchCase(i));
   const list = sortedCases(all);
   const nR = list.reduce((n, i) => n + i.responses.length, 0);
-  $('#panel-cases').innerHTML = `<h2 class="sr" style="position:absolute;left:-9999px">Cases</h2><section class="map-box" aria-label="Coverage by country"><h2>Coverage by country</h2><div id="map-cases"></div></section>${renderGlance(list.length, nR, POL.filter(p => !state.c.size || state.c.has(p.jurisdiction)).length)}
+  const noFilters = !state.c.size && !state.t && !state.rt && !state.b && !state.f && !state.q.trim();
+  $('#panel-cases').innerHTML = `<h2 class="sr" style="position:absolute;left:-9999px">Cases</h2>${noFilters ? renderIntro() : ''}<section class="map-box" aria-label="Coverage by country"><h2>Coverage by country</h2><div id="map-cases"></div></section>${renderGlance(list.length, nR, POL.filter(p => !state.c.size || state.c.has(p.jurisdiction)).length)}
     <div class="resultbar"><span>Showing ${list.length} of ${INC.length} cases, newest first unless sorted otherwise.</span></div>${chipsHTML()}
     ${list.length ? list.map(caseHTML).join('') : '<div class="empty">No cases match these filters. Remove a filter or reset to see everything.</div>'}`;
   renderMap($('#map-cases'));

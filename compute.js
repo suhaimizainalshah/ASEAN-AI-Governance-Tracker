@@ -137,15 +137,41 @@
       <p class="pf-cover"><strong>Checked so far: ${done} of ${all}.</strong> "Not checked yet" is a gap in this tracker, not a judgement about the country.</p>
       ${notes ? `<h4 class="pf-h">What was found</h4><ul class="pf-notes">${notes}</ul>` : ""}`;
   }
-  function glance(C) {
-    const R = ratioRows(C.capacity), top = R[0], big = [...C.capacity].filter(r => r.firm === "Cushman & Wakefield").sort((a, b) => ((+b.operational_mw || 0) + (+b.under_construction_mw || 0) + (+b.planned_mw || 0)) - ((+a.operational_mw || 0) + (+a.under_construction_mw || 0) + (+a.planned_mw || 0)))[0];
+  /* ---------- at a glance: a question, a one-sentence answer, stat cards, records ----------
+     Same pattern as the main tracker view: every number is computed from this
+     tab's own rows here, so the block stays right as the data grows. Verified
+     rows and what is still unchecked are kept separate and labelled. */
+  function intro(C, meta) {
     const tot = r => (+r.operational_mw || 0) + (+r.under_construction_mw || 0) + (+r.planned_mw || 0);
-    const card = (n, l, href) => `<a class="cp-card" href="${href}"><span class="cp-n">${n}</span><span class="cp-l">${l}</span></a>`;
-    return `<div class="cp-glance" aria-label="At a glance">
-      ${big ? card(fmt(tot(big)) + " MW", `${esc(full(big))}: running, being built and planned`, "#cp-capacity") : ""}
-      ${top ? card(top.ratio.toFixed(1) + " ×", `${esc(top.name)}: planned capacity compared with what runs now`, "#cp-ratio") : ""}
-      ${card(String(C.measures.length), "Rules, responses and cases about chips", "#cp-chips")}
-      ${card(`${(C.profile || []).length} of ${MEMBERS.length * PQ.length}`, "Questions checked in the profile", "#cp-profile")}</div>`;
+    const R = ratioRows(C.capacity), top = R[0];
+    const big = [...C.capacity].filter(r => r.firm === "Cushman & Wakefield").sort((a, b) => tot(b) - tot(a))[0];
+    const opTop = [...C.capacity].filter(r => +r.operational_mw > 0).sort((a, b) => (+b.operational_mw) - (+a.operational_mw))[0];
+    const bigSite = [...C.sites].filter(r => +r.capacity_mw > 0).sort((a, b) => (+b.capacity_mw) - (+a.capacity_mw))[0];
+    const byJur = {}; C.measures.forEach(m => { byJur[m.jurisdiction] = (byJur[m.jurisdiction] || 0) + 1; });
+    const topJur = Object.entries(byJur).sort((a, b) => b[1] - a[1])[0];
+    const prof = C.profile || [], profTotal = MEMBERS.length * PQ.length;
+    const stCount = s => C.sites.filter(x => x.status === s).length;
+    const mDates = C.measures.map(m => m.date).sort();
+    const asOf = C.capacity.map(r => r.as_of).filter(Boolean).sort();
+    const card = (n, l) => `<div class="qcard"><span class="n">${n}</span><span class="l">${l}</span></div>`;
+    const records = [];
+    if (opTop) records.push(`<li><strong>Largest running market:</strong> ${esc(full(opTop))} — ${fmt(opTop.operational_mw)} MW operational (${esc(opTop.firm)}, ${esc(when(opTop.as_of, "month"))}).</li>`);
+    if (bigSite) records.push(`<li><strong>Largest named project:</strong> ${esc(bigSite.name)} — ${fmt(bigSite.capacity_mw)} MW ${bigSite.status === "announced" ? "planned at full build-out" : esc(STATUS[bigSite.status] || bigSite.status).toLowerCase()} (${esc(CT[bigSite.country] || bigSite.country)}; ${esc(bigSite.confidence)} confidence).</li>`);
+    if (top) records.push(`<li><strong>Fastest-growing pipeline:</strong> <a href="#cp-ratio">${esc(top.name)}</a> — ${top.ratio.toFixed(1)} times more capacity planned or being built than running (Cushman &amp; Wakefield, mid-2026).</li>`);
+    if (topJur) records.push(`<li><strong>Most chip measures:</strong> ${esc(CT[topJur[0]] || topJur[0])} — ${topJur[1]} of ${C.measures.length}.</li>`);
+    records.push(`<li><strong>Profile so far:</strong> ${prof.length ? [...new Set(prof.map(r => r.country))].map(c => esc(CT[c])).join(" and ") : "no country yet"} — ${prof.length} answers, ${profTotal - prof.length} questions still unchecked.</li>`);
+    return `<div class="qblock" aria-label="Compute at a glance">
+      <p class="q">Southeast Asia&rsquo;s data centres are growing fast, but scattered across countries, firms and languages &mdash; can the region&rsquo;s compute be pooled, and checked?</p>
+      <p class="a">It is growing, and unevenly: ${opTop ? esc(full(opTop)) + " alone has " + fmt(opTop.operational_mw) + " MW running" : "capacity is concentrated in a few markets"}${top ? ", " + esc(top.name) + " has " + top.ratio.toFixed(1) + " times more capacity planned than running" : ""}, and only ${prof.length} of ${profTotal} checks on whether any of it can be verified have been answered.</p>
+      <div class="qcards" role="group" aria-label="Headline counts">
+        ${card(String(C.sites.length), `named data centre projects — ${stCount("operational")} operational, ${stCount("under_construction")} under construction, ${stCount("announced")} announced and ${stCount("approved")} approved.`)}
+        ${card(String(C.measures.length), `chip measures — rules, responses and cases about where AI chips go${mDates.length ? ", " + esc(when(mDates[0], mDates[0].length > 7 ? "day" : "month")) + " to " + esc(when(mDates[mDates.length - 1], mDates[mDates.length - 1].length > 7 ? "day" : "month")) : ""}.`)}
+        ${big ? card(fmt(tot(big)) + " MW", `${esc(full(big))}: running, being built and planned — the largest market total, from ${esc(big.firm)}, ${esc(when(big.as_of, "month"))}.`) : ""}
+        ${card(`${prof.length} of ${profTotal}`, "profile questions checked on whether compute can be verified; there is no total and no ranking.")}
+      </div>
+      <div class="records"><h3>Records in this version</h3><ul>${records.join("")}</ul></div>
+      <p class="src-line">Every number above comes from this tab&rsquo;s own rows, verified ${esc(when(meta.verified, "day"))}. Capacity figures are dated ${asOf.length ? esc(when(asOf[0], "month")) + " to " + esc(when(asOf[asOf.length - 1], "month")) : "in the table below"}, each from one named firm; figures from different firms are never added together.</p>
+    </div>`;
   }
   function render(panel, D) {
     const C = (D && D.compute) || { capacity: [], sites: [], measures: [], profile: [] };
@@ -153,9 +179,9 @@
     const total = Object.values(langs).reduce((a, b) => a + b, 0) || 1;
     panel.innerHTML = `<div class="cp">
       <header class="cp-head"><h2>Compute: chips, data centres and verification</h2>
+        ${intro(C, D.meta)}
         <p>AI governance and safety depend on <strong>compute</strong>: the chips and data centres that train and run AI. Southeast Asia is now one of the world's fastest-growing places for them,
         so rules about where chips go, and how anyone could check what runs on them, increasingly concern this region. This tab records what is <strong>published</strong>, says what is <strong>not</strong>, and explains what could be checked.</p>
-        ${glance(C)}
         <nav class="cp-toc" aria-label="On this tab">${[["cp-capacity", "Capacity"], ["cp-ratio", "Planned versus running"], ["cp-profile", "Can it be checked?"], ["cp-sites", "Projects"], ["cp-chips", "Chips"],
           ["cp-signals", "When it isn't in the news"], ["cp-verify", "Verification"], ["cp-langs", "Languages"], ["cp-data", "Data"]].map(([h, l]) => `<a href="#${h}">${l}</a>`).join("")}</nav></header>
 
