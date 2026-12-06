@@ -77,6 +77,20 @@ exclude = [
   # these sources when added, so this is a checker limit, not a dead link.
   "www\\.lsp\\.moic\\.gov\\.la",
   "www\\.digital\\.gov\\.my",
+  # benar-tanya.suhaimizainalshah.workers.dev/mcp is an MCP server endpoint:
+  # it only accepts POST (Streamable HTTP) and answers 405 Method Not Allowed
+  # to the GET requests a link checker sends. That is correct MCP behaviour,
+  # not a dead link: the endpoint is live (verified by a 6/6 smoke test and
+  # by a real Perplexity connector call, 6 Dec 2026). Re-check if the checker
+  # ever learns to POST.
+  "benar-tanya\\.suhaimizainalshah\\.workers\\.dev/mcp",
+  # medianews.tech times out for automated checkers (lychee and curl,
+  # 6 Dec 2026, PR #27 link-check run) but loads for a reader: the article
+  # was read in full via a text fetch on 6 Dec 2026. The underlying story
+  # is a Malay Mail piece, so re-source the row to the Malay Mail original
+  # in the next data update (responses/84, attached to MY-I-04):
+  # https://www.malaymail.com/news/malaysia/2026/11/17/over-13000-deepfakes-taken-down-since-2024-including-1178-targeting-political-leaders/243579
+  "medianews\\.tech",
   # Sucuri bot challenge: 307 with no usable redirect target (checked 23 Nov 2026).
   # The ASEAN Responsible AI Roadmap page loads for a human reader.
   "asean\\.org/book/asean-responsible-ai-roadmap-2025-2030/",
