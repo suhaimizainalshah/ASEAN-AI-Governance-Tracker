@@ -264,3 +264,9 @@ to make one. The copies are listed in `data/archive.json`, and the page shows an
 - It is gentle: at most 150 checks and 25 new copies a run (change the number when running it by hand), with pauses, and it stops
   for the run if the archive asks it to slow down. Failed links are retried a week later, up to three times.
 - To run it now: **Actions → Archive sources → Run workflow**.
+
+## Licence
+
+The data in this tracker is compiled from public sources, paraphrased with sources cited, and should be verified before being relied on.
+
+Code: MIT Licence (see `LICENSE`). Data: CC BY 4.0 (see `DATA-LICENSE.md`).
