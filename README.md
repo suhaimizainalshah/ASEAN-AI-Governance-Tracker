@@ -6,6 +6,24 @@ A living record of **AI governance and AI safety** in Southeast Asia: **what wen
 
 This tracker is an independent project by Suhaimi Zainal Shah (AI Benar Advisory). It is not affiliated with, endorsed by, or acting on behalf of ASEAN or the ASEAN Secretariat, and it does not use the ASEAN emblem. Timor-Leste became ASEAN’s eleventh member on 26 October 2025, and all eleven member states are in scope.
 
+## Ask an AI about this tracker
+
+[Benar Tanya](https://benar-tanya.suhaimizainalshah.workers.dev/mcp) is a public MCP server over this tracker and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker) and [MENAT AI Governance Tracker](https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker). Ask it a question in plain language and it answers from verified tracker records, with a source link for each one. If nothing matches, it says so and stays silent. Free to use, rate limited to 60 requests a minute per visitor.
+
+Add it to Claude Desktop, VS Code or Cursor with this block:
+
+```json
+{
+  "mcpServers": {
+    "benar-tanya": {
+      "url": "https://benar-tanya.suhaimizainalshah.workers.dev/mcp"
+    }
+  }
+}
+```
+
+VS Code and Cursor take the same block: add an MCP server with type `http` and the same URL.
+
 ## Why AI safety, and why compute
 This tracker began by recording how Southeast Asian governments respond to AI incidents, such as deepfake scams and sexual deepfakes, and
 which laws and policies they use. From version 0.5 it also covers **AI safety**, and the **compute** that powerful AI depends on: chips, data
