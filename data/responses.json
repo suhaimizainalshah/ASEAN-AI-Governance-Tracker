@@ -1606,13 +1606,13 @@
   "binding": "no",
   "legal_basis": "existing_law",
   "instrument_id": "",
-  "summary": "Told Parliament that platforms had removed 13,883 deepfake items between 1 January 2024 and 31 October 2026 following MCMC requests based on public complaints, including 1,178 involving political leaders, and that MCMC had investigated 61 AI-misuse cases under the Communications and Multimedia Act 1998 in January to October 2026, with 10 reaching court.",
-  "source_title": "Malay Mail (reproduced), Nov 2026",
-  "source_url": "https://medianews.tech/article.php?id=a071bfd72b7a&lang=en",
+  "summary": "Told Parliament that platforms had removed 13,883 deepfake items between 1 January 2024 and 31 October 2026 following MCMC requests based on public complaints, including 1,178 involving political leaders, and that MCMC had investigated 61 AI-misuse cases under the Communications and Multimedia Act 1998 between 1 January 2025 and 31 October 2026, with 10 reaching court.",
+  "source_title": "Malay Mail, 17 Nov 2026",
+  "source_url": "https://www.malaymail.com/news/malaysia/2026/11/17/over-13000-deepfakes-taken-down-since-2024-including-1178-targeting-political-leaders/243579",
   "more_sources": "",
-  "confidence": "medium",
-  "verified_on": "2026-12-01",
-  "notes": "Aggregate enforcement statistics, attached to MY-I-04 as the closest matching case (political-leader deepfakes); the 13,883 figure covers a wider window (Jan 2024–Oct 2026) than MY-I-04's 713 posts since Jan 2025, so the two counts overlap and must not be added together. The medianews.tech URL reproduces the Malay Mail report; the original Malay Mail page was not opened."
+  "confidence": "high",
+  "verified_on": "2026-12-08",
+  "notes": "Aggregate enforcement statistics, attached to MY-I-04 as the closest matching case (political-leader deepfakes); the 13,883 figure covers a wider window (Jan 2024-Oct 2026) than MY-I-04's 713 posts since Jan 2025, so the two counts overlap and must not be added together. Re-sourced 8 Dec 2026 from the medianews.tech reproduction to the Malay Mail original; the original confirms all figures and corrects the 61-case window to 1 Jan 2025-31 Oct 2026 (previously recorded as Jan-Oct 2026)."
  },
  {
   "id": "MY-R-18",
