@@ -1322,6 +1322,24 @@
    "verified_on": "2026-12-08",
    "notes": "Date is the ThaiCERT advisory, the dated public record in Thailand; GreyNoise confirmed attack activity from 17 October to 2 November 2026, with 24 Check Point servers compromised across 22 organisations. Do not present the AI-agentic claim as confirmed. Moved from the backlog (GT13 item) on the basis that the confirmed intrusion is recorded separately from the unconfirmed AI claim.",
    "aim_url": ""
+  },
+  {
+   "id": "MY-I-11",
+   "country": "MY",
+   "date": "2026-12-05",
+   "date_precision": "day",
+   "onset_certainty": "approximate",
+   "title": "Police probe AI-generated nude deepfakes of underage girls shared via Telegram",
+   "themes": "sexual-deepfakes",
+   "event_id": "",
+   "summary": "Police opened an investigation paper after a report that AI was used to create sexually explicit fake images of underage girls and circulate them in a Telegram group, with the activity said to have been running since April. The alleged creators are five teenage boys believed to be 17.",
+   "source_title": "New Straits Times, 5 Dec 2026",
+   "source_url": "https://www.nst.com.my/news/nation/2026/12/1593132/cops-probe-ai-generated-nude-deepfakes-involving-underage-girls",
+   "more_sources": "https://www.thevibes.com/articles/news/130408/ai-generated-sexual-images-of-underage-girls-spark-police-probe",
+   "confidence": "high",
+   "verified_on": "2026-12-08",
+   "notes": "No school is named in either source and none is named here. The victims are minors and are not named; the alleged creators are minors and are not named. Date is the NST publication, 5 December 2026 at 23:51 MYT; TheVibes carried the story on 6 December.",
+   "aim_url": ""
   }
  ],
  "responses": [
@@ -3169,25 +3187,6 @@
    "notes": "A planned campaign, not yet launched; recorded as a response, not an instrument. Attached to KH-I-04 as the closest matching case (deepfake images); the campaign is general and is not a response to that case specifically."
   },
   {
-   "id": "MY-R-20",
-   "incident_id": "MY-I-04",
-   "date": "2026-12-02",
-   "date_precision": "day",
-   "actor": "Communications Minister Fahmi Fadzil",
-   "actor_role": "Cabinet minister, reply in Parliament",
-   "type": "statement",
-   "binding": "no",
-   "legal_basis": "existing_law",
-   "instrument_id": "",
-   "summary": "Told the Dewan Negara that the ministry is using the subsidiary instruments under the Online Safety Act 2025 (Act 866) for enforcement and legal action against social media platforms over deepfake content, and that compound penalties may be imposed on platforms rather than users if deepfake content keeps spreading after the rules take effect. From 1 January 2026, large messaging and social media providers are deemed registered licence holders under Section 46A of the Communications and Multimedia Act 1998.",
-   "source_title": "Marketing Interactive (Bernama report), 2 Dec 2026",
-   "source_url": "https://www.marketing-interactive.com/malaysia-tightens-grip-on-deepfakes-with-social-media-enforcement",
-   "more_sources": "https://malaysiantribune.com/deepfake-communications-ministry-taking-action-using-subsidiary-instruments-under-onsa/",
-   "confidence": "medium",
-   "verified_on": "2026-12-08",
-   "notes": "Date follows the Marketing Interactive report of the Dewan Negara Question Time; the Bernama original was not opened. Attached to MY-I-04 as the closest matching case (political-leader deepfakes), as with MY-R-17. Restates the enforcement posture first recorded in MY-R-05 (3 Mar 2026) with the 1 January 2026 licensing detail."
-  },
-  {
    "id": "ID-R-16",
    "incident_id": "ID-I-10",
    "date": "2026-11-23",
@@ -3205,6 +3204,44 @@
    "confidence": "medium",
    "verified_on": "2026-12-08",
    "notes": "Allegations only; no court outcome. The suspects are identified only by initials in the reporting."
+  },
+  {
+   "id": "MY-R-21",
+   "incident_id": "MY-I-11",
+   "date": "2026-12-05",
+   "date_precision": "day",
+   "actor": "Petaling Jaya police (Deputy District Police Chief Supt M. Hussin Sollehuddin Zolkifly)",
+   "actor_role": "Police",
+   "type": "enforcement",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "Police opened an investigation paper into allegations that AI was used to generate sexually explicit images of underage girls and distribute them online without consent, with the images allegedly shared through a Telegram group. Investigations are under Section 509 of the Penal Code and Section 233 of the Communications and Multimedia Act 1998.",
+   "source_title": "New Straits Times, 5 Dec 2026",
+   "source_url": "https://www.nst.com.my/news/nation/2026/12/1593132/cops-probe-ai-generated-nude-deepfakes-involving-underage-girls",
+   "more_sources": "https://www.thevibes.com/articles/news/130408/ai-generated-sexual-images-of-underage-girls-spark-police-probe",
+   "confidence": "high",
+   "verified_on": "2026-12-08",
+   "notes": "Allegations only; no arrests or charges reported. No school, victim or alleged creator is named."
+  },
+  {
+   "id": "MY-R-22",
+   "incident_id": "MY-I-05",
+   "date": "2026-11-17",
+   "date_precision": "day",
+   "actor": "Communications Ministry / Malaysian Communications and Multimedia Commission",
+   "actor_role": "Ministry and regulator",
+   "type": "statement",
+   "binding": "no",
+   "legal_basis": "none_stated",
+   "instrument_id": "",
+   "summary": "The ministry told Parliament in a written statement that MCMC was seeking further information and clarification from Anthropic about its report that Claude had been used to build a voter-targeting operation in Malaysia, and would then determine appropriate follow-up action under the Communications and Multimedia Act 1998 and the Online Safety Act 2025. Anthropic reported the operation was stopped without evidence of breakout into authentic communities.",
+   "source_title": "Malay Mail, 18 Nov 2026",
+   "source_url": "https://www.malaymail.com/amp/news/malaysia/2026/11/18/mcmc-asks-anthropic-to-clarify-report-on-claude-powered-voter-targeting/243758",
+   "more_sources": "https://theedgemalaysia.com/node/826224;https://oecd.ai/en/incidents/2026-11-17-64b9",
+   "confidence": "high",
+   "verified_on": "2026-12-08",
+   "notes": "Date is the written statement to Parliament on Tuesday 17 November 2026, reported 18 November. The operator was identified by Anthropic as Istanbul-based BBS Bilisim Teknolojileri, which denies involvement; the denial is noted, not adopted."
   }
  ],
  "instruments": [
@@ -3803,10 +3840,10 @@
    "source_url": "https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
    "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
    "confidence": "high",
-   "verified_on": "2026-12-01",
+   "verified_on": "2026-12-08",
    "next_milestone": "Bill tabled in Parliament (government target: early 2027)",
    "next_check": "2027-03-31",
-   "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published."
+   "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published. Re-checked 8 Dec 2026: Deputy Digital Minister Wilson Ugak reaffirmed on 17 Nov 2026 (Smart Nation Expo 2026) that the risk-based Bill will be tabled early next year and will complement sectoral laws; AI Malaysia Bhd is building the enforcement framework and a Malaysia AI Safety Institute is being set up for safety benchmarking, risk assessment and incident reporting (Bernama, 17 Nov 2026)."
   },
   {
    "id": "VN-P-01",
@@ -5982,6 +6019,31 @@
    "next_milestone": "Entry into force 22 Dec 2026; first enforcement or implementation guidance",
    "next_check": "2027-01-15",
    "notes": "Presented at the Ministry of Science and Technology regular press briefing on 7 December 2026. Secondary sources only; the primary Gazette text was not fetched."
+  },
+  {
+   "id": "SG-P-16",
+   "jurisdiction": "SG",
+   "date": "2026-11-06",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Joint advisory AD-2026-015: Using Personal AI Agents Safely and Securely: What Consumers Should Know",
+   "short_title": "Personal AI agents advisory (AD-2026-015)",
+   "instrument_type": "advisory",
+   "layer": "Voluntary AI guidance",
+   "binding": "no",
+   "status": "adopted",
+   "themes": "general-ai;data-protection",
+   "names_risk": "no",
+   "issuer": "Cyber Security Agency of Singapore; Government Technology Agency; Infocomm Media Development Authority",
+   "summary": "Joint advisory telling consumers how to use personal AI agents safely: limit what the agent can access (no banking, government or healthcare accounts), stay in control of important actions (read-only first, one-time approvals), check how information is used and stored, guard against scams and hidden instructions, and consider the impact on others. Users remain responsible for actions their agents take and may be held liable. Names Dots, Hermes, Muse, Grok Bot and OpenClaw as examples.",
+   "source_title": "Channel News Asia, 6 Nov 2026",
+   "source_url": "https://www.channelnewsasia.com/singapore/personal-ai-agents-assistant-advisory-muse-dots-hermes-grok-openclaw-6529836",
+   "more_sources": "https://www.centreforcybersecurity.com/blog/personal-ai-agents-safety-singapore",
+   "confidence": "medium",
+   "verified_on": "2026-12-08",
+   "next_milestone": "MAS \"know your agent\" protocol and agent-payments sandbox (announced 19 Nov 2026, not yet published)",
+   "next_check": "2027-03-01",
+   "notes": "Issued 6 November 2026 as CSA advisory AD-2026-015, following the launch in Singapore of Meta Muse. Secondary sources only; the CSA advisory page itself was not opened. Complements the Model AI Governance Framework for Agentic AI (January 2026)."
   }
  ],
  "events": [
@@ -5998,12 +6060,12 @@
  "changelog": [
   {
    "date": "2026-12-08",
-   "change": "Weekly update (2nd Tuesday of December, ASEAN only): 4 new incidents (SG-I-14 AI crocodile image at Pandan Reservoir; ID-I-10 Jakarta AI intimate-video extortion arrests; TH-I-08 AI-generated protest images; TH-I-09 GT13 enterprise intrusions, recorded with the AI-agentic claim flagged as assessed not confirmed), 7 new official responses (ID-R-16 Jakarta police arrests; SG-R-17 five-week jail sentence; TH-R-06 government warning on protest images; TH-R-07 ThaiCERT GT13 advisory; VN-R-12 Phu Tho police deepfake-extortion warning; KH-R-05 Cambodia-TikTok deepfake campaign planning; MY-R-20 Dewan Negara statement on ONSA enforcement against platforms), 7 new policy instruments (ID-P-07 Komdigi AI and journalism plan; PH-P-16 HB 12014 AI Para sa Tao Act; PH-P-17 SB 2620 Kontra Malisyosong AI Act; PH-P-18 HB 11264 Safe Spaces Act AI amendments, House-passed; PH-P-19 DICT-Meta MOU; VN-P-11 Decree 393/2026 work-permit exemption for AI talent; VN-P-12 Decree 401/2026 digital-technology fines). One compute measure (CM-13 Komdigi response to the US AI-chip export licences). Watch list: no instrument was due this week; ID-P-05 re-checked and still unsigned (next check 15 Dec), TH-P-06 House committee scrutiny of 3 Dec noted. Backlog 89 -> 101 items (1 cleared, 13 added, 3 updated). Totals now 73 incidents, 99 responses, 111 instruments.",
+   "change": "Correction to the 8 Dec weekly update (same run): MY-R-20 removed — it duplicated MY-R-05. The Fahmi Dewan Negara statement on ONSA subsidiary instruments is from 3 Mar 2026 (Malay Mail original, first published 3 Mar 2026 4:29 PM MYT); the December-dated copies were undated republications of that March report, and the 2 Dec date given in the first commit was wrong. Added in its place: MY-I-11 and MY-R-21 (police probe into AI-generated nude deepfakes of underage girls shared via Telegram, 5 Dec 2026; no school named), MY-R-22 (MCMC seeks clarification from Anthropic on the Claude voter-targeting operation, 17 Nov 2026, linked to MY-I-05), SG-P-16 (CSA/GovTech/IMDA joint advisory AD-2026-015 on personal AI agents, 6 Nov 2026), and a MY-P-05 note update (17 Nov reaffirmation of early-2027 tabling; Malaysia AI Safety Institute being set up). Backlog 101 -> 107 items (6 added). Totals now 74 incidents, 100 responses, 112 instruments.",
    "rows": "incidents;responses;instruments;backlog;compute"
   },
   {
    "date": "2026-12-08",
-   "change": "Sweeps this run: OECD AI Incidents and Hazards Monitor for all 11 member states plus ASEAN (no new ASEAN incident dated 1-8 Dec 2026); AI Incident Database cross-check (no new Dec 2026 ASEAN entry); ministry and regulator press pages (IMDA/MDDI/CSA, Komdigi, MCMC, DICT/CICC/NPC, ETDA/MDES/ThaiCERT, MIC/MOST, MPTC, KPL/MTC, AITI/BDCB/RBPF, timor-leste.gov.tl and Ministry of Justice) and ASEAN Secretariat releases for 1-8 Dec 2026. Checked but not added: Group-IB report of deepfake videos of PM Wong and Minister Shanmugam promoting an investment platform (2 Dec, no official response found); Laos Bokeo scam raid (7 Dec), China-Laos telecom-fraud crackdown (8 Dec) and Disruption Week Bangkok (2-4 Dec) — no AI element stated in the reporting; Dili Declaration (26 Nov, Lusophone regulators platform, secondary source only); ANUNNAI AI platform presentation (30 Oct, government AI-use pilot, not a governance instrument); CICC warning on AI fraud with 152 complaints (4 Dec, aggregate, no single incident to link); Cambodia Mekong-Lancang deepfake-cooperation call (2 Dec, proposal only); Vietnam Competition Commission deepfake shopping-scam warning (28 Nov, restatement of April action); BLACKPINK Jennie deepfake complaints (Korean jurisdiction, no PH response); Pontianak fraud syndicate (no AI use stated); four AI short-drama apps removed from Vietnam App Store (no confirmed ordering authority); Greater Kuala Lumpur and Batam capacity rows (still no single named published report per market — DC Market Insights city figures are aggregator totals). DEFA signing (14 Nov) and the AI-Powered MSME Growth Declaration (15 Nov) are already recorded as ASEAN-P-06 and ASEAN-P-08; EO 131 is already PH-P-09; the Laos amended cybercrime law is already LA-P-08. BN, LA, MM and TL: no new verified rows this run; Timor-Leste still has no verified incident with an official response.",
+   "change": "Sweeps this run: OECD AI Incidents and Hazards Monitor for all 11 member states plus ASEAN (no new ASEAN incident dated 1-8 Dec 2026); AI Incident Database cross-check (no new Dec 2026 ASEAN entry); ministry and regulator press pages (IMDA/MDDI/CSA, Komdigi, MCMC, DICT/CICC/NPC, ETDA/MDES/ThaiCERT, MIC/MOST, MPTC, KPL/MTC, AITI/BDCB/RBPF, timor-leste.gov.tl and Ministry of Justice) and ASEAN Secretariat releases for 1-8 Dec 2026. Checked but not added: Group-IB report of deepfake videos of PM Wong and Minister Shanmugam promoting an investment platform (2 Dec, no official response found); Laos Bokeo scam raid (7 Dec), China-Laos telecom-fraud crackdown (8 Dec) and Disruption Week Bangkok (2-4 Dec) — no AI element stated in the reporting; Dili Declaration (26 Nov, Lusophone regulators platform, secondary source only); ANUNNAI AI platform presentation (30 Oct, government AI-use pilot, not a governance instrument); CICC warning on AI fraud with 152 complaints (4 Dec, aggregate, no single incident to link); Cambodia Mekong-Lancang deepfake-cooperation call (2 Dec, proposal only); Vietnam Competition Commission deepfake shopping-scam warning (28 Nov, restatement of April action); BLACKPINK Jennie deepfake complaints (Korean jurisdiction, no PH response); Pontianak fraud syndicate (no AI use stated); four AI short-drama apps removed from Vietnam App Store (no confirmed ordering authority); Greater Kuala Lumpur and Batam capacity rows (still no single named published report per market — DC Market Insights city figures are aggregator totals). DEFA signing (14 Nov) and the AI-Powered MSME Growth Declaration (15 Nov) are already recorded as ASEAN-P-06 and ASEAN-P-08; EO 131 is already PH-P-09; the Laos amended cybercrime law is already LA-P-08. BN, LA, MM and TL: no new verified rows this run; Timor-Leste still has no verified incident with an official response. Follow-up checks the same day: the SG/MY/BN research pass surfaced the 5 Dec Petaling Jaya police probe and the 17 Nov MCMC-Anthropic clarification (both added); the MAS 19 Nov \"know your agent\" warning, OCBC Muse block (6 Dec), MCMC Google suits (25 Nov), police file-preservation advice (26 Nov), Fahmi algorithm-choice proposal (3 Dec) and the Grab/WeRide near-miss (5 Nov) were checked and held in the backlog for the reasons recorded there. Grok: no new MY or SG action in this window; all Grok items found date to January 2026 (MCMC blocked Grok 11 Jan, lifted the block 23 Jan).",
    "rows": "changelog"
   },
   {
@@ -6747,6 +6809,42 @@
    "item": "Four AI short-drama apps vanish from Vietnam App Store (23 Nov 2026)",
    "country": "VN",
    "why": "DramaBox, NetShort, DramaWave and CashFlicks vanished from Vietnam App Store on 23 Nov 2026, but no confirmed official order was found (Apple has not named who ordered removal). Hold until an ordering authority is verified.",
+   "priority": "low"
+  },
+  {
+   "item": "Fahmi floats Australia-style law letting users bypass social-media algorithms (3 Dec 2026)",
+   "country": "MY",
+   "why": "Communications Minister Fahmi Fadzil said Malaysia should consider legislation giving users more choice over the content they see, citing Australia new law, while confirming no directives have been issued to platforms and no manipulation has been detected in Malaysia. An early policy consideration only: no bill tabled, no timeline.",
+   "priority": "low"
+  },
+  {
+   "item": "MCMC sues Google over YouTube harmful-content moderation failures, RM600m (announced 25 Nov 2026)",
+   "country": "MY",
+   "why": "MCMC filed two RM300m suits alleging Google failed to act adequately on harmful YouTube material, citing 74,703 reports in Jan-Oct 2026 of which 99.8% concerned online gambling. The AI link is indirect (platform moderation is AI-driven; OECD lists it as an AI-moderation incident) and the second suit is not AI-related. Hold pending a judgement on whether it meets the tracker bar.",
+   "priority": "medium"
+  },
+  {
+   "item": "Police advise public to preserve original deepfake and scam files and not forward them (26 Nov 2026)",
+   "country": "MY",
+   "why": "Royal Malaysia Police (Federal Commercial Crime Investigation Department, Digital Forensics) warned at NEXSEC2026 that forwarding scam videos or images compresses files and strips the pixel and metadata traces needed to trace their origin, and described AI voice cloning from brief silent-call samples. General advice with no single incident to link a response row to; hold as context.",
+   "priority": "low"
+  },
+  {
+   "item": "MAS warns against giving personal AI agents bank logins; \"know your agent\" protocol planned (19 Nov 2026)",
+   "country": "SG",
+   "why": "MAS Managing Director Chia Der Jiun said at the Singapore FinTech Festival that consumers should not hand personal AI agents their financial-account logins, and that MAS will facilitate a \"know your agent\" protocol plus a sandbox with the Future of Finance Institute to test agent payments. A planned protocol, not yet published; hold until the protocol or sandbox is issued.",
+   "priority": "medium"
+  },
+  {
+   "item": "OCBC blocks third-party AI agents, including Meta Muse, from its banking platforms (6 Dec 2026)",
+   "country": "SG",
+   "why": "OCBC said it has safeguards to detect and prevent autonomous AI agents from acting inside its internet and mobile banking, following the MAS warning and the 6 Nov CSA/GovTech/IMDA advisory. Industry action, not a government act; no OCBC primary document found. Hold unless a regulator action attaches.",
+   "priority": "low"
+  },
+  {
+   "item": "Grab/WeRide autonomous shuttle near-miss with a schoolgirl in Punggol, Singapore (5 Nov 2026)",
+   "country": "SG",
+   "why": "AI Incident Database incident 1832: an autonomous shuttle had a near-miss with a schoolgirl. No official response (LTA or operator) was found in this pass. Hold until an official response or a verified account of the incident is located.",
    "priority": "low"
   }
  ],

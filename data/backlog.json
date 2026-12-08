@@ -604,5 +604,41 @@
   "country": "VN",
   "why": "DramaBox, NetShort, DramaWave and CashFlicks vanished from Vietnam App Store on 23 Nov 2026, but no confirmed official order was found (Apple has not named who ordered removal). Hold until an ordering authority is verified.",
   "priority": "low"
+ },
+ {
+  "item": "Fahmi floats Australia-style law letting users bypass social-media algorithms (3 Dec 2026)",
+  "country": "MY",
+  "why": "Communications Minister Fahmi Fadzil said Malaysia should consider legislation giving users more choice over the content they see, citing Australia new law, while confirming no directives have been issued to platforms and no manipulation has been detected in Malaysia. An early policy consideration only: no bill tabled, no timeline.",
+  "priority": "low"
+ },
+ {
+  "item": "MCMC sues Google over YouTube harmful-content moderation failures, RM600m (announced 25 Nov 2026)",
+  "country": "MY",
+  "why": "MCMC filed two RM300m suits alleging Google failed to act adequately on harmful YouTube material, citing 74,703 reports in Jan-Oct 2026 of which 99.8% concerned online gambling. The AI link is indirect (platform moderation is AI-driven; OECD lists it as an AI-moderation incident) and the second suit is not AI-related. Hold pending a judgement on whether it meets the tracker bar.",
+  "priority": "medium"
+ },
+ {
+  "item": "Police advise public to preserve original deepfake and scam files and not forward them (26 Nov 2026)",
+  "country": "MY",
+  "why": "Royal Malaysia Police (Federal Commercial Crime Investigation Department, Digital Forensics) warned at NEXSEC2026 that forwarding scam videos or images compresses files and strips the pixel and metadata traces needed to trace their origin, and described AI voice cloning from brief silent-call samples. General advice with no single incident to link a response row to; hold as context.",
+  "priority": "low"
+ },
+ {
+  "item": "MAS warns against giving personal AI agents bank logins; \"know your agent\" protocol planned (19 Nov 2026)",
+  "country": "SG",
+  "why": "MAS Managing Director Chia Der Jiun said at the Singapore FinTech Festival that consumers should not hand personal AI agents their financial-account logins, and that MAS will facilitate a \"know your agent\" protocol plus a sandbox with the Future of Finance Institute to test agent payments. A planned protocol, not yet published; hold until the protocol or sandbox is issued.",
+  "priority": "medium"
+ },
+ {
+  "item": "OCBC blocks third-party AI agents, including Meta Muse, from its banking platforms (6 Dec 2026)",
+  "country": "SG",
+  "why": "OCBC said it has safeguards to detect and prevent autonomous AI agents from acting inside its internet and mobile banking, following the MAS warning and the 6 Nov CSA/GovTech/IMDA advisory. Industry action, not a government act; no OCBC primary document found. Hold unless a regulator action attaches.",
+  "priority": "low"
+ },
+ {
+  "item": "Grab/WeRide autonomous shuttle near-miss with a schoolgirl in Punggol, Singapore (5 Nov 2026)",
+  "country": "SG",
+  "why": "AI Incident Database incident 1832: an autonomous shuttle had a near-miss with a schoolgirl. No official response (LTA or operator) was found in this pass. Hold until an official response or a verified account of the incident is located.",
+  "priority": "low"
  }
 ]

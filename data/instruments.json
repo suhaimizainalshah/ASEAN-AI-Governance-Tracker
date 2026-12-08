@@ -594,10 +594,10 @@
   "source_url": "https://www.rahmatlim.com/publication/articles/33265/national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
   "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
   "confidence": "high",
-  "verified_on": "2026-12-01",
+  "verified_on": "2026-12-08",
   "next_milestone": "Bill tabled in Parliament (government target: early 2027)",
   "next_check": "2027-03-31",
-  "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published."
+  "notes": "Re-checked 1 Dec 2026: ISEAS Perspective 2026/70 (29 Sep 2026) records the government as saying the Bill is targeted for completion by end-2026; the Digital Minister told the Dewan Rakyat on 29 Oct 2026 that the completed draft will go to Cabinet and tabling is targeted for early 2027. The Bill text has still not been published. Re-checked 8 Dec 2026: Deputy Digital Minister Wilson Ugak reaffirmed on 17 Nov 2026 (Smart Nation Expo 2026) that the risk-based Bill will be tabled early next year and will complement sectoral laws; AI Malaysia Bhd is building the enforcement framework and a Malaysia AI Safety Institute is being set up for safety benchmarking, risk assessment and incident reporting (Bernama, 17 Nov 2026)."
  },
  {
   "id": "VN-P-01",
@@ -2773,5 +2773,30 @@
   "next_milestone": "Entry into force 22 Dec 2026; first enforcement or implementation guidance",
   "next_check": "2027-01-15",
   "notes": "Presented at the Ministry of Science and Technology regular press briefing on 7 December 2026. Secondary sources only; the primary Gazette text was not fetched."
+ },
+ {
+  "id": "SG-P-16",
+  "jurisdiction": "SG",
+  "date": "2026-11-06",
+  "date_precision": "day",
+  "effective_date": "",
+  "title": "Joint advisory AD-2026-015: Using Personal AI Agents Safely and Securely: What Consumers Should Know",
+  "short_title": "Personal AI agents advisory (AD-2026-015)",
+  "instrument_type": "advisory",
+  "layer": "Voluntary AI guidance",
+  "binding": "no",
+  "status": "adopted",
+  "themes": "general-ai;data-protection",
+  "names_risk": "no",
+  "issuer": "Cyber Security Agency of Singapore; Government Technology Agency; Infocomm Media Development Authority",
+  "summary": "Joint advisory telling consumers how to use personal AI agents safely: limit what the agent can access (no banking, government or healthcare accounts), stay in control of important actions (read-only first, one-time approvals), check how information is used and stored, guard against scams and hidden instructions, and consider the impact on others. Users remain responsible for actions their agents take and may be held liable. Names Dots, Hermes, Muse, Grok Bot and OpenClaw as examples.",
+  "source_title": "Channel News Asia, 6 Nov 2026",
+  "source_url": "https://www.channelnewsasia.com/singapore/personal-ai-agents-assistant-advisory-muse-dots-hermes-grok-openclaw-6529836",
+  "more_sources": "https://www.centreforcybersecurity.com/blog/personal-ai-agents-safety-singapore",
+  "confidence": "medium",
+  "verified_on": "2026-12-08",
+  "next_milestone": "MAS \"know your agent\" protocol and agent-payments sandbox (announced 19 Nov 2026, not yet published)",
+  "next_check": "2027-03-01",
+  "notes": "Issued 6 November 2026 as CSA advisory AD-2026-015, following the launch in Singapore of Meta Muse. Secondary sources only; the CSA advisory page itself was not opened. Complements the Model AI Governance Framework for Agentic AI (January 2026)."
  }
 ]

@@ -1312,5 +1312,23 @@
   "verified_on": "2026-12-08",
   "notes": "Date is the ThaiCERT advisory, the dated public record in Thailand; GreyNoise confirmed attack activity from 17 October to 2 November 2026, with 24 Check Point servers compromised across 22 organisations. Do not present the AI-agentic claim as confirmed. Moved from the backlog (GT13 item) on the basis that the confirmed intrusion is recorded separately from the unconfirmed AI claim.",
   "aim_url": ""
+ },
+ {
+  "id": "MY-I-11",
+  "country": "MY",
+  "date": "2026-12-05",
+  "date_precision": "day",
+  "onset_certainty": "approximate",
+  "title": "Police probe AI-generated nude deepfakes of underage girls shared via Telegram",
+  "themes": "sexual-deepfakes",
+  "event_id": "",
+  "summary": "Police opened an investigation paper after a report that AI was used to create sexually explicit fake images of underage girls and circulate them in a Telegram group, with the activity said to have been running since April. The alleged creators are five teenage boys believed to be 17.",
+  "source_title": "New Straits Times, 5 Dec 2026",
+  "source_url": "https://www.nst.com.my/news/nation/2026/12/1593132/cops-probe-ai-generated-nude-deepfakes-involving-underage-girls",
+  "more_sources": "https://www.thevibes.com/articles/news/130408/ai-generated-sexual-images-of-underage-girls-spark-police-probe",
+  "confidence": "high",
+  "verified_on": "2026-12-08",
+  "notes": "No school is named in either source and none is named here. The victims are minors and are not named; the alleged creators are minors and are not named. Date is the NST publication, 5 December 2026 at 23:51 MYT; TheVibes carried the story on 6 December.",
+  "aim_url": ""
  }
 ]
