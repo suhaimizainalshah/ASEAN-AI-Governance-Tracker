@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-09",
- "sources": 411,
- "archived": 294,
+ "updated": "2026-12-10",
+ "sources": 446,
+ "archived": 306,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -230,6 +230,11 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://city-lawyer.net/en/thaicert-gt13-agentic-ai-enterprise-hacking/": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://cms-tnbd.techkitabn.com/deepfake-ai-and-brunei/": {
    "snapshot": "https://web.archive.org/web/20261202052151/https://cms-tnbd.techkitabn.com/deepfake-ai-and-brunei/",
    "timestamp": "20261202052151",
@@ -269,6 +274,11 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://dadilaw.vn/en/decree-393-2026-work-permit-exemption/": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://danviet.vn/tin-showbiz-24h-nsnd-xuan-bac-ve-tham-que-ly-hai-buc-xuc-vi-bi-gia-mao-d1423272.html": {
    "snapshot": "https://web.archive.org/web/20260507094016/https://danviet.vn/tin-showbiz-24h-nsnd-xuan-bac-ve-tham-que-ly-hai-buc-xuc-vi-bi-gia-mao-d1423272.html",
    "timestamp": "20260507094016",
@@ -304,6 +314,11 @@
    "timestamp": "20260703090415",
    "checked": "2026-11-29",
    "how": "already in the archive"
+  },
+  "https://digicastnegros.com/javi-files-ai-para-sa-tao-act-with-ban-on-sexual-deepfakes-social-scoring/": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://digitalpolicyalert.org/change/10322-mosti-national-artificial-intelligence-roadmap-2021-2025": {
    "snapshot": "https://web.archive.org/web/20261129112831/https://digitalpolicyalert.org/change/10322-mosti-national-artificial-intelligence-roadmap-2021-2025",
@@ -363,6 +378,11 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/": {
    "snapshot": "https://web.archive.org/web/20261129111605/https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/",
    "timestamp": "20261129111605",
@@ -398,6 +418,11 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://en.thairath.co.th/news/politic/2971141": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://en.vietnamplus.vn/vietnam-draws-hyperscalers-cloud-titans-ai-players-post349644.vnp": {
    "checked": "2026-12-09",
    "attempts": 2,
@@ -419,6 +444,16 @@
    "checked": "2026-12-09",
    "attempts": 2,
    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://eorvietnam.vn/work-permit-vietnam": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://epoch.ai/data/ai-data-centers/directory/dayone-nusajaya": {
    "snapshot": "https://web.archive.org/web/20261015173125/https://epoch.ai/data/ai-data-centers/directory/dayone-nusajaya",
@@ -607,6 +642,11 @@
    "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://intimedia.id/read/indonesias-communications-minister-outlines-three-strategic-measures-to-address-us-restrictions-on-ai-chip-and-server-exports": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://jawawa.id/newsitem/chiko-convicted-in-deepfake-pornography-case-sentenced-to-one-year-in-prison-and-rp2-billion-fine-1772719303": {
    "checked": "2026-12-09",
    "attempts": 1,
@@ -617,6 +657,11 @@
    "timestamp": "20261201094018",
    "checked": "2026-12-01",
    "how": "saved by this tracker"
+  },
+  "https://jawawa.id/newsitem/metro-jakarta-police-arrest-three-suspects-over-extortion-using-ai-porn-videos-1795431281": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784": {
    "snapshot": "https://web.archive.org/web/20261201094214/https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784",
@@ -722,12 +767,12 @@
    "checked": "2026-12-02",
    "how": "already in the archive"
   },
-  "https://mb.com.ph/2026/08/07/diokno-renews-push-for-ai-legal-framework-eyes-workers-protection": {
-   "checked": "2026-12-09",
+  "https://markettimes.vn/toan-bo-nguoi-dan-hay-dang-anh-tren-facebook-tiktok-zalo-chu-y-thong-bao-moi-nhat-tu-cong-an-can-lam-ngay-viec-sau-135178.html": {
+   "checked": "2026-12-10",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
-  "https://medianews.tech/article.php?id=a071bfd72b7a&lang=en": {
+  "https://mb.com.ph/2026/08/07/diokno-renews-push-for-ai-legal-framework-eyes-workers-protection": {
    "checked": "2026-12-09",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
@@ -805,6 +850,17 @@
    "timestamp": "20250122195208",
    "checked": "2026-11-29",
    "how": "already in the archive"
+  },
+  "https://newsinfo.inquirer.net/2345829/mark-villar-seeks-to-penalize-malicious-use-of-ai-deepfakes/amp": {
+   "snapshot": "https://web.archive.org/web/20261124080425/https://newsinfo.inquirer.net/2345829/mark-villar-seeks-to-penalize-malicious-use-of-ai-deepfakes/amp",
+   "timestamp": "20261124080425",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
+  "https://newsinfo.inquirer.net/2346431/house-oks-bill-strengthening-safe-spaces-act/amp": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://newsinfo.inquirer.net/2346431/house-oks-bill-strengthening-safe-spaces-act/amp\",\"job_id\":null,\"message\":\"The same snapshot had been made 361 hou"
   },
   "https://newswav.com/article/pdrm-identifies-deepfake-videos-of-pm-anwar-ibrahim-used-in-investment-scam-A2503_vUg3Hz": {
    "checked": "2026-12-09",
@@ -1003,6 +1059,22 @@
    "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://oecd.ai/en/incidents/2026-11-17-64b9": {
+   "snapshot": "https://web.archive.org/web/20261210061425/https://oecd.ai/en/incidents/2026-11-17-64b9",
+   "timestamp": "20261210061425",
+   "checked": "2026-12-10",
+   "how": "saved by this tracker"
+  },
+  "https://oecd.ai/en/incidents/2026-11-29-d959": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oemahsolution.com/en/blog/komdigi-response-us-ai-chip-server-export-rules": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/": {
    "snapshot": "https://web.archive.org/web/20261029175119/https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/",
    "timestamp": "20261029175119",
@@ -1151,6 +1223,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://theedgemalaysia.com/node/826224": {
+   "snapshot": "https://web.archive.org/web/20261117161347/https://theedgemalaysia.com/node/826224",
+   "timestamp": "20261117161347",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
   "https://theedgemalaysia.com/node/826272": {
    "checked": "2026-12-09",
    "attempts": 2,
@@ -1267,6 +1345,11 @@
    "checked": "2026-11-29",
    "how": "saved by this tracker"
   },
+  "https://vps.akp.gov.kh/post/detail/388265": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/": {
    "snapshot": "https://web.archive.org/web/20260210191924/https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/",
    "timestamp": "20260210191924",
@@ -1336,6 +1419,11 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://www.ajupress.com/view/20261206162070727": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://www.akp.gov.kh/post/detail/366934": {
    "snapshot": "https://web.archive.org/web/20260419025945/https://www.akp.gov.kh/post/detail/366934",
    "timestamp": "20260419025945",
@@ -1353,6 +1441,11 @@
    "timestamp": "20261118000446",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.antarafoto.com/view/2912407/pengungkapan-kasus-tindak-pidana-kejahatan-siber": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.article19.org/wp-content/uploads/2021/03/Thailand_Truth_be_told_decriminalise_defamation-1.pdf": {
    "snapshot": "https://web.archive.org/web/20260208152356/https://www.article19.org/wp-content/uploads/2021/03/Thailand_Truth_be_told_decriminalise_defamation-1.pdf",
@@ -1445,6 +1538,23 @@
    "checked": "2026-12-09",
    "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.centreforcybersecurity.com/blog/personal-ai-agents-safety-singapore": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716": {
+   "snapshot": "https://web.archive.org/web/20261205181000/https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716",
+   "timestamp": "20261205181000",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
+  "https://www.channelnewsasia.com/singapore/personal-ai-agents-assistant-advisory-muse-dots-hermes-grok-openclaw-6529836": {
+   "snapshot": "https://web.archive.org/web/20261109060132/https://www.channelnewsasia.com/singapore/personal-ai-agents-assistant-advisory-muse-dots-hermes-grok-openclaw-6529836",
+   "timestamp": "20261109060132",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
   },
   "https://www.channelnewsasia.com/singapore/singapore-sports-school-deepfake-nude-images-students-police-investigating-4742506": {
    "snapshot": "https://web.archive.org/web/20261023065057/https://www.channelnewsasia.com/singapore/singapore-sports-school-deepfake-nude-images-students-police-investigating-4742506",
@@ -1721,11 +1831,21 @@
    "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.khmertimeskh.com/502064289/cambodia-and-tiktok-plan-joint-campaign-against-fake-news-and-ai-deepfakes/": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
   "https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026": {
    "snapshot": "https://web.archive.org/web/20261201094931/https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
    "timestamp": "20261201094931",
    "checked": "2026-12-01",
    "how": "saved by this tracker"
+  },
+  "https://www.komdigi.go.id/berita/siaran-pers/detail/lindungi-karya-jurnalistik-di-era-ai-wamen-nezar-patria-kemkomdigi-siapkan-empat-langkah-penataan": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.legal500.com/intelligence/thailand/media-telecoms-it-entertainment/thailands-no-id-no-ads-rule-a-new-step-towards-digital-accountability": {
    "snapshot": "https://web.archive.org/web/20261202114635/https://www.legal500.com/intelligence/thailand/media-telecoms-it-entertainment/thailands-no-id-no-ads-rule-a-new-step-towards-digital-accountability",
@@ -1776,6 +1896,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.malaymail.com/amp/news/malaysia/2026/11/18/mcmc-asks-anthropic-to-clarify-report-on-claude-powered-voter-targeting/243758": {
+   "snapshot": "https://web.archive.org/web/20261121033412/https://www.malaymail.com/amp/news/malaysia/2026/11/18/mcmc-asks-anthropic-to-clarify-report-on-claude-powered-voter-targeting/243758",
+   "timestamp": "20261121033412",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
   "https://www.malaymail.com/amp/news/money/2026/10/09/johor-stays-malaysias-data-centre-powerhouse-as-ai-demand-surges-bmi-says/238358": {
    "snapshot": "https://web.archive.org/web/20261010212200/https://www.malaymail.com/amp/news/money/2026/10/09/johor-stays-malaysias-data-centre-powerhouse-as-ai-demand-surges-bmi-says/238358",
    "timestamp": "20261010212200",
@@ -1799,6 +1925,11 @@
    "timestamp": "20260307203438",
    "checked": "2026-11-29",
    "how": "already in the archive"
+  },
+  "https://www.malaymail.com/news/malaysia/2026/11/17/over-13000-deepfakes-taken-down-since-2024-including-1178-targeting-political-leaders/243579": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804": {
    "checked": "2026-12-09",
@@ -1994,6 +2125,12 @@
    "checked": "2026-12-02",
    "how": "already in the archive"
   },
+  "https://www.nationthailand.com/news/general/40074030": {
+   "snapshot": "https://web.archive.org/web/20261206143854/https://www.nationthailand.com/news/general/40074030",
+   "timestamp": "20261206143854",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
   "https://www.nextdc.com/news/nextdc-goes-live-with-kl1-kuala-lumpur-launching-strategic-ai-ready-data-centre-in-southeast-asia": {
    "snapshot": "https://web.archive.org/web/20261114012627/https://www.nextdc.com/news/nextdc-goes-live-with-kl1-kuala-lumpur-launching-strategic-ai-ready-data-centre-in-southeast-asia",
    "timestamp": "20261114012627",
@@ -2010,6 +2147,12 @@
    "checked": "2026-12-09",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.nst.com.my/news/nation/2026/12/1593132/cops-probe-ai-generated-nude-deepfakes-involving-underage-girls": {
+   "snapshot": "https://web.archive.org/web/20261206132548/https://www.nst.com.my/news/nation/2026/12/1593132/cops-probe-ai-generated-nude-deepfakes-involving-underage-girls",
+   "timestamp": "20261206132548",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
   },
   "https://www.nxtconsultinggroup.com/en/research/thailand-horizon-scan-2026/trends/ai-law-regulation": {
    "snapshot": "https://web.archive.org/web/20261202050523/https://www.nxtconsultinggroup.com/en/research/thailand-horizon-scan-2026/trends/ai-law-regulation",
@@ -2045,6 +2188,16 @@
    "timestamp": "20260423111602",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.pna.gov.ph/article/house-oks-tougher-safe-spaces-bill-penalizing-grooming": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.pna.gov.ph/article/ipophl-readies-measure-protecting-artists-vs-ai-use": {
    "checked": "2026-12-09",
@@ -2113,6 +2266,11 @@
    "timestamp": "20261129112705",
    "checked": "2026-11-29",
    "how": "saved by this tracker"
+  },
+  "https://www.redasiainc.com/knowledge/indonesia-wants-ai-companies-to-pay-fairly-for-the-news-they-learn-from": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/": {
    "snapshot": "https://web.archive.org/web/20250917100631/https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/",
@@ -2200,6 +2358,12 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.straitstimes.com/singapore/courts-crime/5-weeks-jail-for-man-who-used-ai-to-create-fake-image-of-crocodile-at-pandan-reservoir": {
+   "snapshot": "https://web.archive.org/web/20261208194359/https://www.straitstimes.com/singapore/courts-crime/5-weeks-jail-for-man-who-used-ai-to-create-fake-image-of-crocodile-at-pandan-reservoir",
+   "timestamp": "20261208194359",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
+  },
   "https://www.taonhu.com/blog/quyet-dinh-1671-2026-national-ai-strategy-2030/": {
    "checked": "2026-12-09",
    "attempts": 1,
@@ -2215,6 +2379,17 @@
    "timestamp": "20261202051157",
    "checked": "2026-12-02",
    "how": "saved by this tracker"
+  },
+  "https://www.thaipbs.or.th/verify/en/content/18360": {
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://www.thaipbs.or.th/verify/en/content/18868": {
+   "snapshot": "https://web.archive.org/web/20261204103631/https://www.thaipbs.or.th/verify/en/content/18868",
+   "timestamp": "20261204103631",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
   },
   "https://www.thefreelibrary.com/Beware+of+Fake+News+generated+by+AI.-a0797874835": {
    "checked": "2026-12-09",
@@ -2269,6 +2444,12 @@
    "snapshot": "https://web.archive.org/web/20250312055346/https://www.thevibes.com/articles/news/105779/police-detect-five-vip-deepfake-videos-linked-to-investment-scams",
    "timestamp": "20250312055346",
    "checked": "2026-12-02",
+   "how": "already in the archive"
+  },
+  "https://www.thevibes.com/articles/news/130408/ai-generated-sexual-images-of-underage-girls-spark-police-probe": {
+   "snapshot": "https://web.archive.org/web/20261206152232/https://www.thevibes.com/articles/news/130408/ai-generated-sexual-images-of-underage-girls-spark-police-probe",
+   "timestamp": "20261206152232",
+   "checked": "2026-12-10",
    "how": "already in the archive"
   },
   "https://www.threads.com/@tribunbogor/post/DfXR3QaGe1J": {
@@ -2334,6 +2515,12 @@
    "timestamp": "20261202051606",
    "checked": "2026-12-02",
    "how": "saved by this tracker"
+  },
+  "https://www.vietnam-briefing.com/news/vietnam-digital-technology-penalties-decree-401-2026-nd-cp.html/": {
+   "snapshot": "https://web.archive.org/web/20261207111134/https://www.vietnam-briefing.com/news/vietnam-digital-technology-penalties-decree-401-2026-nd-cp.html/",
+   "timestamp": "20261207111134",
+   "checked": "2026-12-10",
+   "how": "already in the archive"
   },
   "https://www.wipo.int/wipolex/fr/legislation/details/7613": {
    "snapshot": "https://web.archive.org/web/20260903134832/https://www.wipo.int/wipolex/fr/legislation/details/7613",
