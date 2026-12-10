@@ -212,7 +212,7 @@
  {
   "item": "PSMS AI facial-recognition surveillance system",
   "country": "MM",
-  "why": "Military deployed Person Scrutinisation and Monitoring System (PSMS) nationwide from Mar 2024, integrating AI with digital ID and facial recognition; military claimed 1,657 'fugitives' flagged 7 Mar-21 May 2025 leading to arrests (Myanmar Internet Project; OECD incident 2021-03-18-f22d on earlier Safe City facial/LPR systems). No distinct official response separate from the deployment itself; primary source for the PSMS claim and arrest figures not located; SAC legitimacy flag applies.",
+  "why": "Military deployed Person Scrutinisation and Monitoring System (PSMS) nationwide from Mar 2024, integrating AI with digital ID and facial recognition; military claimed 1,657 'fugitives' flagged 7 Mar-21 May 2025 leading to arrests (Myanmar Internet Project; OECD incident 2021-03-18-f22d on earlier Safe City facial/LPR systems). No distinct official response separate from the deployment itself; primary source for the PSMS claim and arrest figures not located; SAC legitimacy flag applies. Re-checked 8 Dec 2026: corroborated by 2026 UN submissions (OHCHR, March 2026; Human Rights Myanmar, January 2026) describing AI-driven facial-recognition Safe City cameras in Yangon, Mandalay and Naypyidaw feeding PSMS-linked databases; still no distinct official response separate from the deployment itself, so it stays in the backlog.",
   "priority": "high"
  },
  {
@@ -368,7 +368,7 @@
  {
   "item": "Deepfake video impersonating PM Xanana Gusmão to promote an investment scheme (account \"Harry Murphy\"), flagged 22 Jan 2026",
   "country": "TL",
-  "why": "Single Facebook post by private individual Zevonia Vieira; AI attribution is the poster's own SORA-frame analysis (66.67% manipulation probability) with no independent verification; no official response (PM / Press Council / ANC / police) found; post calls on the Press Council and fact-checking team to verify and block. Earliest public record is the post date, 22 Jan 2026. Re-checked 1 Dec 2026: targeted search found no direct hit; the PM's 27 Oct 2026 Dili speech on combating online scams is context, not a response to a Gusmão deepfake.",
+  "why": "Single Facebook post by private individual Zevonia Vieira; AI attribution is the poster's own SORA-frame analysis (66.67% manipulation probability) with no independent verification; no official response (PM / Press Council / ANC / police) found; post calls on the Press Council and fact-checking team to verify and block. Earliest public record is the post date, 22 Jan 2026. Re-checked 1 Dec 2026: targeted search found no direct hit; the PM's 27 Oct 2026 Dili speech on combating online scams is context, not a response to a Gusmão deepfake. Re-checked 8 Dec 2026: still no official response (PM, Press Council, ANC or police) found.",
   "priority": "high"
  },
  {
@@ -458,7 +458,7 @@
  {
   "item": "Thailand 'Nth Room' Facebook group sharing AI-generated nude images of women (OECD AIM 2026-10-31-7f1b)",
   "country": "TH",
-  "why": "Whistleblower on X (28 Oct 2026) alleged a private Facebook group with up to 230,000 members shared photographs, videos and AI-generated nude images of female celebrities, students and ordinary women without consent, operating since April 2025; reported by Malay Mail (3 Nov 2026) and Sports Chosun (1 Nov 2026). The claims — including the membership figure (another source says 130,000) and the identities of alleged members — remain unverified, and no Thai police, MDES or ETDA response was found as of 1 Dec 2026. Re-check for an official investigation or takedown before adding.",
+  "why": "Whistleblower on X (28 Oct 2026) alleged a private Facebook group with up to 230,000 members shared photographs, videos and AI-generated nude images of female celebrities, students and ordinary women without consent, operating since April 2025; reported by Malay Mail (3 Nov 2026) and Sports Chosun (1 Nov 2026). The claims — including the membership figure (another source says 130,000) and the identities of alleged members — remain unverified, and no Thai police, MDES or ETDA response was found as of 1 Dec 2026. Re-check for an official investigation or takedown before adding. Re-checked 8 Dec 2026: still no Thai police, MDES or ETDA response found; allegations remain unverified.",
   "priority": "high"
  },
  {
@@ -528,9 +528,117 @@
   "priority": "low"
  },
  {
-  "item": "Thailand: GT13 campaign — threat actor using autonomous agentic AI to attack enterprise systems (ThaiCERT urgent advisory, 28 Nov 2026)",
-  "country": "TH",
-  "why": "ThaiCERT issued an urgent advisory on 28 Nov 2026 saying threat actor GreyNoise Threat 13 (GT13) uses autonomous agentic AI, combined with human oversight, to accelerate vulnerability scanning, forge administrator session cookies and seize domain-level control, exploiting flaws in Check Point SmartConsole, Citrix NetScaler, Ivanti and Rejetto HFS; at least 22 critical organisations affected via 99+ IP addresses, with Thai government agencies, banks and corporates urged to patch. The AI-agentic attribution is contested: GreyNoise, the primary source for the campaign (confirmed attack activity 17 Oct–2 Nov 2026; 24 Check Point servers compromised across 22 organisations), calls AI use an assessment and explicitly 'not confirmed AI use'; ThaiCERT's account is more categorical. Held until the AI attribution is confirmed by a second primary source, or the campaign can be recorded in a way that separates the confirmed intrusion from the AI claim. Do not assert the AI-agentic claim as fact on ThaiCERT's account alone.",
+  "item": "Group-IB report: deepfake videos of PM Lawrence Wong and Minister K Shanmugam promote the \"Immediate Era\" investment platform via Google Ads (2 Dec 2026)",
+  "country": "SG",
+  "why": "Group-IB reported 3,808 Singaporeans clicked the ads in the prior month, with 685 redirected to scam sites; 28 verified advertiser accounts and 119 domains mimicking news sites. No Singapore official response (SPF, MAS or CSA) found as of 8 Dec 2026. Hold until an official response appears.",
   "priority": "high"
+ },
+ {
+  "item": "Fake TikTok account misusing Human Resources Minister R. Ramanan name and image (8 Dec 2026)",
+  "country": "MY",
+  "why": "Minister urged MCMC to act against a TikTok account misusing his name and videos of someone who looks like him to offer financial assistance. AI involvement is not confirmed in the reporting; hold until AI use or an MCMC response is verified.",
+  "priority": "medium"
+ },
+ {
+  "item": "Laos Bokeo online-scam raid: more than 1,000 detained (7 Dec 2026)",
+  "country": "LA",
+  "why": "Security forces raided an unfinished hotel and pub complex in Tonpheung District, Bokeo, detaining more than 1,000 suspects of at least eight nationalities. No AI or deepfake element is stated in the reporting found; the AI link is contextual only (Technology Minister October 2026 remarks). Hold unless an AI element is verified.",
+  "priority": "medium"
+ },
+ {
+  "item": "China-Laos joint telecom-fraud crackdown: 14 centres dismantled, 226 arrested (announced 8 Dec 2026)",
+  "country": "LA",
+  "why": "Chinese and Lao police dismantled 14 telecom-fraud centres in Vientiane, Champasak and elsewhere under the International Alliance Combating Telecom and Cyber Fraud. No AI or deepfake element is stated in the reporting found. Hold unless an AI element is verified.",
+  "priority": "medium"
+ },
+ {
+  "item": "\"Disruption Week Bangkok\" cuts connectivity to 40 Myanmar scam compounds (2-4 Dec 2026)",
+  "country": "MM",
+  "why": "Royal Thai Police Anti-Cyber Scam Centre and the US FBI, with Meta and 30+ organisations, cut illegal internet and telephone links to 40 scam compounds in Myanmar, froze about 231 million baht in crypto and arrested 50 people. No report found ties the compounds to AI use, and there is no Myanmar-government actor. Hold unless an AI element is verified.",
+  "priority": "medium"
+ },
+ {
+  "item": "Dili Declaration on AI, media regulation and journalist safety (26 Nov 2026)",
+  "country": "TL",
+  "why": "Media regulators from Portuguese-speaking countries signed the declaration at their 10th meeting in Dili, hosted by the Press Council of Timor-Leste. Found only via an ICAIRE aggregation of Radio Rafa Timor-Leste; no declaration text or Timorese government primary source located, and it is a regulators-platform declaration, not a Timor-Leste government instrument alone.",
+  "priority": "low"
+ },
+ {
+  "item": "ANUNNAI AI platform presented for the 2029 ASEAN chairmanship (30 Oct 2026)",
+  "country": "TL",
+  "why": "Government presentation of an AI platform to support Timor-Leste 2029 ASEAN chairmanship preparations (timor-leste.gov.tl). A government AI-use pilot, not a governance instrument and not an incident; context only unless a policy or response attaches to it.",
+  "priority": "low"
+ },
+ {
+  "item": "CICC warning on AI fraud and voice cloning, with 152 AI-related complaints (4 Dec 2026)",
+  "country": "PH",
+  "why": "CICC said it had received 152 AI-related complaints and had monitored more than 300 incidents since January involving AI images or videos used to make scammers appear genuine; PNP warned separately on AI voice-cloning scams. Aggregate warning with no single incident to link a response row to; hold as context.",
+  "priority": "medium"
+ },
+ {
+  "item": "Cambodia calls for Mekong-Lancang deepfake and fact-checking cooperation (2 Dec 2026)",
+  "country": "KH",
+  "why": "Information Ministry Undersecretary of State Prak Thaveak Amida urged Mekong-Lancang partners to build joint fact-checking and rapid information-sharing networks and expand technical cooperation to detect deepfakes. A call and proposal, not a signed agreement or new instrument.",
+  "priority": "low"
+ },
+ {
+  "item": "National Competition Commission warning on AI deepfake shopping scams (28 Nov 2026)",
+  "country": "VN",
+  "why": "The Commission warned that fraudsters use AI deepfake images, voices and videos to impersonate celebrities, doctors, police and relatives to sell unverified goods. The dated event is a restatement; the underlying official action (letters to Shopee, Lazada, TikTok, Zalo and Meta) was in April 2026.",
+  "priority": "low"
+ },
+ {
+  "item": "AI deepfake videos of BLACKPINK Jennie prompt criminal complaints in Korea (24 Nov 2026)",
+  "country": "PH",
+  "why": "OA Entertainment said it filed criminal complaints in Korea over AI deepfake videos; OECD AIM lists it as an incident. No Philippine official response or Philippine jurisdiction was established, so it does not meet the tracker inclusion bar for PH.",
+  "priority": "low"
+ },
+ {
+  "item": "Pontianak online-fraud syndicate: 31 foreign nationals named suspects (1 Dec 2026)",
+  "country": "ID",
+  "why": "Polri said 31 foreign nationals were named suspects in a transnational fraud syndicate. No AI use was stated in the reporting found (video-call police impersonation, not AI). Hold unless an AI element is verified.",
+  "priority": "low"
+ },
+ {
+  "item": "Four AI short-drama apps vanish from Vietnam App Store (23 Nov 2026)",
+  "country": "VN",
+  "why": "DramaBox, NetShort, DramaWave and CashFlicks vanished from Vietnam App Store on 23 Nov 2026, but no confirmed official order was found (Apple has not named who ordered removal). Hold until an ordering authority is verified.",
+  "priority": "low"
+ },
+ {
+  "item": "Fahmi floats Australia-style law letting users bypass social-media algorithms (3 Dec 2026)",
+  "country": "MY",
+  "why": "Communications Minister Fahmi Fadzil said Malaysia should consider legislation giving users more choice over the content they see, citing Australia new law, while confirming no directives have been issued to platforms and no manipulation has been detected in Malaysia. An early policy consideration only: no bill tabled, no timeline.",
+  "priority": "low"
+ },
+ {
+  "item": "MCMC sues Google over YouTube harmful-content moderation failures, RM600m (announced 25 Nov 2026)",
+  "country": "MY",
+  "why": "MCMC filed two RM300m suits alleging Google failed to act adequately on harmful YouTube material, citing 74,703 reports in Jan-Oct 2026 of which 99.8% concerned online gambling. The AI link is indirect (platform moderation is AI-driven; OECD lists it as an AI-moderation incident) and the second suit is not AI-related. Hold pending a judgement on whether it meets the tracker bar.",
+  "priority": "medium"
+ },
+ {
+  "item": "Police advise public to preserve original deepfake and scam files and not forward them (26 Nov 2026)",
+  "country": "MY",
+  "why": "Royal Malaysia Police (Federal Commercial Crime Investigation Department, Digital Forensics) warned at NEXSEC2026 that forwarding scam videos or images compresses files and strips the pixel and metadata traces needed to trace their origin, and described AI voice cloning from brief silent-call samples. General advice with no single incident to link a response row to; hold as context.",
+  "priority": "low"
+ },
+ {
+  "item": "MAS warns against giving personal AI agents bank logins; \"know your agent\" protocol planned (19 Nov 2026)",
+  "country": "SG",
+  "why": "MAS Managing Director Chia Der Jiun said at the Singapore FinTech Festival that consumers should not hand personal AI agents their financial-account logins, and that MAS will facilitate a \"know your agent\" protocol plus a sandbox with the Future of Finance Institute to test agent payments. A planned protocol, not yet published; hold until the protocol or sandbox is issued.",
+  "priority": "medium"
+ },
+ {
+  "item": "OCBC blocks third-party AI agents, including Meta Muse, from its banking platforms (6 Dec 2026)",
+  "country": "SG",
+  "why": "OCBC said it has safeguards to detect and prevent autonomous AI agents from acting inside its internet and mobile banking, following the MAS warning and the 6 Nov CSA/GovTech/IMDA advisory. Industry action, not a government act; no OCBC primary document found. Hold unless a regulator action attaches.",
+  "priority": "low"
+ },
+ {
+  "item": "Grab/WeRide autonomous shuttle near-miss with a schoolgirl in Punggol, Singapore (5 Nov 2026)",
+  "country": "SG",
+  "why": "AI Incident Database incident 1832: an autonomous shuttle had a near-miss with a schoolgirl. No official response (LTA or operator) was found in this pass. Hold until an official response or a verified account of the incident is located.",
+  "priority": "low"
  }
 ]

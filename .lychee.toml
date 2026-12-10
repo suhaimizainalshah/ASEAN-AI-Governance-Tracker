@@ -91,6 +91,20 @@ exclude = [
   # in the next data update (responses/84, attached to MY-I-04):
   # https://www.malaymail.com/news/malaysia/2026/11/17/over-13000-deepfakes-taken-down-since-2024-including-1178-targeting-political-leaders/243579
   "medianews\\.tech",
+  # www.polis.gov.bn (Royal Brunei Police Force) is unreachable from the
+  # GitHub Actions runner ("Network unreachable" on the PR #28 link-check run,
+  # 10 Dec 2026) but both pages return 200 for a reader (checked by hand with
+  # curl and a browser user-agent, 10 Dec 2026). The host blocks datacenter /
+  # automated IPs. Rows BN-I-02, BN-I-05, BN-R-02, BN-R-06 and BN-R-07 were
+  # verified against these sources when added, so this is a checker limit,
+  # not a dead link.
+  "www\\.polis\\.gov\\.bn",
+  # regulations.ai returns 403 to automated checkers (lychee and curl, PR #28
+  # link-check run, 10 Dec 2026) but the pages load for a reader (checked by
+  # hand via a text fetch, 10 Dec 2026; e.g. the Thailand AI Regulation
+  # Overview). Rows ID-P-05, PH-P-02, PH-P-03, PH-P-06, PH-P-07, TH-P-01 and
+  # TH-P-02 cite it, so this is a checker limit, not a dead link.
+  "regulations\\.ai",
   # Sucuri bot challenge: 307 with no usable redirect target (checked 23 Nov 2026).
   # The ASEAN Responsible AI Roadmap page loads for a human reader.
   "asean\\.org/book/asean-responsible-ai-roadmap-2025-2030/",

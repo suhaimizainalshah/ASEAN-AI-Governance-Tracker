@@ -255,7 +255,7 @@ verified = max(r["verified_on"] for r in incidents + responses + instruments)
 # How often the tracker is checked, and when it last was. After EVERY check, set LAST_CHECKED to that day, even if nothing new was found:
 # the page says "Updated weekly. Last checked …" and shows an overdue notice by itself if a check is late. (verified is the newest record.)
 UPDATE_EVERY_DAYS = 7
-LAST_CHECKED = "2026-12-01"
+LAST_CHECKED = "2026-12-08"
 LAST_CHECKED = max(LAST_CHECKED, verified)
 stats = load_stats()
 payload = dict(
