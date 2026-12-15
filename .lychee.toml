@@ -119,6 +119,18 @@ exclude = [
   "vietbao\\.vn/en/video-mc-quyen-linh-livestream-len-tieng-ve-tin-don-ac-y-576085\\.html",
   # PRIVACY.html does not exist as a file in the repo; GitHub Pages renders it
   # from PRIVACY.md with Jekyll, so the link is live on the site but not here.
+  # ekon.go.id (Indonesia Coordinating Ministry for Economic Affairs) serves
+  # an incomplete TLS chain: lychee and curl fail with UnknownIssuer while
+  # browsers and Firecrawl read the pages fine (verified 15 Dec 2026, WAICO
+  # signing releases 7016/7019). Checker limit, not a dead link.
+  "www\\.ekon\\.go\\.id",
+  # Bot protection: 403 to automated requests on the PR #30 link-check run
+  # (15 Dec 2026). Pages verified live by hand the same day (jcu.edu.sg
+  # returns 200 with a browser user-agent; politiko.com.ph and
+  # themalaysianreserve.com block datacenter IPs). Checker limit.
+  "politiko\\.com\\.ph",
+  "themalaysianreserve\\.com",
+  "www\\.jcu\\.edu\\.sg",
   "PRIVACY\\.html",
 ]
 # mailto: links (the corrections address) are not checked by default
