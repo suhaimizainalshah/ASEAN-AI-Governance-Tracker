@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-10",
- "sources": 446,
- "archived": 306,
+ "updated": "2026-12-17",
+ "sources": 492,
+ "archived": 354,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -11,8 +11,8 @@
    "how": "already in the archive"
   },
   "http://www.lsp.moic.gov.la/index.php?r=site%2Fdownloadfile1&file=Announcement_2017050800054948.pdf": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "http://www.mondaq.com/Article/1044916": {
@@ -64,8 +64,8 @@
    "how": "saved by this tracker"
   },
   "https://airiskwire.com/cases/LR-2026-0773": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://akp.gov.kh/post/detail/366953": {
@@ -81,9 +81,10 @@
    "how": "already in the archive"
   },
   "https://artificialintelligenceregulations.com/jurisdictions/vietnam.html": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216092929/https://artificialintelligenceregulations.com/jurisdictions/vietnam.html",
+   "timestamp": "20261216092929",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://asean.org/book/asean-responsible-ai-roadmap-2025-2030/": {
    "snapshot": "https://web.archive.org/web/20260113083906/https://asean.org/book/asean-responsible-ai-roadmap-2025-2030/",
@@ -121,10 +122,17 @@
    "checked": "2026-12-02",
    "how": "saved by this tracker"
   },
+  "https://asia.nikkei.com/business/technology/singapore-linked-data-center-projects-face-growing-rejection-in-indonesia": {
+   "snapshot": "https://web.archive.org/web/20261215054103/https://asia.nikkei.com/business/technology/singapore-linked-data-center-projects-face-growing-rejection-in-indonesia",
+   "timestamp": "20261215054103",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://asiadaily.org/news/19102/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261217192132/https://asiadaily.org/news/19102/",
+   "timestamp": "20261217192132",
+   "checked": "2026-12-17",
+   "how": "saved by this tracker"
   },
   "https://asianews.network/?p=235388": {
    "snapshot": "https://web.archive.org/web/20261129111242/https://asianews.network/ai-rules-pushed-to-2026-as-indonesian-government-charts-next-move/",
@@ -139,9 +147,10 @@
    "how": "saved by this tracker"
   },
   "https://asianewstoday.com/akps-denies-authenticity-of-viral-video-of-director-general-supporting-aid-distribution/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216041743/https://asianewstoday.com/akps-denies-authenticity-of-viral-video-of-director-general-supporting-aid-distribution/",
+   "timestamp": "20261216041743",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Acts%20Supplement/26acts21.pdf": {
    "snapshot": "https://web.archive.org/web/20261015075253/https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Acts%20Supplement/26acts21.pdf",
@@ -160,6 +169,17 @@
    "timestamp": "20261129111702",
    "checked": "2026-11-29",
    "how": "saved by this tracker"
+  },
+  "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-13-10-2026-2-102261014170254204.htm": {
+   "snapshot": "https://web.archive.org/web/20261120074123/https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-13-10-2026-2-102261014170254204.htm",
+   "timestamp": "20261120074123",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://bappeda.jabarprov.go.id/kdm-hentikan-sementara-pusat-data-ai-di-kawasan-jatiluhur-karena-belum-ada-amdal-dan-pbg/": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "The target server blocks access to https://bappeda.jabarprov.go.id/kdm-hentikan-sementara-pusat-data-ai-di-kawasan-jatiluhur-karena-belum-ada-amdal-dan-pbg/. (HTTP status=403)"
   },
   "https://bernama.com/en/news.php?id=2379329": {
    "snapshot": "https://web.archive.org/web/20250112155328/https://bernama.com/en/news.php?id=2379329",
@@ -192,8 +212,8 @@
    "how": "already in the archive"
   },
   "https://bworldonline.com/banking-finance/2026/06/30/759942/bsp-sets-governance-principles-for-banks-responsible-ethical-ai-use/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://bworldonline.com/opinion/2026/10/13/786676/a-privacy-caution-on-ai-generated-images/": {
@@ -203,9 +223,9 @@
    "how": "already in the archive"
   },
   "https://bworldonline.com/technology/2026/11/20/795568/executive-order-no-131-or-the-adoption-of-the-philippine-ai-governance-framework-explained/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://bworldonline.com/the-nation/2024/04/28/591407/marcos-deepfake-probe-sought/": {
    "snapshot": "https://web.archive.org/web/20251116100920/https://bworldonline.com/the-nation/2024/04/28/591407/marcos-deepfake-probe-sought/",
@@ -220,9 +240,10 @@
    "how": "already in the archive"
   },
   "https://cafebiz.vn/bat-dau-so-nguyen-tien-dat-sn-2004-trong-chuyen-an-dac-biet-lien-quan-1000-tai-khoan-ngan-hang-176260626145803904.chn": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209050408/https://cafebiz.vn/bat-dau-so-nguyen-tien-dat-sn-2004-trong-chuyen-an-dac-biet-lien-quan-1000-tai-khoan-ngan-hang-176260626145803904.chn",
+   "timestamp": "20261209050408",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://cambodiacounsel.com/data-privacy/": {
    "snapshot": "https://web.archive.org/web/20250722063254/https://cambodiacounsel.com/data-privacy/",
@@ -231,8 +252,8 @@
    "how": "already in the archive"
   },
   "https://city-lawyer.net/en/thaicert-gt13-agentic-ai-enterprise-hacking/": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://cms-tnbd.techkitabn.com/deepfake-ai-and-brunei/": {
@@ -242,15 +263,9 @@
    "how": "saved by this tracker"
   },
   "https://congthuong.vn/ai-va-chuyen-doi-so-ngan-hang-truoc-nhung-rui-ro-phi-truyen-thong-ky-i-khi-ke-gian-biet-dung-ai-479152.html": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  "https://constructionreviewonline.com/kul2-hyperscale-data-center-cyberjaya-malaysia/": {
-   "snapshot": "https://web.archive.org/web/20260521205446/https://constructionreviewonline.com/kul2-hyperscale-data-center-cyberjaya-malaysia/",
-   "timestamp": "20260521205446",
-   "checked": "2026-12-01",
-   "how": "already in the archive"
   },
   "https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/": {
    "snapshot": "https://web.archive.org/web/20260311195103/https://conventuslaw.com/featured-content/regulation-of-artificial-intelligence-in-indonesia/",
@@ -265,19 +280,19 @@
    "how": "already in the archive"
   },
   "https://cw-prod-gblgws-a-cm.cushwake.com/en/singapore/news/2026/08/apac-dc-h1-2026": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "The target server returned a bad gateway error for https://cw-prod-gblgws-a-cm.cushwake.com/en/singapore/news/2026/08/apac-dc-h1-2026. (HTTP status=502)"
   },
   "https://cybercode.ph/who-owns-ai-generated-content-philippines/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://dadilaw.vn/en/decree-393-2026-work-permit-exemption/": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://danviet.vn/tin-showbiz-24h-nsnd-xuan-bac-ve-tham-que-ly-hai-buc-xuc-vi-bi-gia-mao-d1423272.html": {
    "snapshot": "https://web.archive.org/web/20260507094016/https://danviet.vn/tin-showbiz-24h-nsnd-xuan-bac-ve-tham-que-ly-hai-buc-xuc-vi-bi-gia-mao-d1423272.html",
@@ -316,8 +331,8 @@
    "how": "already in the archive"
   },
   "https://digicastnegros.com/javi-files-ai-para-sa-tao-act-with-ban-on-sexual-deepfakes-social-scoring/": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://digitalpolicyalert.org/change/10322-mosti-national-artificial-intelligence-roadmap-2021-2025": {
@@ -345,9 +360,10 @@
    "how": "already in the archive"
   },
   "https://digitalpolicyalert.org/event/22856-adopted-mosti-national-guidelines-on-ai-governance-and-ethics": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209051159/https://digitalpolicyalert.org/event/22856-adopted-mosti-national-guidelines-on-ai-governance-and-ethics",
+   "timestamp": "20261209051159",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://digitalpolicyalert.org/event/23251-postponed-pdpa-to-june-2022-including-data-transfer-provisions": {
    "snapshot": "https://web.archive.org/web/20261202051037/https://digitalpolicyalert.org/event/23251-postponed-pdpa-to-june-2022-including-data-transfer-provisions",
@@ -374,14 +390,15 @@
    "how": "already in the archive"
   },
   "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261217200257/https://docs.congress.hrep.online/legisdocs/basic_20/HB12014.pdf",
+   "timestamp": "20261217200257",
+   "checked": "2026-12-17",
+   "how": "saved by this tracker"
   },
   "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/": {
    "snapshot": "https://web.archive.org/web/20261129111605/https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/",
@@ -402,9 +419,9 @@
    "how": "already in the archive"
   },
   "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/101138": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://en.antaranews.com/news/304374/kominfo-pushes-for-comprehensive-ai-regulation": {
    "snapshot": "https://web.archive.org/web/20250725070426/https://en.antaranews.com/news/304374/kominfo-pushes-for-comprehensive-ai-regulation",
@@ -419,13 +436,14 @@
    "how": "already in the archive"
   },
   "https://en.thairath.co.th/news/politic/2971141": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261210055550/https://en.thairath.co.th/news/politic/2971141",
+   "timestamp": "20261210055550",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://en.vietnamplus.vn/vietnam-draws-hyperscalers-cloud-titans-ai-players-post349644.vnp": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://en.wikipedia.org/wiki/2024_in_Singapore": {
@@ -441,18 +459,19 @@
    "how": "already in the archive"
   },
   "https://engagemedia.org/?p=71318": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-  },
-  "https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html": {
+   "snapshot": "https://web.archive.org/web/20261210060617/https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html",
+   "timestamp": "20261210060617",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://eorvietnam.vn/work-permit-vietnam": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://epoch.ai/data/ai-data-centers/directory/dayone-nusajaya": {
@@ -462,8 +481,8 @@
    "how": "already in the archive"
   },
   "https://epoch.ai/data/ai-data-centers/directory/ytl-johor": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://feuadvocate.net/ph-restores-grok-access-after-ban-over-ai-generated-sexual-content/": {
@@ -478,9 +497,10 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://fintechnews.sg/136921/security/singapore-anti-scam-bill/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209052458/https://fintechnews.sg/136921/security/singapore-anti-scam-bill/",
+   "timestamp": "20261209052458",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/": {
    "snapshot": "https://web.archive.org/web/20261118075846/https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/",
@@ -503,12 +523,6 @@
    "snapshot": "https://web.archive.org/web/20260812234838/https://iapp.org/news/a/notes-from-the-asia-pacific-region-check-up-reveals-new-prescriptions-for-compliance",
    "timestamp": "20260812234838",
    "checked": "2026-11-29",
-   "how": "already in the archive"
-  },
-  "https://iesr.or.id/en/iesr-supports-temporary-shutdown-of-bdx-data-center-in-jatiluhur-urges-government-to-immediately-issue-ai-safeguard-regulations-and-green-data-center-standards/": {
-   "snapshot": "https://web.archive.org/web/20261007161248/https://iesr.or.id/en/iesr-supports-temporary-shutdown-of-bdx-data-center-in-jatiluhur-urges-government-to-immediately-issue-ai-safeguard-regulations-and-green-data-center-standards/",
-   "timestamp": "20261007161248",
-   "checked": "2026-12-01",
    "how": "already in the archive"
   },
   "https://incidentdatabase.ai/cite/1127/": {
@@ -638,12 +652,18 @@
    "how": "already in the archive"
   },
   "https://insightplus.bakermckenzie.com/bm/technology-media-telecommunications_1/singapore-launch-of-expanded-asean-guide-on-ai-governance-and-ethics-generative-ai": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "Job failed."
   },
   "https://intimedia.id/read/indonesias-communications-minister-outlines-three-strategic-measures-to-address-us-restrictions-on-ai-chip-and-server-exports": {
-   "checked": "2026-12-10",
+   "snapshot": "https://web.archive.org/web/20261210055016/https://intimedia.id/read/indonesias-communications-minister-outlines-three-strategic-measures-to-address-us-restrictions-on-ai-chip-and-server-exports",
+   "timestamp": "20261210055016",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://jakartaonair.com/cek-fakta/cek-fakta-video-ketua-wantimpres-pratikno-membantah-terlibat-penyadapan-dan-makar-ternyata-buatan-ai/": {
+   "checked": "2026-12-17",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
@@ -659,9 +679,10 @@
    "how": "saved by this tracker"
   },
   "https://jawawa.id/newsitem/metro-jakarta-police-arrest-three-suspects-over-extortion-using-ai-porn-videos-1795431281": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261210055212/https://jawawa.id/newsitem/metro-jakarta-police-arrest-three-suspects-over-extortion-using-ai-porn-videos-1795431281",
+   "timestamp": "20261210055212",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784": {
    "snapshot": "https://web.archive.org/web/20261201094214/https://jawawa.id/newsitem/sultan-hb-x-targeted-again-by-ai-generated-deepfake-scams-1788918784",
@@ -670,9 +691,9 @@
    "how": "saved by this tracker"
   },
   "https://journal.privietlab.org/index.php/IJLGR/article/view/2300": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://kabar24.bisnis.com/read/20250123/16/1834393/bareskrim-gandeng-komdigi-cegah-kasus-video-deepfake-ai": {
    "snapshot": "https://web.archive.org/web/20250616023510/https://kabar24.bisnis.com/read/20250123/16/1834393/bareskrim-gandeng-komdigi-cegah-kasus-video-deepfake-ai",
@@ -698,11 +719,27 @@
    "checked": "2026-12-01",
    "how": "already in the archive"
   },
+  "https://kpl.gov.la/En/detail.aspx?id=107647": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://kpl.gov.la/En/detail.aspx?id=110307": {
+   "snapshot": "https://web.archive.org/web/20261104000057/https://kpl.gov.la/En/detail.aspx?id=110307",
+   "timestamp": "20261104000057",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://kpl.gov.la/en/detail.aspx?id=110247": {
    "snapshot": "https://web.archive.org/web/20261202051740/https://kpl.gov.la/en/detail.aspx?id=110247",
    "timestamp": "20261202051740",
    "checked": "2026-12-02",
    "how": "saved by this tracker"
+  },
+  "https://la.china-embassy.gov.cn/eng/news/202607/t20260717_11985012.htm": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://lawnet.vn/en/laws/how-to-identify-and-prevent-online-fraud-what-should-vietnamese-citizens-do-when-suffering-a-online-109538.html": {
    "checked": "2026-12-09",
@@ -721,6 +758,11 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://luatvietnam.vn/linh-vuc-khac/thong-tu-53-2026-tt-nhnn-quy-dinh-an-toan-va-quan-ly-rui-ro-ai-trong-ngan-hang-449984-d1.html": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://malaysia-ai.my/?p=3490": {
    "snapshot": "https://web.archive.org/web/20261201094547/https://malaysia-ai.my/barisan-nasional-deputy-warns-of-ai-made-fake-video-offering-rm25000/",
    "timestamp": "20261201094547",
@@ -733,12 +775,6 @@
    "checked": "2026-11-29",
    "how": "saved by this tracker"
   },
-  "https://malaysiantribune.com/akps-viral-video-of-dg-supporting-aid-fake/": {
-   "snapshot": "https://web.archive.org/web/20260108045254/https://malaysiantribune.com/akps-viral-video-of-dg-supporting-aid-fake/",
-   "timestamp": "20260108045254",
-   "checked": "2026-11-26",
-   "how": "already in the archive"
-  },
   "https://malaysiantribune.com/tiktok-accounts-exploit-ai-image-of-johor-exco-in-alleged-scam/": {
    "snapshot": "https://web.archive.org/web/20260226024758/https://malaysiantribune.com/tiktok-accounts-exploit-ai-image-of-johor-exco-in-alleged-scam/",
    "timestamp": "20260226024758",
@@ -746,9 +782,10 @@
    "how": "already in the archive"
   },
   "https://manilatimes.com/philippine-officials-face-scrutiny-over-ai-generated-fake-news": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209044608/https://manilatimes.com/philippine-officials-face-scrutiny-over-ai-generated-fake-news",
+   "timestamp": "20261209044608",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://marketech-apac.com/indonesia-restores-conditional-access-to-grok-ai-following-x-corp-commitment/": {
    "snapshot": "https://web.archive.org/web/20260205004404/https://marketech-apac.com/indonesia-restores-conditional-access-to-grok-ai-following-x-corp-commitment/",
@@ -773,9 +810,22 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://mb.com.ph/2026/08/07/diokno-renews-push-for-ai-legal-framework-eyes-workers-protection": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216044803/https://mb.com.ph/2026/08/07/diokno-renews-push-for-ai-legal-framework-eyes-workers-protection",
+   "timestamp": "20261216044803",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://mdn.gov.mm/en/mpf-members-duties-vital-state-security-public-safety": {
+   "snapshot": "https://web.archive.org/web/20261007220418/https://mdn.gov.mm/en/mpf-members-duties-vital-state-security-public-safety",
+   "timestamp": "20261007220418",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://mediaselangor.com/en/2026/02/345513": {
+   "snapshot": "https://web.archive.org/web/20261201192320/https://mediaselangor.com/en/2026/02/345513",
+   "timestamp": "20261201192320",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://mediaselangor.com/en/2026/10/401942": {
    "snapshot": "https://web.archive.org/web/20261110024047/https://mediaselangor.com/en/2026/10/401942",
@@ -824,9 +874,10 @@
    "how": "saved by this tracker"
   },
   "https://newsare.net/news/1083920": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216040831/https://newsare.net/news/1083920",
+   "timestamp": "20261216040831",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://newsbytes.ph/2026/04/14/dict-pco-doj-formalize-oplan-kontra-fake-news-amid-rising-deepfake-threats/": {
    "snapshot": "https://web.archive.org/web/20260419085733/https://newsbytes.ph/2026/04/14/dict-pco-doj-formalize-oplan-kontra-fake-news-amid-rising-deepfake-threats/",
@@ -835,9 +886,10 @@
    "how": "already in the archive"
   },
   "https://newscentralmedia.com/aipa-endorses-ph-ai-center-plan-urges-stronger-regional-governance/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216044549/https://newscentralmedia.com/aipa-endorses-ph-ai-center-plan-urges-stronger-regional-governance/",
+   "timestamp": "20261216044549",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://newsinfo.inquirer.net/1933697/remulla-on-deep-fake-audio": {
    "snapshot": "https://web.archive.org/web/20250725075953/https://newsinfo.inquirer.net/1933697/remulla-on-deep-fake-audio",
@@ -858,9 +910,10 @@
    "how": "already in the archive"
   },
   "https://newsinfo.inquirer.net/2346431/house-oks-bill-strengthening-safe-spaces-act/amp": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://newsinfo.inquirer.net/2346431/house-oks-bill-strengthening-safe-spaces-act/amp\",\"job_id\":null,\"message\":\"The same snapshot had been made 361 hou"
+   "snapshot": "https://web.archive.org/web/20261125044117/https://newsinfo.inquirer.net/2346431/house-oks-bill-strengthening-safe-spaces-act/amp",
+   "timestamp": "20261125044117",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://newswav.com/article/pdrm-identifies-deepfake-videos-of-pm-anwar-ibrahim-used-in-investment-scam-A2503_vUg3Hz": {
    "checked": "2026-12-09",
@@ -868,9 +921,10 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://nope.net/incidents/2025-semarang-university-student-ai-edited-sexual-images-of-former-schools-students-and-teacher-one-year-sentence": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216040454/https://nope.net/incidents/2025-semarang-university-student-ai-edited-sexual-images-of-former-schools-students-and-teacher-one-year-sentence",
+   "timestamp": "20261216040454",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://nst.com.my/amp/business/corporate/2024/07/1080086/sc-warns-public-against-investment-scams-using-deepfake-mimic": {
    "checked": "2026-12-09",
@@ -878,34 +932,35 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2023-12-05-b2db": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209044123/https://oecd.ai/en/incidents/2023-12-05-b2db",
+   "timestamp": "20261209044123",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://oecd.ai/en/incidents/2024-01-18-5504": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://oecd.ai/en/incidents/2025-03-02-5747": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-04-23-0d58": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-08-06-3314": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-08-20-b4e1": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-09-09-c8d7": {
    "checked": "2026-12-09",
@@ -913,33 +968,33 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-09-15-7836": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2025-12-07-ca89": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://oecd.ai/en/incidents/2025-12-08-ef7a": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-01-08-769c": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-01-16-79fb": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-02-24-172e": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-02-25-6b6d": {
@@ -949,8 +1004,8 @@
    "how": "already in the archive"
   },
   "https://oecd.ai/en/incidents/2026-05-01-a290": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-05-18-40c8": {
@@ -984,8 +1039,8 @@
    "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-07-10-acb9": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-07-14-30f1": {
@@ -1001,8 +1056,8 @@
    "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-07-22-813e": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-07-31-b86c": {
@@ -1012,8 +1067,8 @@
    "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-09-11-3c86": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-09-17-3946": {
@@ -1035,28 +1090,31 @@
    "how": "saved by this tracker"
   },
   "https://oecd.ai/en/incidents/2026-10-03-5696": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216040235/https://oecd.ai/en/incidents/2026-10-03-5696",
+   "timestamp": "20261216040235",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://oecd.ai/en/incidents/2026-10-08-9ad2": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-10-15-dc0c": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216035525/https://oecd.ai/en/incidents/2026-10-15-dc0c",
+   "timestamp": "20261216035525",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://oecd.ai/en/incidents/2026-11-01-7c7b": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209050625/https://oecd.ai/en/incidents/2026-11-01-7c7b",
+   "timestamp": "20261209050625",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://oecd.ai/en/incidents/2026-11-03-d510": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://oecd.ai/en/incidents/2026-11-17-64b9": {
@@ -1070,9 +1128,24 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
-  "https://oemahsolution.com/en/blog/komdigi-response-us-ai-chip-server-export-rules": {
-   "checked": "2026-12-10",
+  "https://oecd.ai/en/incidents/2026-12-05-1dcb": {
+   "checked": "2026-12-17",
    "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oecd.ai/en/incidents/2026-12-07-14a6": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oecd.ai/en/incidents/2026-12-10-53db": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://oemahsolution.com/en/blog/komdigi-response-us-ai-chip-server-export-rules": {
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/": {
@@ -1100,9 +1173,10 @@
    "how": "already in the archive"
   },
   "https://philstarlife.com/amp/article/972296-pnp-warns-against-ai-love-scams": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216035123/https://philstarlife.com/amp/article/972296-pnp-warns-against-ai-love-scams",
+   "timestamp": "20261216035123",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://pia.gov.ph/news/pcg-official-denounces-china-video-depicting-filipinos-as-monkeys/": {
    "checked": "2026-12-09",
@@ -1120,6 +1194,17 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://politiko.com.ph/no-free-for-all-online-house-bill-seeks-to-regulate-ai-social-media-use-during-elections/": {
+   "snapshot": "https://web.archive.org/web/20261205053738/https://politiko.com.ph/no-free-for-all-online-house-bill-seeks-to-regulate-ai-social-media-use-during-elections/",
+   "timestamp": "20261205053738",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://prinsip.id/video-pratikno-yang-membantah-isu-penyadapan-dan-makar-ternyata-rekayasa-ai/": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://privacy.gov.ph/notice-to-the-public-use-of-real-persons-likenesses-in-ai-generated-images/": {
    "snapshot": "https://web.archive.org/web/20261110091323/https://privacy.gov.ph/notice-to-the-public-use-of-real-persons-likenesses-in-ai-generated-images/",
    "timestamp": "20261110091323",
@@ -1127,8 +1212,8 @@
    "how": "already in the archive"
   },
   "https://production.marketing-interactive.com/halimah-yacob-files-police-report-over-deepfake-criticising-government": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://public-inspection.federalregister.gov/2026-23999.pdf": {
@@ -1136,6 +1221,11 @@
    "timestamp": "20261124015138",
    "checked": "2026-12-01",
    "how": "already in the archive"
+  },
+  "https://ratchakitcha.soc.go.th/documents/136419.pdf": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025": {
    "snapshot": "https://web.archive.org/web/20261129111344/https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025",
@@ -1180,8 +1270,8 @@
    "how": "already in the archive"
   },
   "https://securitymatters.com.ph/?p=25846": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://sigma.world/news/laos-153-gambling-cybercrime-raids-september-2026/": {
@@ -1196,8 +1286,8 @@
    "how": "saved by this tracker"
   },
   "https://stratnewsglobal.com/?p=127695": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://surabaya.kompas.com/read/2026/11/05/123646878/terungkap-pelaku-pembunuhan-di-madiun-pelajari-cara-jawab-pertanyaan-polisi": {
@@ -1217,6 +1307,11 @@
    "checked": "2026-12-01",
    "how": "saved by this tracker"
   },
+  "https://techwatchph.com/article/house-panel-endorses-bill-regulating-ai-and-social-media-in-ph-elections": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://theedgemalaysia.com/node/812609": {
    "snapshot": "https://web.archive.org/web/20260730064201/https://theedgemalaysia.com/node/812609",
    "timestamp": "20260730064201",
@@ -1230,9 +1325,9 @@
    "how": "already in the archive"
   },
   "https://theedgemalaysia.com/node/826272": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://thefilipinoamericanpost.com/alarm-raised-over-marcos-deepfake-audio-calling-for-attack-on-foreign-country/": {
    "snapshot": "https://web.archive.org/web/20251206090155/https://thefilipinoamericanpost.com/alarm-raised-over-marcos-deepfake-audio-calling-for-attack-on-foreign-country/",
@@ -1246,11 +1341,21 @@
    "checked": "2026-12-02",
    "how": "already in the archive"
   },
+  "https://themalaysianreserve.com/2026/12/08/us-chip-export-restrictions-miti-awaits-additional-information-ready-to-cooperate-in-enforcement/": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://thethaiger.com/news/woman-chiang-mai-ai-generated-pilot": {
    "snapshot": "https://web.archive.org/web/20261025231726/https://thethaiger.com/news/woman-chiang-mai-ai-generated-pilot",
    "timestamp": "20261025231726",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-386-2026-ND-CP-co-che-dot-pha-phat-trien-hoat-dong-sang-tao-khai-thac-du-lieu-quoc-gia-729013.aspx?ac=emails": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "The target server blocks access to https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-386-2026-ND-CP-co-che-dot-pha-phat-trien-hoat-dong-sang-tao-khai-thac-du-lieu-quoc-gia-729013.aspx?a"
   },
   "https://timor-leste.gov.tl/?p=32649&print=1&lang=en": {
    "snapshot": "https://web.archive.org/web/20240810104932/https://timor-leste.gov.tl/?p=32649&print=1&lang=en",
@@ -1277,9 +1382,16 @@
    "how": "already in the archive"
   },
   "https://timor-leste.gov.tl/?p=50898&n=--sanitized--&lang=en": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216043641/https://timor-leste.gov.tl/?p=50898&n=--sanitized--&lang=en",
+   "timestamp": "20261216043641",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://vantage-dc.com/news/vantage-data-centers-announces-second-campus-in-cyberjaya/": {
+   "snapshot": "https://web.archive.org/web/20261010235956/https://vantage-dc.com/news/vantage-data-centers-announces-second-campus-in-cyberjaya/",
+   "timestamp": "20261010235956",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://verihubs.com/blog/kasus-deepfake-indonesia": {
    "snapshot": "https://web.archive.org/web/20260716072921/https://verihubs.com/blog/kasus-deepfake-indonesia",
@@ -1324,14 +1436,16 @@
    "how": "already in the archive"
   },
   "https://vietreader.com/news/94767-authorities-warn-against-blackmail-using-fake-sensitive-videos.html": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209044852/https://vietreader.com/news/94767-authorities-warn-against-blackmail-using-fake-sensitive-videos.html",
+   "timestamp": "20261209044852",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://vietstock.vn/2026/06/triet-pha-duong-day-gan-1000-tai-khoan-lo-thu-doan-qua-mat-sinh-trac-hoc-757-1458887.htm": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216042014/https://vietstock.vn/2026/06/triet-pha-duong-day-gan-1000-tai-khoan-lo-thu-doan-qua-mat-sinh-trac-hoc-757-1458887.htm",
+   "timestamp": "20261216042014",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://vn.andersen.com/wp-content/uploads/2026/01/Laws-That-Entered-into-Force-as-of-1-January-2026.pdf": {
    "snapshot": "https://web.archive.org/web/20260314093740/https://vn.andersen.com/wp-content/uploads/2026/01/Laws-That-Entered-into-Force-as-of-1-January-2026.pdf",
@@ -1345,16 +1459,15 @@
    "checked": "2026-11-29",
    "how": "saved by this tracker"
   },
+  "https://vnlawfirm.vn/van-ban/circular-no-53-2026-tt-nhnn-on-prescribing-safety-requirements-risk-management-and-deployment-conditions-for-the-application-of-artificial-intelligence-systems-in-the-banking-sector/": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://vps.akp.gov.kh/post/detail/388265": {
    "checked": "2026-12-10",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  "https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/": {
-   "snapshot": "https://web.archive.org/web/20260210191924/https://w.media/aims-to-develop-a-200-mw-ai-data-center-in-cyberjaya/",
-   "timestamp": "20260210191924",
-   "checked": "2026-12-01",
-   "how": "already in the archive"
   },
   "https://w.media/digital-edge-tops-out-cgk1-inks-1-45gw-power-deal/": {
    "snapshot": "https://web.archive.org/web/20260710174511/https://w.media/digital-edge-tops-out-cgk1-inks-1-45gw-power-deal/",
@@ -1368,20 +1481,14 @@
    "checked": "2026-12-01",
    "how": "already in the archive"
   },
-  "https://w.media/firmus-dayone-to-co-develop-360mw-nvidia-ai-factory-in-batam/": {
-   "snapshot": "https://web.archive.org/web/20260722103136/https://w.media/firmus-dayone-to-co-develop-360mw-nvidia-ai-factory-in-batam/",
-   "timestamp": "20260722103136",
-   "checked": "2026-12-01",
-   "how": "already in the archive"
-  },
   "https://world.medianama.com/japan-launches-ai-safety-partnership-with-asean-to-strengthen-model-testing-and-government-oversight/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://world.medianama.com/singapore-backs-voluntary-ai-and-data-safeguards-for-small-firms/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/": {
@@ -1402,9 +1509,14 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
-  "https://www.airegulationmap.org/country/vietnam/": {
-   "checked": "2026-12-09",
+  "https://www.aims.com.my/media-centre/aims-continues-to-power-malaysias-digital-growth-with-200mw-ai-data-centre-in-cyberjaya/": {
+   "checked": "2026-12-17",
    "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.airegulationmap.org/country/vietnam/": {
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.aiti.gov.bn/reference-documents/list-of-legislations/": {
@@ -1443,8 +1555,8 @@
    "how": "already in the archive"
   },
   "https://www.antarafoto.com/view/2912407/pengungkapan-kasus-tindak-pidana-kejahatan-siber": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.article19.org/wp-content/uploads/2021/03/Thailand_Truth_be_told_decriminalise_defamation-1.pdf": {
@@ -1457,6 +1569,12 @@
    "snapshot": "https://web.archive.org/web/20261125004616/https://www.asiaone.com/malaysia/malaysia-says-data-centres-must-comply-us-ai-chip-rules",
    "timestamp": "20261125004616",
    "checked": "2026-12-09",
+   "how": "already in the archive"
+  },
+  "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students": {
+   "snapshot": "https://web.archive.org/web/20261210104756/https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+   "timestamp": "20261210104756",
+   "checked": "2026-12-17",
    "how": "already in the archive"
   },
   "https://www.bangkokpost.com/thailand/general/3321219/lovestruck-woman-learns-pilot-boyfriend-was-ai-creation": {
@@ -1472,9 +1590,10 @@
    "how": "already in the archive"
   },
   "https://www.bdcb.gov.bn/search?search=alert+list": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209045845/https://www.bdcb.gov.bn/search?search=alert+list",
+   "timestamp": "20261209045845",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.bernama.com/en/news.php?id=2557146": {
    "snapshot": "https://web.archive.org/web/20260515024918/https://www.bernama.com/en/news.php?id=2557146",
@@ -1519,13 +1638,13 @@
    "how": "already in the archive"
   },
   "https://www.businesstoday.com.my/2026/07/30/johor-propels-malaysia-in-asia-pacific-as-the-regions-largest-data-centre-hub/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.businesstoday.com.my/2026/10/02/mcmc-probes-ai-manipulated-footage-of-tun-mahathir-grieving-tun-siti/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.bw-digital.com/solutions/": {
@@ -1535,14 +1654,20 @@
    "how": "already in the archive"
   },
   "https://www.byteseu.com/2126649/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.centreforcybersecurity.com/blog/personal-ai-agents-safety-singapore": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.channelnewsasia.com/singapore/autonomous-vehicles-first-lta-report-deployment-safety-6603821": {
+   "snapshot": "https://web.archive.org/web/20261206135849/https://www.channelnewsasia.com/singapore/autonomous-vehicles-first-lta-report-deployment-safety-6603821",
+   "timestamp": "20261206135849",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716": {
    "snapshot": "https://web.archive.org/web/20261205181000/https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716",
@@ -1599,9 +1724,10 @@
    "how": "already in the archive"
   },
   "https://www.cushmanwakefield.com/en/vietnam/news/2026/08/asia-pacific-data-centre-development-pipeline": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209042935/https://www.cushmanwakefield.com/en/vietnam/news/2026/08/asia-pacific-data-centre-development-pipeline",
+   "timestamp": "20261209042935",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.cxodigitalpulse.com/?p=42658": {
    "checked": "2026-12-09",
@@ -1669,9 +1795,10 @@
    "how": "already in the archive"
   },
   "https://www.dti.gov.ph/dti-archives/dti-news-archived/dti-dti-launches-national-ai-strategy-roadmap-2-0-center-ai-research-positioning-philippines-center-excellence-ai-rampd": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216042941/https://www.dti.gov.ph/dti-archives/dti-news-archived/dti-dti-launches-national-ai-strategy-roadmap-2-0-center-ai-research-positioning-philippines-center-excellence-ai-rampd",
+   "timestamp": "20261216042941",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.eco-business.com/ms/opinion/the-us-china-ai-chip-war-southeast-asias-compliance-dilemma/": {
    "snapshot": "https://web.archive.org/web/20260716135546/https://www.eco-business.com/ms/opinion/the-us-china-ai-chip-war-southeast-asias-compliance-dilemma/",
@@ -1697,9 +1824,15 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.federalregister.gov/d/2026-23529": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.fmprc.gov.cn/eng/wjbzhd/202607/t20260717_11984747.html": {
+   "snapshot": "https://web.archive.org/web/20261208050304/https://www.fmprc.gov.cn/eng/wjbzhd/202607/t20260717_11984747.html",
+   "timestamp": "20261208050304",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year": {
    "snapshot": "https://web.archive.org/web/20260724014047/https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year",
@@ -1714,9 +1847,9 @@
    "how": "already in the archive"
   },
   "https://www.ginc.org/100-national-ai-strategies-2027-update/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.ginc.org/100-national-ai-strategies-2027-update/\",\"job_id\":null,\"message\":\"The same snapshot had been made 206 hours, 34 minutes ago. You ca"
   },
   "https://www.gizguide.com/2026/08/akbayan-lawmakers-file-house-bill-10362.html": {
    "snapshot": "https://web.archive.org/web/20260811092828/https://www.gizguide.com/2026/08/akbayan-lawmakers-file-house-bill-10362.html",
@@ -1742,14 +1875,19 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
-  "https://www.hkbav.org/digital-transformation-turned-into-practical-tools-for-people-businesses_news26407": {
-   "checked": "2026-12-09",
+  "https://www.gnlm.com.mm/the-anti-online-scam-bill/": {
+   "checked": "2026-12-17",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
-  "https://www.hsfkramer.com/es/insights/reports/ai-tracker/indonesia": {
-   "checked": "2026-12-09",
+  "https://www.hkbav.org/digital-transformation-turned-into-practical-tools-for-people-businesses_news26407": {
+   "checked": "2026-12-17",
    "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.hsfkramer.com/es/insights/reports/ai-tracker/indonesia": {
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.hukumonline.com/berita/a/deepfake-menyebar-cepat--hukum-bergerak-lambat-lt68f065103ad53": {
@@ -1783,13 +1921,13 @@
    "how": "saved by this tracker"
   },
   "https://www.instagram.com/p/DW2tu_NEoY6/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "Save Page Now refused it (HTTP 200): {\"status\":\"error\",\"status_ext\":\"error:blocked-url\",\"message\":\"We\\u2019re currently facing some limitations when it comes to archiving this site. We apologize fo"
   },
   "https://www.instagram.com/p/DZwKrAsEvzv/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.instagram.com/p/DZzOFtcoLqQ/": {
@@ -1799,20 +1937,26 @@
    "how": "already in the archive"
   },
   "https://www.instagram.com/p/DbaCe4MEoLM/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.instagram.com/p/DeSnWTsStmN/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "Save Page Now refused it (HTTP 200): {\"status\":\"error\",\"status_ext\":\"error:blocked-url\",\"message\":\"We\\u2019re currently facing some limitations when it comes to archiving this site. We apologize fo"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf": {
    "snapshot": "https://web.archive.org/web/20261201094903/https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf",
    "timestamp": "20261201094903",
    "checked": "2026-12-01",
    "how": "saved by this tracker"
+  },
+  "https://www.jcu.edu.sg/personal-data-breach-notice": {
+   "snapshot": "https://web.archive.org/web/20261216130908/https://www.jcu.edu.sg/personal-data-breach-notice",
+   "timestamp": "20261216130908",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.jurisiti.asia/timor-leste-data-protection.html": {
    "snapshot": "https://web.archive.org/web/20261202052254/https://www.jurisiti.asia/timor-leste-data-protection.html",
@@ -1826,9 +1970,15 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.khaosod.co.th/around-thailand/news_10495407": {
+   "snapshot": "https://web.archive.org/web/20261207085322/https://www.khaosod.co.th/around-thailand/news_10495407",
+   "timestamp": "20261207085322",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://www.khmertimeskh.com/501789131/pm-hun-manet-warns-public-of-ai-generated-fake-video-imitating-his-voice/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.khmertimeskh.com/502064289/cambodia-and-tiktok-plan-joint-campaign-against-fake-news-and-ai-deepfakes/": {
@@ -1843,9 +1993,10 @@
    "how": "saved by this tracker"
   },
   "https://www.komdigi.go.id/berita/siaran-pers/detail/lindungi-karya-jurnalistik-di-era-ai-wamen-nezar-patria-kemkomdigi-siapkan-empat-langkah-penataan": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "snapshot": "https://web.archive.org/web/20261211090001/https://www.komdigi.go.id/berita/siaran-pers/detail/lindungi-karya-jurnalistik-di-era-ai-wamen-nezar-patria-kemkomdigi-siapkan-empat-langkah-penataan",
+   "timestamp": "20261211090001",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.legal500.com/intelligence/thailand/media-telecoms-it-entertainment/thailands-no-id-no-ads-rule-a-new-step-towards-digital-accountability": {
    "snapshot": "https://web.archive.org/web/20261202114635/https://www.legal500.com/intelligence/thailand/media-telecoms-it-entertainment/thailands-no-id-no-ads-rule-a-new-step-towards-digital-accountability",
@@ -1854,9 +2005,9 @@
    "how": "already in the archive"
   },
   "https://www.lexology.com/library/detail.aspx?g=36ee3f9b-5279-437a-8404-e6ca15e1ffcd": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729": {
    "snapshot": "https://web.archive.org/web/20250826191321/https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729",
@@ -1865,19 +2016,19 @@
    "how": "already in the archive"
   },
   "https://www.lexology.com/library/detail.aspx?g=5f66882b-92ce-4df2-85b0-2f670cdeab33": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.lexology.com/library/detail.aspx?g=a1a9f024-3f89-47ff-8519-91c3ffa1b81c": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.lexology.com/library/detail.aspx?g=e7c700fb-f695-4b71-9d92-8c682ad60e2b": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "The target server blocks access to https://www.lexology.com/library/detail.aspx?g=e7c700fb-f695-4b71-9d92-8c682ad60e2b. (HTTP status=403)"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.lexology.com/library/detail.aspx?g=e7c700fb-f695-4b71-9d92-8c682ad60e2b\",\"job_id\":null,\"message\":\"The same snapshot had been made 206 hours,"
   },
   "https://www.lincolnmyanmar.com/wp-content/uploads/2025/01/Cybersecurity-Law.pdf": {
    "snapshot": "https://web.archive.org/web/20261004121314/https://www.lincolnmyanmar.com/wp-content/uploads/2025/01/Cybersecurity-Law.pdf",
@@ -1886,8 +2037,13 @@
    "how": "already in the archive"
   },
   "https://www.liputan6.com/cek-fakta/read/6178364/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.louisconsultants.com/en/insights/pdpc-ai-guidelines-personal-data-protection-artificial-intelligence/": {
+   "checked": "2026-12-17",
+   "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.malaymail.com/amp/news/malaysia/2024/01/18/deputy-minister-mcmc-instructed-to-ask-meta-to-remove-fake-videos-of-national-news-agencys-tv-news/113161": {
@@ -1901,6 +2057,11 @@
    "timestamp": "20261121033412",
    "checked": "2026-12-10",
    "how": "already in the archive"
+  },
+  "https://www.malaymail.com/amp/news/malaysia/2026/12/06/metas-ai-may-be-behind-restrictions-on-fadhlinas-instagram-and-threads-accounts-says-deputy-minister/246125": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.malaymail.com/amp/news/money/2026/10/09/johor-stays-malaysias-data-centre-powerhouse-as-ai-demand-surges-bmi-says/238358": {
    "snapshot": "https://web.archive.org/web/20261010212200/https://www.malaymail.com/amp/news/money/2026/10/09/johor-stays-malaysias-data-centre-powerhouse-as-ai-demand-surges-bmi-says/238358",
@@ -1932,9 +2093,10 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216042722/https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804",
+   "timestamp": "20261216042722",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.malaysianwireless.com/2026/05/mcmc-rmc-cpc-rm10-million-fine/": {
    "snapshot": "https://web.archive.org/web/20261202050651/https://www.malaysianwireless.com/2026/05/mcmc-rmc-cpc-rm10-million-fine/",
@@ -2068,8 +2230,8 @@
    "how": "already in the archive"
   },
   "https://www.mj.gov.tl/jornal/public/docs/2026/serie_2/SERIE_II_NO_31_A.pdf": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.mobileworldlive.com/?p=493739": {
@@ -2085,9 +2247,10 @@
    "how": "saved by this tracker"
   },
   "https://www.mofa.go.jp/a_o/rp/pageite_000001_00010.html": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216043419/https://www.mofa.go.jp/a_o/rp/pageite_000001_00010.html",
+   "timestamp": "20261216043419",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.mondaq.com/new-technology/1767362/comprehensive-policy-thailands-ai-governance-framework": {
    "snapshot": "https://web.archive.org/web/20260609205353/https://www.mondaq.com/new-technology/1767362/comprehensive-policy-thailands-ai-governance-framework",
@@ -2161,9 +2324,9 @@
    "how": "saved by this tracker"
   },
   "https://www.officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "The target server blocks access to https://www.officialgazette.gov.ph/downloads/2026/11nov/20261112-EO-131-FRM-1.pdf. (HTTP status=403)"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.petromindo.com/news/article/dcii-launches-9-mw-data-center-in-surabaya-to-expand-eastern-indonesia-footprint": {
    "snapshot": "https://web.archive.org/web/20260414063256/https://www.petromindo.com/news/article/dcii-launches-9-mw-data-center-in-surabaya-to-expand-eastern-indonesia-footprint",
@@ -2190,23 +2353,23 @@
    "how": "already in the archive"
   },
   "https://www.pna.gov.ph/article/dict-meta-ink-pact-vs-online-scams-child-exploitation": {
-   "checked": "2026-12-10",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.pna.gov.ph/article/house-oks-tougher-safe-spaces-bill-penalizing-grooming": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.pna.gov.ph/article/ipophl-readies-measure-protecting-artists-vs-ai-use": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.pna.gov.ph/article/pbbm-creates-national-council-to-oversee-ai-development-governance": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.pofmaoffice.gov.sg/resources/": {
@@ -2222,9 +2385,10 @@
    "how": "already in the archive"
   },
   "https://www.polis.gov.bn/ppdb-ingatkan-orang-ramai-berhubung-video-palsu-dihasilkan-menggunakan-ai/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "snapshot": "https://web.archive.org/web/20261216041618/https://www.polis.gov.bn/ppdb-ingatkan-orang-ramai-berhubung-video-palsu-dihasilkan-menggunakan-ai/",
+   "timestamp": "20261216041618",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.polis.gov.bn/video-deepfake-anggota-ppdb/": {
    "snapshot": "https://web.archive.org/web/20260612232842/https://www.polis.gov.bn/video-deepfake-anggota-ppdb/",
@@ -2233,9 +2397,9 @@
    "how": "already in the archive"
   },
   "https://www.pulselegal.co/articles/no-id-no-ads-thailand": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.rahmatlim.com/publication/articles/32341/online-safety-in-malaysia-what-you-should-know-about-the-online-safety-act-2025-and-its-subsidiary-legislation": {
    "snapshot": "https://web.archive.org/web/20260613085116/https://www.rahmatlim.com/publication/articles/32341/online-safety-in-malaysia-what-you-should-know-about-the-online-safety-act-2025-and-its-subsidiary-legislation",
@@ -2268,9 +2432,10 @@
    "how": "saved by this tracker"
   },
   "https://www.redasiainc.com/knowledge/indonesia-wants-ai-companies-to-pay-fairly-for-the-news-they-learn-from": {
-   "checked": "2026-12-10",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261210055950/https://www.redasiainc.com/knowledge/indonesia-wants-ai-companies-to-pay-fairly-for-the-news-they-learn-from",
+   "timestamp": "20261210055950",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/": {
    "snapshot": "https://web.archive.org/web/20250917100631/https://www.reuters.com/investigations/chatgpt-was-used-help-scammers-do-their-thing-asia-fraud-scheme-2025-09-15/",
@@ -2279,14 +2444,14 @@
    "how": "already in the archive"
   },
   "https://www.reuters.com/world/asia-pacific/indonesian-governor-orders-halt-data-centre-project-by-singapores-bdx-due-lack-2026-09-30/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.reuters.com/world/china/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-2026-07-16/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "The target server requires authentication to access https://www.reuters.com/world/china/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-2026-07-16/. (HTTP status=401)"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.reuters.com/world/china/philippines-condemns-chinese-state-medias-racist-video-depicting-filipinos-2026-07-16/\",\"job_id\":null,\"message\":\"The"
   },
   "https://www.rfi.fr/en/international-news/20250115-thai-pm-says-nearly-fell-for-foreign-leader-phone-scam": {
    "snapshot": "https://web.archive.org/web/20261031005402/https://www.rfi.fr/en/international-news/20250115-thai-pm-says-nearly-fell-for-foreign-leader-phone-scam",
@@ -2325,15 +2490,21 @@
    "how": "already in the archive"
   },
   "https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216043202/https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/",
+   "timestamp": "20261216043202",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.scoop.my/news/299810/mcmc-probes-ai-manipulated-footage-of-grieving-tun-mahathir/": {
    "snapshot": "https://web.archive.org/web/20261002093104/https://www.scoop.my/news/299810/mcmc-probes-ai-manipulated-footage-of-grieving-tun-mahathir/",
    "timestamp": "20261002093104",
    "checked": "2026-12-01",
    "how": "already in the archive"
+  },
+  "https://www.sec.gov/Archives/edgar/data/0001855612/000185561226000156/sbggrabpetrosplantoinvestu.htm": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.sgpc.gov.sg/api/file/getfile/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf?path=/sgpcmedia/media_releases/ccs/press_release/P-20260930-1/attachment/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf": {
    "snapshot": "https://web.archive.org/web/20261201093650/https://www.sgpc.gov.sg/api/file/getfile/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf?path=/sgpcmedia/media_releases/ccs/press_release/P-20260930-1/attachment/CCS%20Takes%20Action%20Against%2045%20Businesses%20and%20a%20Fake%20Review%20Provider%20for%20Fabricating%20Online%20Reviews.pdf",
@@ -2354,9 +2525,16 @@
    "how": "saved by this tracker"
   },
   "https://www.straitsai.institute/state-of-applied-ai/vietnam": {
-   "checked": "2026-12-09",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216044218/https://www.straitsai.institute/state-of-applied-ai/vietnam",
+   "timestamp": "20261216044218",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
+  "https://www.straitstimes.com/asia/se-asia/myanmar-approves-death-sentence-for-cyberscam-offences": {
+   "snapshot": "https://web.archive.org/web/20261122015726/https://www.straitstimes.com/asia/se-asia/myanmar-approves-death-sentence-for-cyberscam-offences",
+   "timestamp": "20261122015726",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.straitstimes.com/singapore/courts-crime/5-weeks-jail-for-man-who-used-ai-to-create-fake-image-of-crocodile-at-pandan-reservoir": {
    "snapshot": "https://web.archive.org/web/20261208194359/https://www.straitstimes.com/singapore/courts-crime/5-weeks-jail-for-man-who-used-ai-to-create-fake-image-of-crocodile-at-pandan-reservoir",
@@ -2365,14 +2543,20 @@
    "how": "already in the archive"
   },
   "https://www.taonhu.com/blog/quyet-dinh-1671-2026-national-ai-strategy-2030/": {
-   "checked": "2026-12-09",
-   "attempts": 1,
+   "checked": "2026-12-17",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.telecompaper.com/news/deepfake-images-sent-to-multiple-government-agencies-in-singapore--1520694": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://www.telecomtv.com/content/digital-platforms-services/firmus-to-build-170-000-gpu-ai-factory-campus-with-nvidia-for-global-ai-natives-55794/": {
+   "snapshot": "https://web.archive.org/web/20260717083504/https://www.telecomtv.com/content/digital-platforms-services/firmus-to-build-170-000-gpu-ai-factory-campus-with-nvidia-for-global-ai-natives-55794/",
+   "timestamp": "20260717083504",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.thailawonline.com/glossary/computer-crime-act/": {
    "snapshot": "https://web.archive.org/web/20261202051157/https://www.thailawonline.com/glossary/computer-crime-act/",
@@ -2381,7 +2565,12 @@
    "how": "saved by this tracker"
   },
   "https://www.thaipbs.or.th/verify/en/content/18360": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.thaipbs.or.th/verify/en/content/18568": {
+   "checked": "2026-12-17",
    "attempts": 1,
    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
@@ -2392,9 +2581,9 @@
    "how": "already in the archive"
   },
   "https://www.thefreelibrary.com/Beware+of+Fake+News+generated+by+AI.-a0797874835": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "The target server blocks access to https://www.thefreelibrary.com/Beware+of+Fake+News+generated+by+AI.-a0797874835. (HTTP status=403)"
   },
   "https://www.thefreelibrary.com/Johor+police+shut+down+12+fake+AI+TikTok+accounts+impersonating+exco.-a0876071423": {
    "checked": "2026-12-09",
@@ -2402,14 +2591,14 @@
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.thefreelibrary.com/PM+warns+of+AI-generated+fake-video+imitating+his+voice.-a0863690529": {
-   "checked": "2026-12-09",
-   "attempts": 2,
+   "checked": "2026-12-17",
+   "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.thefreelibrary.com/Suspect+who+used+AI-generated+fake+news+to+solicit+funds+arrested.-a0847279432": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-17",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/02/04/thai-police-arrest-two-key-suspects-in-call-centre-crackdown": {
    "snapshot": "https://web.archive.org/web/20260309205252/https://www.thestar.com.my/aseanplus/aseanplus-news/2025/02/04/thai-police-arrest-two-key-suspects-in-call-centre-crackdown",
@@ -2430,9 +2619,10 @@
    "how": "already in the archive"
   },
   "https://www.thestar.com.my/business/business-news/2026/11/16/american-curbs-threaten-south-east-asias-ai-boom": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261209043252/https://www.thestar.com.my/business/business-news/2026/11/16/american-curbs-threaten-south-east-asias-ai-boom",
+   "timestamp": "20261209043252",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.thestar.com.my/tech/tech-news/2026/07/13/from-grok-bans-to-safer-digital-spaces-the-biggest-tech-stories-of-2026-so-far": {
    "snapshot": "https://web.archive.org/web/20260815034742/https://www.thestar.com.my/tech/tech-news/2026/07/13/from-grok-bans-to-safer-digital-spaces-the-biggest-tech-stories-of-2026-so-far",
@@ -2453,9 +2643,10 @@
    "how": "already in the archive"
   },
   "https://www.threads.com/@tribunbogor/post/DfXR3QaGe1J": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261216042405/https://www.threads.com/@tribunbogor/post/DfXR3QaGe1J",
+   "timestamp": "20261216042405",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
   },
   "https://www.tilleke.com/insights/comprehensive-policy-thailands-ai-governance-framework/5/": {
    "snapshot": "https://web.archive.org/web/20261129112331/https://www.tilleke.com/insights/comprehensive-policy-thailands-ai-governance-framework/",
@@ -2494,9 +2685,10 @@
    "how": "saved by this tracker"
   },
   "https://www.toswo.com/events/aiid-1127": {
-   "checked": "2026-12-09",
-   "attempts": 2,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261217192652/https://www.toswo.com/events/aiid-1127",
+   "timestamp": "20261217192652",
+   "checked": "2026-12-17",
+   "how": "saved by this tracker"
   },
   "https://www.unesco.org/en/articles/lao-pdr-sets-course-national-ai-strategy-guided-unesco-ethics-framework": {
    "snapshot": "https://web.archive.org/web/20261023081810/https://www.unesco.org/en/articles/lao-pdr-sets-course-national-ai-strategy-guided-unesco-ethics-framework",
@@ -2533,6 +2725,12 @@
    "timestamp": "20260608235203",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.youtube.com/watch?v=Q2V2-Iv-dU8": {
+   "snapshot": "https://web.archive.org/web/20261217200842/https://www.youtube.com/watch?v=Q2V2-Iv-dU8",
+   "timestamp": "20261217200842",
+   "checked": "2026-12-17",
+   "how": "saved by this tracker"
   },
   "https://www.zigmaneural.com/ai-in/timor-leste": {
    "snapshot": "https://web.archive.org/web/20261202052221/https://www.zigmaneural.com/ai-in/timor-leste",
