@@ -16,6 +16,12 @@ browser are your own choices, and they never leave your device:
   browser only. Clearing the site's data in your browser removes all four.
   They are never sent anywhere.
 
+The page also keeps one short-lived item in session storage (keys
+beginning `fold:`): whether you left a section folded or unfolded, so
+the layout stays as you left it while you move around the page. It is
+kept in this browser only, is never sent anywhere, and your browser
+removes it when the tab or browser session ends.
+
 ## Visitor counting (GoatCounter)
 
 The live page counts visits with [GoatCounter](https://www.goatcounter.com/),
