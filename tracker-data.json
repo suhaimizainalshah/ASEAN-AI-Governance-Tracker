@@ -1,10 +1,10 @@
 {
  "meta": {
   "version": "0.6",
-  "verified": "2026-12-15",
-  "checked": "2026-12-15",
+  "verified": "2026-12-19",
+  "checked": "2026-12-19",
   "update_every_days": 7,
-  "built": "2026-12-15",
+  "built": "2026-12-19",
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
   "corrections_url": "mailto:suhaimizainalshah@gmail.com"
  },
@@ -6199,7 +6199,7 @@
    "date": "2026-10-20",
    "date_precision": "day",
    "effective_date": "2026-12-05",
-   "title": "Decree No. 393/2026/ND-CP on work-permit exemptions, including AI talent",
+   "title": "Decree No. 393/2026/ND-CP on foreign workers working in Vietnam, including AI talent exemptions",
    "short_title": "Decree 393/2026 (work permits, AI talent)",
    "instrument_type": "regulation",
    "layer": "Binding AI law",
@@ -6209,14 +6209,14 @@
    "names_risk": "no",
    "issuer": "Government of Vietnam",
    "summary": "Replaces Decree 219/2025, raising work-permit exemptions from 15 to 18 categories, including experts in strategic-technology fields and people recruited under the Prime Minister national AI human-resources development programme, and broadens the expert test to five years experience without a degree requirement.",
-   "source_title": "Dadi Law summary (verified against the official text), Oct 2026",
-   "source_url": "https://dadilaw.vn/en/decree-393-2026-work-permit-exemption/",
-   "more_sources": "https://eorvietnam.vn/work-permit-vietnam",
-   "confidence": "medium",
-   "verified_on": "2026-12-08",
+   "source_title": "Decree No. 393/2026/ND-CP, official text (Government Portal, vanban.chinhphu.vn)",
+   "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220059",
+   "more_sources": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf; https://eorvietnam.vn/work-permit-vietnam",
+   "confidence": "high",
+   "verified_on": "2026-12-19",
    "next_milestone": "",
    "next_check": "",
-   "notes": "Secondary law-firm summaries only; the decree text on vanban.chinhphu.vn was not fetched. No implementing guidance yet defines who counts as an AI professional."
+   "notes": "Re-sourced 19 Dec 2026 to the official text on vanban.chinhphu.vn (docid 220059; issued 20 Oct 2026, in force 5 Dec 2026, signed Pham Thi Thanh Tra) after the Dadi Law summary returned 404. Claim verified against the decree: Article 8 lists 18 exemption clauses, including strategic-technology experts (clause 17) and people recruited under the National Program for Artificial Intelligence Human Resource Development (clause 18); Article 4(3)(e) adds the five-years-experience expert route; Article 36 repeals Decree 219/2025. No implementing guidance yet defines who counts as an AI professional."
   },
   {
    "id": "VN-P-12",
