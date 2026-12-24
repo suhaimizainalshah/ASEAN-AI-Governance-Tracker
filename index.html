@@ -1588,6 +1588,8 @@ function renderMethod() {
     Investigations and charges are recorded as reported, with the reminder that <b>an investigation is not a finding, and a charge is an allegation until a court decides</b>; the build refuses a row without it.
     The tab names companies only as their sources do, and never names people. Its list of public signals points to questions worth checking, not to evidence of wrongdoing.</p>
     <p><b>What the Compute tab count means.</b> The number beside Compute in the tab bar is the count of distinct compute entries shown in that tab: named data centre sites, plus chip measures, plus capacity markets, each entry counted once. The "Can it be checked?" profile answers are checks, not entries, so they are not in that count, and capacity figures from different firms are never added together.</p>
+    <h2>What the three counts mean</h2>
+    <p><b>Cases</b> are recorded AI incidents with a checked source. <b>Responses</b> are official responses to those cases (see below for what counts). <b>Policies</b> are the policy instruments in place: laws, bills, regulations, strategies, guidelines, frameworks and institutions, binding and non-binding. The downloadable data keeps the plainer file names <code>incidents</code> and <code>instruments</code> for the same rows.</p>
     <h2>What counts as an official response</h2>
     <p>Any action by a government body, or by a person with official authority in that country, counts. That includes public statements and warnings, formal advisories, investigations and arrests, blocking and takedown orders, engagement with a platform, lifting of a restriction, and new laws or regulations. Statements by heads of government, ministers, regulators, police and agencies are all recorded. Statements by parties, companies, researchers or news outlets are not.</p>
     <p>Each response is marked <b>binding</b> if it creates legal obligations or restrictions (for example a blocking order or a formal notice) and <b>non-binding</b> if it is a statement, advice or a request.</p>
@@ -1875,7 +1877,7 @@ function initSearch() {
 (function init() {
   const th = store.get('aat_theme_v1', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   document.documentElement.dataset.theme = th; $('#theme').textContent = th === 'dark' ? 'Light mode' : 'Dark mode'; $('#theme').setAttribute('aria-pressed', th === 'dark');
-  $('#head-counts').textContent = `${INC.length} cases · ${RESP.length} official responses · ${POL.length} policies`;
+  $('#head-counts').textContent = `${INC.length} cases · ${RESP.length} responses · ${POL.length} policies`;
   showCadence(DATA.meta, $('#cadence'), $('#overdue'));
   $('#ver').textContent = DATA.meta.version;
   $('#notice').innerHTML = `<b>Proof of concept.</b> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The Method tab shows coverage, and the Updates tab lists what is still queued.`;
