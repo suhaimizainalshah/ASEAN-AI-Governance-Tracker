@@ -161,8 +161,8 @@
  },
  {
   "date": "2026-12-24",
-  "change": "Weekly update 2026-12-24, covering 19 to 24 December 2026: 2 new incidents (SG-I-17 suspected AI image of a cyclist protest; MY-I-13 AI video of the Johor Regent), 3 new responses (SG-R-20, MY-R-25, MY-R-26) and 3 instruments updated (VN-P-12 now in force and sourced to the Official Gazette; MY-P-10 age-verification timetable; ID-P-05 still draft). MY-R-26 overlaps MY-R-17 and MY-R-23, so the figures must not be summed. Backlog 115 -> 120. Totals now 81 incidents, 110 responses, 127 instruments.",
-  "rows": "SG-I-17;SG-R-20;MY-I-13;MY-R-25;MY-R-26;MY-P-10;VN-P-12;ID-P-05"
+  "change": "Weekly update 2026-12-24, covering 19 to 24 December 2026: 2 new incidents (SG-I-17 suspected AI image of a cyclist protest; MY-I-13 AI video of the Johor Regent), 3 new responses (SG-R-20, MY-R-25, MY-R-26) and 3 instruments updated (VN-P-12 now in force and sourced to the Official Gazette; MY-P-10 age-verification timetable; ID-P-05 still draft). MY-R-26 overlaps MY-R-17 and MY-R-23, so the figures must not be summed. Backlog 115 -> 120. Totals now 81 incidents, 110 responses, 127 instruments. Compute tab: 3 measures added (CM-15 US Entity List additions of 18 December; CM-16 Singapore inspector for Megaspeed; CM-17 Malaysian advice to data-centre operators). Two dead law-firm links replaced: MY-P-03 and MY-P-05 now cite the regulator and the ministry, and MY-P-01 has a new second source.",
+  "rows": "SG-I-17;SG-R-20;MY-I-13;MY-R-25;MY-R-26;MY-P-10;VN-P-12;ID-P-05; CM-15; CM-16; CM-17"
  },
  {
   "date": "2026-12-24",
