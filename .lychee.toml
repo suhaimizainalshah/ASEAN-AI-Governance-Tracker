@@ -144,6 +144,10 @@ exclude = [
   "politiko\\.com\\.ph",
   "themalaysianreserve\\.com",
   "www\\.jcu\\.edu\\.sg",
+  # www.mcmc.gov.my returns 403 to automated checkers for this page (PR #34
+  # link-check run, 24 Dec 2026). The page was read live the same day and is
+  # MY-P-03's source. Only this page is excluded. Checker limit.
+  "www\\.mcmc\\.gov\\.my/en/onsa/information-hub/regulatory-legal",
   "PRIVACY\\.html",
 ]
 # mailto: links (the corrections address) are not checked by default

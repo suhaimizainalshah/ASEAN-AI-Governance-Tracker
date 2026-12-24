@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "0.6",
-  "verified": "2026-12-19",
-  "checked": "2026-12-19",
+  "verified": "2026-12-24",
+  "checked": "2026-12-24",
   "update_every_days": 7,
   "built": "2026-12-24",
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
@@ -1429,6 +1429,42 @@
    "confidence": "medium",
    "verified_on": "2026-12-15",
    "notes": "Promoted from the backlog: LTA's first AV Pulse Report (4 Dec 2026) records the directed pause. The LTA primary PDF was not located, so the row rests on CNA reporting of the report and confidence is medium.",
+   "aim_url": ""
+  },
+  {
+   "id": "SG-I-17",
+   "country": "SG",
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "onset_certainty": "approximate",
+   "title": "Suspected AI-generated image of cyclists protesting at Tanah Merah",
+   "themes": "political-deepfakes",
+   "event_id": "",
+   "summary": "A Facebook post that circulated on 14 December 2026 showed a suspected AI-generated image of cyclists holding protest placards by the roadside at Tanah Merah. A member of the public reported it to the police, who confirmed they were investigating (SG-R-20). By 18 December the image had been replaced and the post carried an AI-content label.",
+   "source_title": "Channel NewsAsia, 20 Dec 2026",
+   "source_url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
+   "more_sources": "https://www.zaobao.com.sg/en/news/singapore/police-report-lodged-over-suspected-ai-generated-image-cyclists-protesting-tanah-merah;https://www.straitstimes.com/singapore/police-probe-suspected-ai-generated-image-of-cyclists-protesting-in-tanah-merah-coast-road",
+   "confidence": "medium",
+   "verified_on": "2026-12-24",
+   "notes": "AI use is suspected, not confirmed by the police. The post date comes from Lianhe Zaobao (18 Dec 2026). No Singapore Police Force web release was located, so the row rests on press reports of the police confirmation.",
+   "aim_url": ""
+  },
+  {
+   "id": "MY-I-13",
+   "country": "MY",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "onset_certainty": "approximate",
+   "title": "AI-generated video of the Johor Regent appearing to dance in official attire",
+   "themes": "political-deepfakes",
+   "event_id": "",
+   "summary": "A video that Johor police say was AI-generated showed the Johor Regent, Tunku Mahkota Ismail, in official attire making dance-like movements. It was detected on Threads, where it reportedly drew 803,000 views, and was reposted on X after the original was deleted. Police received a report on 18 December 2026 (MY-R-25).",
+   "source_title": "Bernama: Police tracking individual behind AI-generated video of Johor Regent, 19 Dec 2026",
+   "source_url": "https://bernama.com/en/crime_courts/news.php?id=2650058",
+   "more_sources": "https://www.malaymail.com/news/malaysia/2026/12/20/viral-ai-video-of-johor-regent-dancing-in-official-attire-sparks-sedition-probe/247839;https://www.scoop.my/news/305884/police-tracking-individual-behind-ai-generated-video-of-johor-regent/",
+   "confidence": "high",
+   "verified_on": "2026-12-24",
+   "notes": "Dated to the police report, the earliest date confirmed; the first upload date was not found. The account handle is left out on purpose.",
    "aim_url": ""
   }
  ],
@@ -3465,6 +3501,63 @@
    "confidence": "medium",
    "verified_on": "2026-12-15",
    "notes": "Promoted from the backlog with SG-I-16. CNA reports the LTA-directed pause; the LTA primary PDF was not located."
+  },
+  {
+   "id": "SG-R-20",
+   "incident_id": "SG-I-17",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "actor": "Singapore Police Force",
+   "actor_role": "Police",
+   "type": "enforcement",
+   "binding": "yes",
+   "legal_basis": "none_stated",
+   "instrument_id": "",
+   "summary": "Police confirmed that a report had been lodged over the suspected AI-generated image and that investigations were ongoing. No offence or suspect was named.",
+   "source_title": "Lianhe Zaobao (English edition), 18 Dec 2026",
+   "source_url": "https://www.zaobao.com.sg/en/news/singapore/police-report-lodged-over-suspected-ai-generated-image-cyclists-protesting-tanah-merah",
+   "more_sources": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
+   "confidence": "medium",
+   "verified_on": "2026-12-24",
+   "notes": "Dated 18 Dec 2026, the earliest report of the police confirmation; Channel NewsAsia carried it on 20 Dec. No police primary page was located. Coded in line with SG-R-10."
+  },
+  {
+   "id": "MY-R-25",
+   "incident_id": "MY-I-13",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "actor": "Johor Police (police chief Ab Rahaman Arsad)",
+   "actor_role": "Police",
+   "type": "enforcement",
+   "binding": "yes",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "The Johor police chief said in a statement that investigations found the video was AI-generated and that police were tracking the person responsible. The case is being investigated under section 4(1) of the Sedition Act 1948 and section 233 of the Communications and Multimedia Act 1998.",
+   "source_title": "Bernama: Police tracking individual behind AI-generated video of Johor Regent, 19 Dec 2026",
+   "source_url": "https://bernama.com/en/crime_courts/news.php?id=2650058",
+   "more_sources": "https://www.malaymail.com/news/malaysia/2026/12/20/viral-ai-video-of-johor-regent-dancing-in-official-attire-sparks-sedition-probe/247839;https://www.scoop.my/news/305884/police-tracking-individual-behind-ai-generated-video-of-johor-regent/",
+   "confidence": "high",
+   "verified_on": "2026-12-24",
+   "notes": "National news agency report of the police statement. The statement itself was not located on a police website."
+  },
+  {
+   "id": "MY-R-26",
+   "incident_id": "MY-I-04",
+   "date": "2026-12-21",
+   "date_precision": "day",
+   "actor": "Teo Nie Ching, Deputy Communications Minister (to the Dewan Negara)",
+   "actor_role": "Deputy minister",
+   "type": "statement",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "MY-P-09",
+   "summary": "The deputy minister told the Dewan Negara that 62 AI-misuse cases were investigated between January 2025 and 15 December 2026. Ten were charged, seven were compounded for a total of RM755,000 and 17 received warning letters; the other 28 were still being investigated or needed no further action. Platforms removed 14,265 deepfake items between January 2024 and 15 December 2026. This updates MY-R-17 and MY-R-23 and must not be added to them.",
+   "source_title": "RTM: Salah guna AI, 62 kes disiasat, 10 didakwa (21 Dec 2026)",
+   "source_url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/salah-guna-ai-62-kes-disiasat-10-didakwa/",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-24",
+   "notes": "State broadcaster report of a parliamentary statement; the Hansard could not be opened on 24 Dec 2026. The January 2025 start date supports the window in MY-R-17 over the January to November 2026 window reported for MY-R-23."
   }
  ],
  "instruments": [
@@ -3936,12 +4029,12 @@
    "summary": "Two draft Presidential Regulations prepared by Komdigi after public consultation 8–22 Aug 2025: one on AI ethics (three risk tiers, no sanctions of its own) and one on the National AI Roadmap 2026–2029 (10 focus sectors). Harmonisation completed Apr 2026; both drafts initialled by ministers and awaiting President Prabowo's signature as of 11 Nov 2026. No Perpres number issued. Minister told DPR 26 Jan 2026 that signature in 2026 was the priority.",
    "source_title": "Regulations.AI",
    "source_url": "https://regulations.ai/regulations/RAI-ID-NA-KPEKAXX-2025",
-   "more_sources": "https://indonesiabusinesspost.com/5992/cyber-and-espionage/indonesia-prioritizes-ai-regulation-in-2026-says-communications-minister;https://asianews.network/?p=235388",
+   "more_sources": "https://indonesiabusinesspost.com/5992/cyber-and-espionage/indonesia-prioritizes-ai-regulation-in-2026-says-communications-minister;https://asianews.network/?p=235388;https://kaltimpost.jawapos.com/info-teknologi/2612220149/pemerintah-siapkan-dua-perpres-untuk-atur-ai-di-indonesia;https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
    "confidence": "medium",
-   "verified_on": "2026-12-15",
+   "verified_on": "2026-12-24",
    "next_milestone": "Presidential signature of both Perpres",
    "next_check": "2027-01-15",
-   "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees. Re-checked 1 Dec 2026 (second check): still unsigned — Katadata reported 7 Oct 2026 that Deputy Minister Nezar Patria said the roadmap regulation was still under discussion between ministries, and AIPolicyTracker (verified 26 Sep 2026) lists both drafts as proposed with no enacted Perpres number found. No 26–28 Nov statement by the Deputy Minister confirming the status was located; the latest dated confirmation of non-signing remains 15 Nov 2026. Re-checked 8 Dec 2026: still unsigned; on 2 Dec 2026 Deputy Minister Nezar Patria was still proposing drafting a Presidential Regulation on AI ethics (Komdigi press release No. 293), and no signing evidence was found. No 26-28 Nov statement by the Deputy Minister on signing was located. Re-checked 15 Dec 2026: still unsigned. Deputy Minister Nezar Patria said on 26 Nov 2026 that both drafts are at the State Secretariat awaiting the President's signature (Bisnis Indonesia); an 8 Dec 2026 check of official channels found no signature announcement and no JDIH issuance. Status remains draft. Komdigi's own 11 Dec 2026 release still describes the government as preparing the draft Perpres on AI and AI ethics (Deputy Minister Nezar Patria, UK-Indonesia Responsible AI Adoption Workshop, 10 Dec 2026); no signing announcement was found on setkab.go.id, setneg.go.id or JDIH Komdigi."
+   "notes": "Roadmap period is 2026–2029, not 2025–2030. A 30 Oct 2026 report said the drafts were 'now being signed'; as of 11 Nov 2026 they were still awaiting the President's signature and no Perpres number exists. Re-checked 1 Dec 2026: still unsigned as of 15 Nov 2026 (b2btechasia); the AI Regulation Map (data as of 2 Nov 2026) agrees. Re-checked 1 Dec 2026 (second check): still unsigned — Katadata reported 7 Oct 2026 that Deputy Minister Nezar Patria said the roadmap regulation was still under discussion between ministries, and AIPolicyTracker (verified 26 Sep 2026) lists both drafts as proposed with no enacted Perpres number found. No 26–28 Nov statement by the Deputy Minister confirming the status was located; the latest dated confirmation of non-signing remains 15 Nov 2026. Re-checked 8 Dec 2026: still unsigned; on 2 Dec 2026 Deputy Minister Nezar Patria was still proposing drafting a Presidential Regulation on AI ethics (Komdigi press release No. 293), and no signing evidence was found. No 26-28 Nov statement by the Deputy Minister on signing was located. Re-checked 15 Dec 2026: still unsigned. Deputy Minister Nezar Patria said on 26 Nov 2026 that both drafts are at the State Secretariat awaiting the President's signature (Bisnis Indonesia); an 8 Dec 2026 check of official channels found no signature announcement and no JDIH issuance. Status remains draft. Komdigi's own 11 Dec 2026 release still describes the government as preparing the draft Perpres on AI and AI ethics (Deputy Minister Nezar Patria, UK-Indonesia Responsible AI Adoption Workshop, 10 Dec 2026); no signing announcement was found on setkab.go.id, setneg.go.id or JDIH Komdigi. Re-checked 24 Dec 2026: still draft. Komdigi said on 18 Dec 2026 that the two draft Perpres were being prepared (Kaltim Post), and CNN Indonesia reported on 22 Dec that no AI bill is on the 2027 priority list."
   },
   {
    "id": "MY-P-01",
@@ -3961,7 +4054,7 @@
    "summary": "Non-binding guidance encouraging developers and deployers to adopt responsible AI practices voluntarily.",
    "source_title": "Digital Policy Alert",
    "source_url": "https://digitalpolicyalert.org/event/22856-adopted-mosti-national-guidelines-on-ai-governance-and-ethics",
-   "more_sources": "https://www.rahmatlim.com/perspectives/articles/33264/mykh-national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
+   "more_sources": "https://www.allenandgledhill.com/publication/articles/29430/national-guidelines-on-artificial-intelligence-governance-and-ethics-key-principles",
    "confidence": "high",
    "verified_on": "2026-10-28",
    "next_milestone": "",
@@ -4009,9 +4102,9 @@
    "names_risk": "no",
    "issuer": "MCMC",
    "summary": "Platforms with at least eight million users in Malaysia must hold an application service provider class licence. Reports say X fell below that threshold and was exempt.",
-   "source_title": "Rahmat Lim & Partners, 23 Jan 2026",
-   "source_url": "https://www.rahmatlim.com/perspectives/articles/32091/mykh-online-safety-in-malaysia-what-you-should-know-about-the-online-safety-act-2025-and-its-subsidiary-legislation",
-   "more_sources": "https://www.marketing-interactive.com/x-pledges-safeguards-in-response-to-grok-safety-concerns-says-fahmi",
+   "source_title": "MCMC, Online Safety Act information hub: Regulatory & Legal",
+   "source_url": "https://www.mcmc.gov.my/en/onsa/information-hub/regulatory-legal",
+   "more_sources": "https://www.mcmc.gov.my/en/onsa/information-hub/duties-under-onsa;https://www.marketing-interactive.com/x-pledges-safeguards-in-response-to-grok-safety-concerns-says-fahmi",
    "confidence": "medium",
    "verified_on": "2026-10-28",
    "next_milestone": "",
@@ -4059,9 +4152,9 @@
    "names_risk": "no",
    "issuer": "National AI Office",
    "summary": "Consultation paper for what would be Malaysia's first horizontal AI statute, covering AI across sectors. Submissions closed 31 July 2026 (317 submissions from 218 entities); draft Bill completed by Sep 2026. Digital Minister Gobind Singh Deo told the Dewan Rakyat 29 Oct 2026 the Bill will go to Cabinet and is targeted for tabling by early 2027 — the earlier 2026 tabling expectation has slipped. Bill text not yet published.",
-   "source_title": "Rahmat Lim & Partners, 29 Jul 2026",
-   "source_url": "https://www.rahmatlim.com/perspectives/articles/33264/mykh-national-ai-office-issues-public-consultation-paper-on-proposed-artificial-intelligence-ai-governance-bill",
-   "more_sources": "https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
+   "source_title": "Ministry of Digital press release, 10 Jul 2026",
+   "source_url": "https://www.digital.gov.my/en-GB/siaran/Kementerian-Digital-Mulakan-Libat-Urus-Cadangan-Rang-Undang-Undang-Tadbir-Urus-Kecerdasan-Buatan-(AI)",
+   "more_sources": "https://upc.mpc.gov.my/view-consultation/264;https://e27.co/mid-year-2026-look-at-malaysias-digital-and-technology-regulatory-updates-20260728/;https://www.freemalaysiatoday.com/category/nation/2026/02/09/ai-governance-bill-to-be-tabled-in-parliament-this-year;https://www.iseas.edu.sg/wp-content/uploads/2026/09/ISEAS-Perspective_2026_70.pdf;https://www.kognosys.com/resources/malaysia-ai-governance-bill-cabinet-2026",
    "confidence": "high",
    "verified_on": "2026-12-08",
    "next_milestone": "Bill tabled in Parliament (government target: early 2027)",
@@ -4761,12 +4854,12 @@
    "summary": "Code under s.80 of the Online Safety Act 2025 (s.18 duties): licensed service providers must protect child users, including age verification so only users 16+ may register, safety-by-design and age-appropriate defaults. Published 22 May 2026 after public consultation 12 Feb-31 Mar 2026; in effect 1 June 2026.",
    "source_title": "Lexology: ONSA Child Protection Code and Risk Mitigation Code Published",
    "source_url": "https://www.lexology.com/library/detail.aspx?g=36ee3f9b-5279-437a-8404-e6ca15e1ffcd",
-   "more_sources": "https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/",
+   "more_sources": "https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/;https://bernama.com/en/region/news.php?id=2651495;https://bernama.com/en/general/news.php?id=2651534;https://www.mcmc.gov.my/en/onsa/under-16",
    "confidence": "high",
-   "verified_on": "2026-12-15",
-   "next_milestone": "Platform online-safety plans due 28 December 2026; age verification for under-16 accounts begins 1 January 2027",
+   "verified_on": "2026-12-24",
+   "next_milestone": "Phased age verification starts 1 January 2027 and is due to be complete by 31 March 2027; platform online-safety plans due 28 December 2026",
    "next_check": "2027-01-05",
-   "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026."
+   "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026. Update 24 Dec 2026: a joint statement by the Communications Ministry, MCMC, Google, Meta and TikTok says multi-layered age verification will be phased in from 1 Jan 2027 and completed by 31 Mar 2027, with a minimum age of 16 on YouTube, Facebook, Instagram and TikTok (Bernama). The statement was not located on the MCMC website."
   },
   {
    "id": "VN-P-04",
@@ -6229,19 +6322,19 @@
    "instrument_type": "regulation",
    "layer": "Binding AI law",
    "binding": "yes",
-   "status": "adopted",
+   "status": "in_force",
    "themes": "general-ai;data-protection",
    "names_risk": "no",
    "issuer": "Government of Vietnam",
    "summary": "The first decree setting administrative penalties specifically for the digital technology industry, with maximum fines of VND 200 million for organisations and VND 100 million for individuals, covering data reporting failures, misuse of digital products for prohibited conduct, fraud in incentive applications (including for AI data centres, semiconductors and key digital products) and sandbox-trial breaches.",
-   "source_title": "LuatVietnam (full English text), 4 Nov 2026",
-   "source_url": "https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html",
-   "more_sources": "https://www.vietnam-briefing.com/news/vietnam-digital-technology-penalties-decree-401-2026-nd-cp.html/",
-   "confidence": "medium",
-   "verified_on": "2026-12-15",
-   "next_milestone": "Entry into force 22 Dec 2026; first enforcement or implementation guidance",
+   "source_title": "Official Gazette of Vietnam (Cong Bao), Decree No. 401/2026/ND-CP",
+   "source_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-401-2026-nd-cp-470923/70168.htm",
+   "more_sources": "https://english.luatvietnam.vn/decree-no-401-2026-nd-cp-dated-november-04-2026-of-the-government-on-sanctioning-of-administrative-violations-in-the-digital-technology-industry-454988-doc1.html;https://www.vietnam-briefing.com/news/vietnam-digital-technology-penalties-decree-401-2026-nd-cp.html/",
+   "confidence": "high",
+   "verified_on": "2026-12-24",
+   "next_milestone": "First enforcement or implementation guidance",
    "next_check": "2027-01-15",
-   "notes": "Presented at the Ministry of Science and Technology regular press briefing on 7 December 2026. Secondary sources only; the primary Gazette text was not fetched. Implementation follow-through: Lao Cai Provincial People's Committee Official Letter No. 12703/UBND-NC, signed 7 Dec 2026, instructs departments and police to prepare for the decree ahead of its 22 Dec 2026 entry into force (reported 8 Dec 2026). No enforcement yet, as the decree is not yet in force."
+   "notes": "Presented at the Ministry of Science and Technology regular press briefing on 7 December 2026. The Official Gazette page, opened 24 Dec 2026, confirms issue on 4 Nov 2026 and effect from 22 Dec 2026; the fine levels rest on the LuatVietnam text. Implementation follow-through: Lao Cai Provincial People's Committee Official Letter No. 12703/UBND-NC, signed 7 Dec 2026, instructs departments and police to prepare for the decree ahead of its 22 Dec 2026 entry into force (reported 8 Dec 2026). No enforcement located as of 24 Dec 2026."
   },
   {
    "id": "SG-P-16",
@@ -6665,6 +6758,16 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "change": "Weekly update 2026-12-24, covering 19 to 24 December 2026: 2 new incidents (SG-I-17 suspected AI image of a cyclist protest; MY-I-13 AI video of the Johor Regent), 3 new responses (SG-R-20, MY-R-25, MY-R-26) and 3 instruments updated (VN-P-12 now in force and sourced to the Official Gazette; MY-P-10 age-verification timetable; ID-P-05 still draft). MY-R-26 overlaps MY-R-17 and MY-R-23, so the figures must not be summed. Backlog 115 -> 120. Totals now 81 incidents, 110 responses, 127 instruments. Compute tab: 3 measures added (CM-15 US Entity List additions of 18 December; CM-16 Singapore inspector for Megaspeed; CM-17 Malaysian advice to data-centre operators). Two dead law-firm links replaced: MY-P-03 and MY-P-05 now cite the regulator and the ministry, and MY-P-01 has a new second source.",
+   "rows": "SG-I-17;SG-R-20;MY-I-13;MY-R-25;MY-R-26;MY-P-10;VN-P-12;ID-P-05; CM-15; CM-16; CM-17"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "Search limits this run: a search of news and official pages for all 11 member states, not the full weekly sweep. Nothing in the window was found for Brunei, Cambodia, Laos, Thailand or Timor-Leste, which is not proof that nothing happened. The OECD AI Incidents Monitor and AI Incident Database were not checked in full. The Dewan Negara Hansard, the MCMC press pages and a Singapore police release could not be opened or located.",
+   "rows": "changelog"
+  },
   {
    "date": "2026-12-15",
    "change": "Weekly update 2026-12-15 (3rd Tuesday; ASEAN weekly run): 5 new incidents (ID-I-11 Pratikno AI video, 9 Dec; MY-I-12 Meta AI wrongly restricts Education Minister Fadhlina Sidek's accounts, 5 Dec; SG-I-15 James Cook University breach with AI-agent-pattern activity, detected 24 Nov — AI attribution assessed, not confirmed; SG-I-16 Grab/WeRide Punggol near-miss, 5 Nov, promoted from backlog; TH-I-10 Kamnan Mano AI voice clip, 11 Nov), 7 new responses (ID-R-17 Pratikno denial; MY-R-23 Teo Nie Ching Dewan Negara update, 14,201 deepfake removals to 30 Nov 2026 — overlaps MY-R-17's window, do not sum; MY-R-24; SG-R-18 PDPC aware of the JCU breach; SG-R-19 LTA-directed testing pause; TH-R-08 CCIB summons and admission; VN-R-13 Nghe An police SIM-swap and AI-deepfake biometric warning, 10 Dec), 15 new instruments (PH-P-20 HB 12183 on AI and social media in elections; TH-P-10 PDPC AI personal-data guidelines, Gazette 2 Nov 2026; VN-P-13 SBV Circular 53/2026 on AI in banking, promoted from backlog; VN-P-14 Decree 386/2026 on national data mechanisms, in force 1 Dec; MM-P-07 Anti-Online Scam Law, enacted 31 Jul 2026; WAICO founding memberships LA-P-09, MM-P-08, KH-P-04, ID-P-09, MY-P-11, signed 16 Jul 2026; ASEAN-P-12 WAIPA resolution Res.47GA/2026/WAIPA/03; ID-P-08 Permendag 19/2026 Article 47 AI labelling duties; SG-P-17 planned teen social-media safeguards amendments; BN-P-07 CSB AI Security Policy Guidelines; BN-P-08 AITI agentic AI guide, promoted from backlog), and a new event (trilateral-online-safety-2026: first MY/SG/ID platform roundtable, Singapore, 14 Dec 2026). Watch list: ID-P-05 re-checked and still unsigned (Komdigi's 11 Dec release still says draft Perpres; next check 15 Jan 2027). LA-P-08 corrected from draft to adopted (National Assembly approved the amended cybercrime law 21 Oct 2026; promulgation pending). TH-P-06 3 Dec House committee scrutiny corroborated by Matichon and Siamrath (House minutes outstanding). KH-P-01 updated: strategy 2026-2030 endorsed by the Digital Government Committee in October, Council of Ministers plenary pending. MY-P-10 milestone updated (platform plans due 28 Dec 2026; age verification 1 Jan 2027). Compute: SITE-MY-04 corrected to 256 MW IT on the Vantage primary release (436 MW was aggregator-only); SITE-MY-05 and SITE-ID-04 sources upgraded to operator releases; CM-09 re-sourced to Bappeda West Java (halt 28 Sep, statement 30 Sep 2026); new SITE-MY-08 SoftBank/Grab/PETROS Sarawak (5 GW long-term target, SEC filing); new CM-14 MITI letter to US BIS on chip export controls; new CAP-BTM-1 Batam 1.47 GW on a labelled existing-plus-committed-plus-planned basis (BP Batam mapping via Nikkei Asia). Greater Kuala Lumpur still has no single-firm published market figure and stays in the backlog. Backlog 107 -> 115: 3 promoted to rows (SBV Circular 53, Grab/WeRide, AITI agentic guide), 11 added, 9 re-checked and updated. Totals now 79 incidents, 107 responses, 127 instruments; compute 21 sites, 14 measures, 7 capacity rows.",
@@ -7516,6 +7619,36 @@
    "country": "MY",
    "why": "Still no clean single-firm published figure for Greater Kuala Lumpur as a market: Cushman & Wakefield's H1 2026 primary release gives Malaysia 1,039 MW under construction and Johor 1,110 MW operational, with no Greater KL breakout. Circulating KL numbers are derivations or mixed-firm secondaries (DC Market Insights aggregator totals). Held under the one-published-report-per-market rule; Batam was added 15 Dec 2026 (CAP-BTM-1) on a labelled combined basis.",
    "priority": "medium"
+  },
+  {
+   "item": "AI video-call impersonation scam using a victim's face (GMA, Dec 2026)",
+   "country": "PH",
+   "why": "GMA reports a hacker used a victim's face in a video call to deceive contacts, with comment from the Cybercrime Investigation and Coordinating Center (CICC). How the video was made is not established. Verify before drafting an incident and response pair: https://www.gmanetwork.com/news/topstories/metro/1013352/hacker-uses-victim-s-face-in-new-ai-scam/story/",
+   "priority": "medium"
+  },
+  {
+   "item": "An Giang police warning on year-end scams, including deepfake and cloned voices (24 Dec 2026)",
+   "country": "VN",
+   "why": "Official police page opened. It is a general warning with no single incident to link a response row to: https://congan.angiang.gov.vn/canh-giac-voi-cac-chieu-tro-lua-dao-moi-dip-cuoi-nam-2026",
+   "priority": "low"
+  },
+  {
+   "item": "AI video of Home Affairs Minister Tito Karnavian (Kompas fact check, 24 Dec 2026)",
+   "country": "ID",
+   "why": "Press fact check only. No official response was confirmed: https://www.kompas.com/cekfakta/read/2026/12/24/102000382/-klarifikasi-konten-ai-video-tito-karnavian-komentari-kasus-makar",
+   "priority": "medium"
+  },
+  {
+   "item": "Vietnam AI ethics self-assessment handbook, consultation open to 31 Dec 2026",
+   "country": "VN",
+   "why": "Consultation opened before 19 Dec 2026. Check for a final text in January against a ministry source: https://www.vietnam.vn/en/lay-y-kien-so-tay-huong-dan-tu-danh-gia-dao-duc-ai-den-het-ngay-31-12-2026",
+   "priority": "medium"
+  },
+  {
+   "item": "Fake Aung San Suu Kyi audio (AFP Fact Check)",
+   "country": "MM",
+   "why": "Search listing only; the article was not opened and no official response is known: https://factcheck.afp.com/doc.afp.com.D94Y8G3",
+   "priority": "low"
   }
  ],
  "compute": {
@@ -8014,6 +8147,57 @@
    }
   ],
   "measures": [
+   {
+    "id": "CM-17",
+    "jurisdiction": "MY",
+    "date": "2026-12-21",
+    "date_precision": "day",
+    "kind": "government_response",
+    "actor": "Ministry of Investment, Trade and Industry (MITI)",
+    "title": "Malaysia advises data-centre operators to screen customers against the US Entity List",
+    "summary": "After nine Malaysia-linked entities were added to the US list, MITI advised data-centre operators to screen customers, counterparties and business partners against it. It also advised them not to enter new contracts, leases or service arrangements with any listed entity. The source is the national news agency quoting the ministry: the statement itself was not found on the MITI website on 24 December 2026.",
+    "binding": "no",
+    "source_title": "Bernama, 21 Dec 2026",
+    "source_url": "https://www.bernama.com/en/region/news.php?id=2650576",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-24",
+    "confidence": "medium"
+   },
+   {
+    "id": "CM-16",
+    "jurisdiction": "SG",
+    "date": "2026-12-20",
+    "date_precision": "day",
+    "kind": "investigation",
+    "actor": "Second Minister for Finance, Singapore",
+    "title": "Singapore appoints an inspector to investigate Megaspeed and three other companies",
+    "summary": "The Second Minister for Finance appointed an inspector under section 231 of the Companies Act 1967 to examine the affairs of Megaspeed International, Monster Investment, Aurica and Luxuriate Your Life. The Ministry of Finance announced it on 21 December 2026. It adds to investigations by the Singapore Police Force and Singapore Customs that began in February 2025. An investigation is not a finding of wrongdoing.",
+    "binding": "yes",
+    "source_title": "Ministry of Finance press release, 21 Dec 2026",
+    "source_url": "https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-24",
+    "confidence": "high"
+   },
+   {
+    "id": "CM-15",
+    "jurisdiction": "US",
+    "date": "2026-12-18",
+    "date_precision": "day",
+    "kind": "export_control",
+    "actor": "US Bureau of Industry and Security",
+    "title": "47 more entities added to the Entity List, including firms in Malaysia, Singapore, Indonesia and Thailand",
+    "summary": "The Bureau of Industry and Security (BIS) added 47 entities across 12 destinations, effective 18 December 2026 and published on 22 December. The ASEAN destinations are Malaysia, Singapore, Indonesia and Thailand. The ASEAN entries were added over the diversion of advanced computing items, or the risk of it. They include Pt Megaspeed International Indonesia and Novagate Cloud companies in all four countries. A licence is required for all items subject to the Export Administration Regulations, reviewed under a presumption of denial. A listing is a US government finding, not a court ruling.",
+    "binding": "yes",
+    "source_title": "Federal Register, Additions and Revisions to the Entity List (FR Doc 2026-26009, 22 Dec 2026)",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+    "more_sources": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+    "source_language": "en",
+    "verified_on": "2026-12-24",
+    "confidence": "high"
+   },
    {
     "id": "CM-14",
     "jurisdiction": "MY",

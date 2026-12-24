@@ -688,5 +688,35 @@
   "country": "MY",
   "why": "Still no clean single-firm published figure for Greater Kuala Lumpur as a market: Cushman & Wakefield's H1 2026 primary release gives Malaysia 1,039 MW under construction and Johor 1,110 MW operational, with no Greater KL breakout. Circulating KL numbers are derivations or mixed-firm secondaries (DC Market Insights aggregator totals). Held under the one-published-report-per-market rule; Batam was added 15 Dec 2026 (CAP-BTM-1) on a labelled combined basis.",
   "priority": "medium"
+ },
+ {
+  "item": "AI video-call impersonation scam using a victim's face (GMA, Dec 2026)",
+  "country": "PH",
+  "why": "GMA reports a hacker used a victim's face in a video call to deceive contacts, with comment from the Cybercrime Investigation and Coordinating Center (CICC). How the video was made is not established. Verify before drafting an incident and response pair: https://www.gmanetwork.com/news/topstories/metro/1013352/hacker-uses-victim-s-face-in-new-ai-scam/story/",
+  "priority": "medium"
+ },
+ {
+  "item": "An Giang police warning on year-end scams, including deepfake and cloned voices (24 Dec 2026)",
+  "country": "VN",
+  "why": "Official police page opened. It is a general warning with no single incident to link a response row to: https://congan.angiang.gov.vn/canh-giac-voi-cac-chieu-tro-lua-dao-moi-dip-cuoi-nam-2026",
+  "priority": "low"
+ },
+ {
+  "item": "AI video of Home Affairs Minister Tito Karnavian (Kompas fact check, 24 Dec 2026)",
+  "country": "ID",
+  "why": "Press fact check only. No official response was confirmed: https://www.kompas.com/cekfakta/read/2026/12/24/102000382/-klarifikasi-konten-ai-video-tito-karnavian-komentari-kasus-makar",
+  "priority": "medium"
+ },
+ {
+  "item": "Vietnam AI ethics self-assessment handbook, consultation open to 31 Dec 2026",
+  "country": "VN",
+  "why": "Consultation opened before 19 Dec 2026. Check for a final text in January against a ministry source: https://www.vietnam.vn/en/lay-y-kien-so-tay-huong-dan-tu-danh-gia-dao-duc-ai-den-het-ngay-31-12-2026",
+  "priority": "medium"
+ },
+ {
+  "item": "Fake Aung San Suu Kyi audio (AFP Fact Check)",
+  "country": "MM",
+  "why": "Search listing only; the article was not opened and no official response is known: https://factcheck.afp.com/doc.afp.com.D94Y8G3",
+  "priority": "low"
  }
 ]
