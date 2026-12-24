@@ -2,7 +2,7 @@
 
 A living record of **AI governance and AI safety** in Southeast Asia: **what went wrong, who officially responded and when, and which policies were already in place**, for all eleven ASEAN member states — Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam — plus ASEAN regional action.
 
-**Status: proof of concept.** Version 0.4 · 55 cases · 79 official responses · 97 policies · every row has a source link. It is a curated sample built to test the method, not a census. It does not claim to hold every incident in the OECD AI Incidents and Hazards Monitor (AIM) for these countries.
+**Status: proof of concept.** Version 0.6 · 81 cases · 110 official responses · 127 policies · every row has a source link. It is a curated sample built to test the method, not a census. It does not claim to hold every incident in the OECD AI Incidents and Hazards Monitor (AIM) for these countries.
 
 This tracker is an independent project by Suhaimi Zainal Shah (AI Benar Advisory). It is not affiliated with, endorsed by, or acting on behalf of ASEAN or the ASEAN Secretariat, and it does not use the ASEAN emblem. Timor-Leste became ASEAN’s eleventh member on 26 October 2025, and all eleven member states are in scope.
 
@@ -250,7 +250,7 @@ fetch will be blocked.
 - Day counts depend on the earliest public record found, so a response on "day 0" may simply be the first record.
 - Themes and the "pre-emptive" label are researcher judgements and can be challenged.
 
-*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.4, data verified 23 November 2026.*
+*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.6, data verified 24 December 2026.*
 ## The ASEAN AI Governance Atlas (archived)
 The [ASEAN AI Governance Atlas](https://aibenar.dev/ASEAN-AI-Governance-Atlas/) ([repository](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Atlas))
 is an earlier, separate map of AI readiness, milestones, incidents and hazards across ASEAN, for 2021 to 2025. It began during a research sprint on
