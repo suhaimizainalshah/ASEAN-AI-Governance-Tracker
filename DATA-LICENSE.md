@@ -13,7 +13,7 @@ changes were made.
 
 Suggested attribution:
 
-> ASEAN AI Governance and Safety Tracker, by Suhaimi Zainal Shah, licensed under
+> ASEAN AI Governance and Safety Tracker, AI Benar Advisory, licensed under
 > CC BY 4.0. Source: https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker
 
 Individual source material linked from the data (government pages, news
