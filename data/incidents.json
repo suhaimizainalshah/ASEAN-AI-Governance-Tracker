@@ -1420,5 +1420,41 @@
   "verified_on": "2026-12-15",
   "notes": "Promoted from the backlog: LTA's first AV Pulse Report (4 Dec 2026) records the directed pause. The LTA primary PDF was not located, so the row rests on CNA reporting of the report and confidence is medium.",
   "aim_url": ""
+ },
+ {
+  "id": "SG-I-17",
+  "country": "SG",
+  "date": "2026-12-14",
+  "date_precision": "day",
+  "onset_certainty": "approximate",
+  "title": "Suspected AI-generated image of cyclists protesting at Tanah Merah",
+  "themes": "political-deepfakes",
+  "event_id": "",
+  "summary": "A Facebook post that circulated on 14 December 2026 showed a suspected AI-generated image of cyclists holding protest placards by the roadside at Tanah Merah. A member of the public reported it to the police, who confirmed they were investigating (SG-R-20). By 18 December the image had been replaced and the post carried an AI-content label.",
+  "source_title": "Channel NewsAsia, 20 Dec 2026",
+  "source_url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851",
+  "more_sources": "https://www.zaobao.com.sg/en/news/singapore/police-report-lodged-over-suspected-ai-generated-image-cyclists-protesting-tanah-merah;https://www.straitstimes.com/singapore/police-probe-suspected-ai-generated-image-of-cyclists-protesting-in-tanah-merah-coast-road",
+  "confidence": "medium",
+  "verified_on": "2026-12-24",
+  "notes": "AI use is suspected, not confirmed by the police. The post date comes from Lianhe Zaobao (18 Dec 2026). No Singapore Police Force web release was located, so the row rests on press reports of the police confirmation.",
+  "aim_url": ""
+ },
+ {
+  "id": "MY-I-13",
+  "country": "MY",
+  "date": "2026-12-18",
+  "date_precision": "day",
+  "onset_certainty": "approximate",
+  "title": "AI-generated video of the Johor Regent appearing to dance in official attire",
+  "themes": "political-deepfakes",
+  "event_id": "",
+  "summary": "A video that Johor police say was AI-generated showed the Johor Regent, Tunku Mahkota Ismail, in official attire making dance-like movements. It was detected on Threads, where it reportedly drew 803,000 views, and was reposted on X after the original was deleted. Police received a report on 18 December 2026 (MY-R-25).",
+  "source_title": "Bernama: Police tracking individual behind AI-generated video of Johor Regent, 19 Dec 2026",
+  "source_url": "https://bernama.com/en/crime_courts/news.php?id=2650058",
+  "more_sources": "https://www.malaymail.com/news/malaysia/2026/12/20/viral-ai-video-of-johor-regent-dancing-in-official-attire-sparks-sedition-probe/247839;https://www.scoop.my/news/305884/police-tracking-individual-behind-ai-generated-video-of-johor-regent/",
+  "confidence": "high",
+  "verified_on": "2026-12-24",
+  "notes": "Dated to the police report, the earliest date confirmed; the first upload date was not found. The account handle is left out on purpose.",
+  "aim_url": ""
  }
 ]
