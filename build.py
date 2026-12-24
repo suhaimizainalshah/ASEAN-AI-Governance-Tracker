@@ -10,6 +10,7 @@ Reads data/*.csv, checks every row, and writes:
   data.json           the same dataset under its canonical name
   data/*.json         one JSON file per row type (incidents, responses, ...)
   feed.xml / feed.json  update feeds generated from data/changelog.csv
+  rows.html           every entry as plain text ("Browse all entries as text")
   pagefind/           full-text search index, if Pagefind is available
 The build STOPS if a row is invalid, so mistakes never reach the page.
 Python 3.8+ standard library only.
@@ -359,6 +360,76 @@ def static_rows():
     parts.append('<noscript><style>#static-rows{display:block}</style></noscript>')
     return "\n".join(parts)
 
+
+# ---- rows.html: every entry as plain text ----------------------------------
+# The "Browse all entries as text" page, as on the EU and MENAT trackers: a
+# plain list of every case, official response, policy and compute entry, each
+# with its source and a link back into the tracker. The hidden static list in
+# index.html stays as it is (Pagefind indexes that); this page is for readers.
+def write_rows():
+    import html as _html
+    def esc(x): return _html.escape(x or "", quote=True)
+    arts = []
+    def art(rid, title, meta, body, src_url, src_title, back, back_text):
+        arts.append(f'<article id="{esc(rid)}"><h2>{esc(title)}</h2>'
+                    f'<p><strong>{esc(meta)}</strong></p><p>{esc(body)}</p>'
+                    f'<p>Source: <a href="{esc(src_url)}">{esc(src_title or src_url)}</a></p>'
+                    f'<p><a href="{esc(back)}">{esc(back_text)}</a></p></article>')
+    for i in incidents:
+        art(i["id"], i["title"], f'Case · {i["country"]} · {i["date"]}', i["summary"],
+            i["source_url"], i["source_title"], f'index.html#{i["id"]}', "Open this case in the tracker")
+    for r in responses:
+        art(r["id"], f'{r["actor"]} — {RT_LABEL.get(r["type"], r["type"])} on {r["incident_id"]}',
+            f'Official response · {r["date"]} · binding: {r["binding"]}', r["summary"],
+            r["source_url"], r["source_title"], f'index.html#{r["incident_id"]}',
+            f'Open the case it responds to ({r["incident_id"]}) in the tracker')
+    for pol in instruments:
+        art(pol["id"], pol["title"], f'Policy · {pol["jurisdiction"]} · {pol["date"]} · {pol["status"].replace("_", " ")}',
+            pol["summary"], pol["source_url"], pol["source_title"], f'index.html#{pol["id"]}',
+            "Open this policy in the tracker")
+    for site in compute_sites:
+        art(site["id"], site["name"], f'Compute site · {site["place"]}, {site["country"]} · {site["status"].replace("_", " ")}',
+            site.get("notes") or f'Operator: {site.get("operator", "")}.',
+            site["source_url"], site["source_title"], "index.html#compute", "Open the Compute tab in the tracker")
+    for m in compute_measures:
+        art(m["id"], m["title"], f'Compute measure · {m["jurisdiction"]} · {m["date"]} · {m["kind"].replace("_", " ")}',
+            m["summary"], m["source_url"], m["source_title"], "index.html#compute",
+            "Open the Compute tab in the tracker")
+    for c in compute_capacity:
+        figs = ", ".join(f'{k.replace("_mw", "").replace("_", " ")} {c[k]} MW'
+                         for k in ("operational_mw", "under_construction_mw", "planned_mw") if c.get(k))
+        art(c["id"], f'{c["market"]} data centre capacity',
+            f'Compute capacity · {c["country"]} · as of {c["as_of"]} · {c["firm"]}',
+            f'{figs}. Measures: {c["measure"]}.' if figs else f'Measures: {c["measure"]}.',
+            c["source_url"], c["source_title"], "index.html#compute", "Open the Compute tab in the tracker")
+    n_compute = len(compute_sites) + len(compute_measures) + len(compute_capacity)
+    page = f"""<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="{SITE_URL}rows.html">
+<title>All Entries: ASEAN AI Governance and Safety Tracker</title>
+<meta name="description" content="Every case, official response, policy and compute entry in the ASEAN AI Governance and Safety Tracker, as plain text with source links, for citation and checking.">
+<style>body{{font:16px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:1rem;color:#0d1b2a}}article{{border:1px solid #d5dce5;border-radius:10px;padding:1rem;margin:0 0 1rem}}h2{{font-size:1.1rem;margin:.1rem 0 .4rem}}a{{color:#0b5cad}}</style>
+</head>
+<body>
+<h1>All entries — ASEAN AI Governance and Safety Tracker</h1>
+<p>A plain-text list of every entry in the tracker: {len(incidents)} cases,
+{len(responses)} official responses, {len(instruments)} policies and
+{n_compute} compute entries ({len(compute_sites)} named sites,
+{len(compute_measures)} chip measures and {len(compute_capacity)} capacity
+markets). Use the <a href="index.html">tracker</a> to filter and compare
+entries.</p>
+{''.join(arts)}
+</body>
+</html>
+"""
+    (ROOT / "rows.html").write_text(page, encoding="utf-8")
+    return len(arts)
+
+rows_count = write_rows()
+
 tpl = (ROOT / "template.html").read_text(encoding="utf-8")
 if "<!--__STATIC_ROWS__-->" not in tpl:
     sys.exit("template.html is missing the <!--__STATIC_ROWS__--> placeholder")
@@ -370,7 +441,7 @@ if PREVIEW:
     print("PREVIEW build: the Review tab and a preview banner are shown. Do not commit this index.html.")
 (ROOT / "index.html").write_text(tpl.replace("/*__DATA__*/null", blob), encoding="utf-8")
 print(f"Built index.html and tracker-data.json (version {VERSION}, verified {verified}).")
-print(f"Also wrote data.json, data/*.json (one per row type), feed.xml and feed.json ({len(changelog)} changelog entries).")
+print(f"Also wrote data.json, data/*.json (one per row type), feed.xml and feed.json ({len(changelog)} changelog entries), and rows.html ({rows_count} entries).")
 print("Visitor counting:", f"ON ({GOATCOUNTER_CODE}.goatcounter.com)" if GOATCOUNTER_CODE else "OFF (no tracking code in the page)")
 print("Visitor snapshot:", ("SAMPLE DATA, for layout preview only, do not publish" if stats.get("sample") else f"embedded, generated {stats['generated']}") if stats else "none")
 

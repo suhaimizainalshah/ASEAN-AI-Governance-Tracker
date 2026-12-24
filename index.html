@@ -34,7 +34,7 @@
 <meta name="twitter:title" content="ASEAN AI Governance Tracker: Incidents and Policies">
 <meta name="twitter:description" content="AI incidents, official responses and policies across all eleven ASEAN members, each with a primary source. Updated weekly, free to cite and check.">
 <meta name="twitter:image" content="https://aibenar.dev/ASEAN-AI-Governance-Tracker/share.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%230a1f36'/%3E%3Cpath d='M4.6 11.6V8.4M7 11.6V5.4M9.4 11.6V8.9M11.8 11.6V7' stroke='%23e6c779' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='.5' y='.5' width='15' height='15' rx='3.7' fill='%230a1f36' stroke='%23e6c779'/%3E%3Cpath d='M4.6 11.6V8.4M7 11.6V5.4M9.4 11.6V8.9M11.8 11.6V7' stroke='%23e6c779' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="ASEAN AI Governance and Safety Tracker — Updates" href="feed.xml">
 <link rel="alternate" type="application/feed+json" title="ASEAN AI Governance and Safety Tracker — Updates" href="feed.json">
 <link rel="stylesheet" href="pagefind/pagefind-ui.css">
@@ -76,30 +76,42 @@ h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
 .num{font-variant-numeric:tabular-nums}
 
 /* masthead */
+/* Header, aligned with the MENAT tracker (the family model): nav links top-left and the
+ * theme button alone top-right, then icon and title, lede, meta line, search, tabs below. */
 .masthead{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
-.mast-row{display:flex;gap:1.5rem;justify-content:space-between;align-items:flex-end;padding-top:1.6rem;padding-bottom:1.1rem;flex-wrap:wrap}
+.mast-inner{padding-top:1.4rem;padding-bottom:1.4rem}
+.mast-top{display:flex;flex-wrap:nowrap;align-items:flex-start;justify-content:space-between;gap:.6rem 1.25rem;font-size:.9rem}
+.mast-top nav{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;flex:1 1 auto;min-width:0;padding-top:.35rem}
+.mast-top a{color:#fff;text-decoration:none;font-weight:600;opacity:.92}
+.mast-top a:hover{text-decoration:underline;opacity:1}
 .masthead h1{font-size:clamp(1.55rem,3.4vw,2.25rem);font-weight:700;letter-spacing:.2px}
-.lede{margin:.4rem 0 0;max-width:62ch;color:#cfd9e6;font-size:1rem}
-.mast-title{display:flex;gap:.9rem;align-items:flex-start}
+.lede{margin:.7rem 0 0;max-width:62ch;color:#cfd9e6;font-size:1.06rem}
+.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#cfd9e6}
+.browse-all{margin:.45rem 0 0;font-size:.9rem}
+.browse-all a{color:#fff;font-weight:600;text-underline-offset:3px}
+.mast-title{display:flex;gap:1.1rem;align-items:flex-start;margin-top:1.4rem}
 .emblem{flex:none;width:58px;height:58px}
 .emblem svg{width:100%;height:100%;display:block}
 .seabtns{display:flex;gap:3px;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:3px;box-shadow:inset 0 1px 3px rgba(10,25,45,.10)}
 .seabtns .btn{flex:1;border:0;background:transparent;box-shadow:none;padding:.5rem .35rem;border-radius:4px;color:var(--muted);white-space:nowrap;font-size:.84rem}
 .seabtns .btn:hover{transform:none;box-shadow:none;border-color:transparent;color:var(--ink)}
 .seabtns .btn.on{background:var(--sel);color:var(--sel-ink);box-shadow:var(--sh-sel)}
-.mast-tools{text-align:right;font-size:.88rem;color:#cfd9e6}
-.mast-tools p{margin:0 0 .4rem}
-button.ghost{background:transparent;color:inherit;border:1px solid currentColor;border-radius:4px;padding:.35rem .7rem;font:inherit;font-size:.85rem;cursor:pointer}
-.tabs{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:thin}
-.tabs [role=tab]{background:none;border:0;color:#cfd9e6;font:inherit;font-weight:600;padding:.8rem 1rem;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-3px;white-space:nowrap}
-.tabs [role=tab]:hover{color:#fff}
-.tabs [role=tab][aria-selected=true]{color:#fff;border-bottom-color:var(--gold-text)}
+button.ghost{flex:none;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:.32rem .85rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer}
+button.ghost:hover{border-color:#fff}
+/* Tabs below the masthead, underline style with counts, as on the MENAT tracker. */
+.tabbar{border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs [role=tab]{flex:none;background:none;border:0;color:var(--muted);font:inherit;font-size:.95rem;font-weight:600;padding:1rem .8rem .85rem;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs [role=tab]:hover{color:var(--ink)}
+.tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--gold)}
+.tabs .n{font-weight:500;color:var(--muted);margin-left:.3rem;font-variant-numeric:tabular-nums}
 .tabs .badge{background:var(--gold-text);color:#10243b;border-radius:99px;font-size:.72rem;padding:.05rem .45rem;margin-left:.3rem;font-weight:700}
-.tabs :focus-visible{outline-color:#fff}
 
 /* layout */
 main{padding-top:1.1rem;padding-bottom:3rem}
-.notice{background:var(--soft);border-left:4px solid var(--gold);padding:.65rem .9rem;font-size:.92rem;color:var(--muted);margin-bottom:1.1rem}
+.notice{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:6px;padding:.7rem 1rem;font-size:.93rem;color:var(--muted);margin-bottom:1.1rem}
+.notice b{color:var(--ink)}
 .layout{display:grid;grid-template-columns:272px minmax(0,1fr);gap:2rem;align-items:start}
 .layout.no-rail{grid-template-columns:minmax(0,1fr)}
 .layout.no-rail #rail{display:none}
@@ -120,6 +132,8 @@ main{padding-top:1.1rem;padding-bottom:3rem}
 #rail summary.has-filters{border:1px solid var(--sel);box-shadow:0 0 0 1px var(--sel),var(--sh-btn)}
 #rail summary .fcount{margin-left:auto;background:var(--sel);color:var(--sel-ink);border-radius:99px;min-width:1.4rem;height:1.4rem;line-height:1.4rem;text-align:center;font-size:.78rem;font-weight:700;padding:0 .35rem}
 #rail .rail-body{padding:.9rem;display:grid;gap:.95rem}
+.filters-h{font:700 1.05rem var(--sans);margin:0}
+@media (max-width:980px){.filters-h{display:none}} /* the summary already says Filters there */
 .field label,.field legend{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem;padding:0}
 .field input[type=search],.field select{width:100%;font:inherit;padding:.5rem .6rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:var(--sh-btn)}
 .rail-done{display:none;width:100%}
@@ -171,7 +185,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .map-box h2{font-size:1.15rem;margin-bottom:.6rem}
 .resultbar{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin:.2rem 0 .4rem;color:var(--muted);font-size:.92rem;flex-wrap:wrap}
 .chipsrow{display:flex;gap:.4rem;flex-wrap:wrap;margin:0 0 .8rem}
-.fchip{display:inline-flex;gap:.35rem;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:.15rem .3rem .15rem .65rem;font-size:.84rem}
+.fchip{font:600 .85rem/1 var(--sans);display:inline-flex;gap:.4rem;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .7rem}
 .fchip button{border:0;background:none;color:inherit;cursor:pointer;font-size:1rem;line-height:1;padding:.1rem .35rem}
 
 /* case ledger */
@@ -196,7 +210,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 /* full-text search (Pagefind): the box sits in the masthead so it is on
  * every tab. The Pagefind UI is themed to the dark masthead in both light
  * and dark mode; its results drop down over the page below. */
-#search{position:relative;z-index:20;margin:.55rem 0 .45rem;min-width:min(320px,100%);text-align:left;
+#search{position:relative;z-index:20;margin:1rem 0 0;max-width:34rem;text-align:left;
   --pagefind-ui-text:#fff;--pagefind-ui-background:#0a1f36;--pagefind-ui-border:#3a4d63;
   --pagefind-ui-primary:#e6c779;--pagefind-ui-tag:#0a1f36;--pagefind-ui-border-radius:4px;--pagefind-ui-font:inherit}
 #search .pagefind-ui__result-link{color:#fff}
@@ -298,7 +312,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.2rem 0 2.5rem;
 
 @media (max-width:980px){
   .layout{grid-template-columns:minmax(0,1fr);gap:1rem}
-  /* Narrow screens: the collapsed "Filters and sort" bar sticks to the top
+  /* Narrow screens: the collapsed "Filters" bar sticks to the top
    * of the viewport so it stays reachable while scrolling the results.
    * While the panel is open the rail is static again: the open panel is
    * taller than a phone screen, and a sticky rail would trap its lower
@@ -318,10 +332,9 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.2rem 0 2.5rem;
   .case-side{display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
   .cc{margin-top:0}
   .feed li{grid-template-columns:1fr;gap:.2rem}
-  .mast-tools{text-align:left}
 }
 @media print{
-  .masthead .tabs,#rail,.follow,button.ghost,.skip{display:none!important}
+  .tabbar,#rail,.follow,button.ghost,.skip{display:none!important}
   body{background:#fff}.layout{display:block}
   details.more{display:block}details.more>*{display:block}
 }
@@ -332,25 +345,6 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.2rem 0 2.5rem;
 @media (prefers-reduced-motion:no-preference){.to-top:not([hidden]){animation:ttIn .2s ease}@keyframes ttIn{from{opacity:0;transform:translateY(6px)}}}
 @media print{.to-top{display:none!important}}
 
-/* Wide screens: the title block shrinks and the tools keep a fixed width, so the
- * two always sit side by side instead of the tools wrapping into a stranded column. */
-@media (min-width:981px){ .mast-row{flex-wrap:nowrap} .mast-title{flex:1 1 0;min-width:0} .mast-tools{flex:0 0 320px} }
-/* Narrower screens: the tools become a tidy full-width toolbar under the title,
- * instead of a narrow right-aligned column stranded beneath it. */
-@media (max-width:980px){
-  .mast-row{align-items:stretch;gap:1rem}
-  .mast-tools{flex-basis:100%;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem .75rem;align-items:center}
-  .mast-tools > p{margin:0}
-  .mast-tools > p:nth-of-type(1){grid-row:1;grid-column:1}
-  .mast-tools > p:nth-of-type(2){grid-row:1;grid-column:1/-1;justify-self:end;text-align:right} /* shares the first row with the link, so the right column is only as wide as the button */
-  .mast-tools #search{margin:0;min-width:0}
-  .mast-tools #theme{align-self:start;justify-self:end;width:auto;white-space:nowrap} /* button-sized, at the right, not stretched to the version line */
-}
-@media (max-width:520px){
-  .mast-tools > p:nth-of-type(2){grid-row:auto;grid-column:1/-1;justify-self:start;text-align:left}
-  .mast-tools{grid-template-columns:minmax(0,1fr)}
-  .mast-tools #theme{justify-self:start}
-}
 
 /* Light mode: a brighter blue band, as the MENAT tracker has its brighter red one (28 November 2026). Everything inside keeps the
  * dark-masthead styling, so it reads the same in both modes. The gold rule beneath stays as the tracker's signature. */
@@ -379,8 +373,9 @@ table.live tr.lead th,table.live tr.lead td{font-weight:700}
 .overdue b{color:#7a4f00}
 @media (prefers-color-scheme:dark){.overdue{background:#2c2412;color:#f3e6c8;border-color:#e9bb5c}.overdue b{color:#e9bb5c}}
 .masthead{position:relative;overflow:hidden}
-.masthead::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.24;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='30' viewBox='0 0 48 30'%3E%3Cg fill='none' stroke='%23e6c779' stroke-width='1.6'%3E%3Cpath d='M0 28 L12 6 L24 28 M24 28 L36 6 L48 28'/%3E%3Cpath d='M12 28 L12 16 M36 28 L36 16'/%3E%3Cpath d='M24 6 l3 4 -3 4 -3 -4z'/%3E%3Cpath d='M0 2 H48'/%3E%3C/g%3E%3C/svg%3E");background-size:48px 30px;
-  -webkit-mask-image:linear-gradient(90deg,transparent 15%,#000 70%);mask-image:linear-gradient(90deg,transparent 15%,#000 70%)}
+.masthead::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='30' viewBox='0 0 48 30'%3E%3Cg fill='none' stroke='%23e6c779' stroke-width='1.6'%3E%3Cpath d='M0 28 L12 6 L24 28 M24 28 L36 6 L48 28'/%3E%3Cpath d='M12 28 L12 16 M36 28 L36 16'/%3E%3Cpath d='M24 6 l3 4 -3 4 -3 -4z'/%3E%3Cpath d='M0 2 H48'/%3E%3C/g%3E%3C/svg%3E");background-size:48px 30px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 45%,#000 95%);mask-image:linear-gradient(90deg,transparent 45%,#000 95%)}
+[data-theme=dark] .masthead::before{opacity:.09}
 .masthead>*{position:relative}
 @media print{.masthead::before{display:none}}
 /* the masthead pattern: pucuk rebung, the bamboo-shoot triangles of Malay and Indonesian songket weaving (28 November 2026) */
@@ -398,27 +393,36 @@ table.live tr.lead th,table.live tr.lead td{font-weight:700}
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="wrap mast-row">
+  <div class="wrap mast-inner">
+    <div class="mast-top">
+      <nav aria-label="Related sites">
+        <a href="/">AI Benar home</a>
+        <a href="/EU-AI-Governance-Tracker/">EU tracker</a>
+        <a href="/MENAT-AI-Governance-Tracker/">MENAT tracker</a>
+        <a href="/blog/">Blog</a>
+        <a href="/sitemap/">Site map</a>
+        <a href="https://benar-tanya.suhaimizainalshah.workers.dev/">Ask an AI about this tracker</a>
+      </nav>
+      <button class="ghost" id="theme" type="button" aria-pressed="false">Dark mode</button>
+    </div>
     <div class="mast-title">
-      <a class="emblem" href="./" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 48 48" width="58" height="58" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="23" fill="#0a1f36" stroke="#e6c779" stroke-width="1.6"/><path d="M13 35V26M20 35V16M27 35V27M34 35V21" fill="none" stroke="#e6c779" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="13" r="3.2" fill="#e6c779"/></svg></a>
+      <a class="emblem" href="./" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 48 48" width="58" height="58" aria-hidden="true" focusable="false"><rect x="1" y="1" width="46" height="46" rx="11" fill="none" stroke="#e6c779" stroke-width="1.5" opacity=".55"/><path d="M13 35V26M20 35V16M27 35V27M34 35V21" fill="none" stroke="#e6c779" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="13" r="3.2" fill="#e6c779"/></svg></a>
       <div>
       <h1><a class="title-home" href="./" title="Back to the start of the tracker">ASEAN AI Governance and Safety Tracker</a></h1>
       <p class="lede">A public record of AI governance and AI safety in Southeast Asia: what went wrong, who officially responded and when, and which policies were already in place. Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam — all eleven ASEAN member states — plus ASEAN regional action. Now also <strong>AI safety and compute</strong>: chips, data centres and verification.</p>
+      <p class="meta-line"><span id="head-counts"></span> <span id="cadence"></span> Version <span id="ver"></span>, last verified <time id="verified"></time>.</p>
+      <div id="search" role="search" aria-label="Search the tracker"></div>
+      <p class="browse-all"><a href="rows.html">Browse all entries as text</a></p>
       </div>
     </div>
-    <div class="mast-tools">
-      <p><a class="home-link" href="/">AI Benar home</a> · <a class="home-link" href="/EU-AI-Governance-Tracker/">EU tracker</a> · <a class="home-link" href="/MENAT-AI-Governance-Tracker/">MENAT tracker</a> · <a class="home-link" href="/blog/">Blog</a> · <a class="home-link" href="/sitemap/">Site map</a> · <a class="home-link" href="https://benar-tanya.suhaimizainalshah.workers.dev/">Ask an AI about this tracker</a></p>
-      <p id="cadence"></p>
-      <p>Version <span id="ver"></span>, last verified <time id="verified"></time></p>
-      <div id="search" role="search" aria-label="Search the tracker"></div>
-      <button class="ghost" id="theme" type="button" aria-pressed="false">Dark mode</button>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="tabs" role="tablist" aria-label="Tracker sections" id="tabs"></div>
-      <p class="abbr-tip" data-noabbr>Words with a <span class="abbr-demo">dotted underline</span> are short forms or organisations. Hover over one to see what it means, or tap it on a touchscreen. The <a href="#method" data-tab-link="method">Method tab</a> lists them all.</p>
   </div>
 </header>
+<div class="tabbar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Tracker sections" id="tabs"></div>
+    <p class="abbr-tip" data-noabbr>Words with a <span class="abbr-demo">dotted underline</span> are short forms or organisations. Hover over one to see what it means, or tap it on a touchscreen. The <a href="#method" data-tab-link="method">Method tab</a> lists them all.</p>
+  </div>
+</div>
 
 <main id="main" class="wrap" tabindex="-1">
 <div class="overdue" id="overdue" role="status" hidden></div>
@@ -426,8 +430,9 @@ table.live tr.lead th,table.live tr.lead td{font-weight:700}
   <div class="layout" id="layout">
     <aside id="rail" aria-label="Filters">
       <details id="filters" open>
-        <summary>Filters and sort<span class="fcount" id="fcount" hidden>0</span></summary>
+        <summary>Filters<span class="fcount" id="fcount" hidden>0</span></summary>
         <div class="rail-body">
+          <h2 class="filters-h">Filters</h2>
           <div class="field"><label for="q">Filter this list</label><input id="q" type="search" placeholder="Agency, keyword or ID" autocomplete="off"></div>
           <fieldset class="field"><legend>Where</legend><div class="where" id="where"></div><p class="small muted" style="margin:.4rem 0 0">Tap a country to narrow to it — no selection shows all eleven.</p></fieldset>
           <div class="field"><div class="seabtns"><button type="button" class="btn" id="sea-all">All 11 countries</button><button type="button" class="btn" id="sea-6">SEA-6 only</button></div><p class="small muted" style="margin:.4rem 0 0">SEA-6 is the six countries the tracker started with, where coverage is deepest. <a href="#method">Why it matters</a>.</p></div>
@@ -926,7 +931,7 @@ function context(i) {
 /* ------------------------------------------------------------------ state */
 const AN = (DATA.meta && DATA.meta.analytics) || {};
 const GC_CODE = /^[a-z0-9][a-z0-9-]{1,40}$/.test(AN.goatcounter || '') ? AN.goatcounter : '';
-const TABS = [['cases','Cases'],['policies','Policies'],['compute','Compute'],['compare','Compare'],['updates','Updates'],...((DATA.meta && DATA.meta.preview) ? [['review','Review']] : []),['method','Method']].concat(GC_CODE || DATA.visitors || AN.stats_url ? [['visitors','Visitors']] : []);
+const TABS = [['cases','Cases'],['policies','Policies'],['compute','Compute'],['compare','Compare'],['updates','Updates'],...((DATA.meta && DATA.meta.preview) ? [['review','Review']] : []),...(GC_CODE || DATA.visitors || AN.stats_url ? [['visitors','Visitors']] : []),['method','Method']];
 const state = { tab:'cases', c:new Set(), t:'', rt:'', ps:'', b:false, f:false, q:'', sort:'new', row:null };
 let keepHash = false;   // set when landing on a row link, so writeHash leaves #ROW-ID in the address bar
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
@@ -1582,6 +1587,7 @@ function renderMethod() {
     Capacity figures are shown with <b>what each one measures</b>, because firms count capacity differently; figures from different firms are never added together.
     Investigations and charges are recorded as reported, with the reminder that <b>an investigation is not a finding, and a charge is an allegation until a court decides</b>; the build refuses a row without it.
     The tab names companies only as their sources do, and never names people. Its list of public signals points to questions worth checking, not to evidence of wrongdoing.</p>
+    <p><b>What the Compute tab count means.</b> The number beside Compute in the tab bar is the count of distinct compute entries shown in that tab: named data centre sites, plus chip measures, plus capacity markets, each entry counted once. The "Can it be checked?" profile answers are checks, not entries, so they are not in that count, and capacity figures from different firms are never added together.</p>
     <h2>What counts as an official response</h2>
     <p>Any action by a government body, or by a person with official authority in that country, counts. That includes public statements and warnings, formal advisories, investigations and arrests, blocking and takedown orders, engagement with a platform, lifting of a restriction, and new laws or regulations. Statements by heads of government, ministers, regulators, police and agencies are all recorded. Statements by parties, companies, researchers or news outlets are not.</p>
     <p>Each response is marked <b>binding</b> if it creates legal obligations or restrictions (for example a blocking order or a formal notice) and <b>non-binding</b> if it is a statement, advice or a request.</p>
@@ -1619,7 +1625,13 @@ function renderMethod() {
 /* ------------------------------------------------------------------ chrome */
 function announce(t) { $('#live').textContent = t; }
 function buildTabs() {
-  $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" id="tab-${k}" aria-controls="panel-${k}" aria-selected="false" tabindex="-1" data-tab="${k}">${l}${k === 'updates' && lastVisit && DATA.changelog.some(c => c.date > lastVisit) ? '<span class="badge" aria-label="new updates">new</span>' : ''}</button>`).join('');
+  // Counts come from the data, never typed in. The Compute count is the distinct
+  // compute entries shown in that tab (sites + measures + capacity markets);
+  // the Method tab states that definition.
+  const comp = DATA.compute || {};
+  const counts = { cases: INC.length, policies: POL.length,
+    compute: (comp.sites || []).length + (comp.measures || []).length + (comp.capacity || []).length };
+  $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" id="tab-${k}" aria-controls="panel-${k}" aria-selected="false" tabindex="-1" data-tab="${k}">${l}${counts[k] != null ? `<span class="n">${counts[k]}</span>` : ''}${k === 'updates' && lastVisit && DATA.changelog.some(c => c.date > lastVisit) ? '<span class="badge" aria-label="new updates">new</span>' : ''}</button>`).join('');
 }
 function fillSelects() {
   const opt = (v, l) => `<option value="${esc(v)}">${esc(l)}</option>`;
@@ -1773,7 +1785,7 @@ $('#f-chk').addEventListener('change', e => { state.f = e.target.checked; refres
 $('#reset').addEventListener('click', () => { Object.assign(state, { c: new Set(), t: '', rt: '', ps: '', b: false, f: false, q: '', sort: 'new' }); refresh(); });
 $('#sea-all').addEventListener('click', () => { state.c = new Set(); refresh(); });
 $('#sea-6').addEventListener('click', () => { state.c = new Set(SEA6); refresh(); });
-/* Narrow screens: keep the "Filters and sort" bar sticky only while the
+/* Narrow screens: keep the "Filters" bar sticky only while the
  * panel is closed (see the narrow-screen CSS). While the panel is open
  * the rail is static so the whole panel can be scrolled to. The toggle
  * event fires for both taps on the summary and programmatic changes. */
@@ -1863,9 +1875,10 @@ function initSearch() {
 (function init() {
   const th = store.get('aat_theme_v1', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   document.documentElement.dataset.theme = th; $('#theme').textContent = th === 'dark' ? 'Light mode' : 'Dark mode'; $('#theme').setAttribute('aria-pressed', th === 'dark');
+  $('#head-counts').textContent = `${INC.length} cases, ${RESP.length} official responses and ${POL.length} policies.`;
   showCadence(DATA.meta, $('#cadence'), $('#overdue'));
   $('#ver').textContent = DATA.meta.version; $('#verified').textContent = fmt(DATA.meta.verified, 'day'); $('#verified').setAttribute('datetime', DATA.meta.verified);
-  $('#notice').innerHTML = `<b>Proof of concept, version ${esc(DATA.meta.version)}.</b> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. "No response recorded" means none was found. The Method tab shows coverage, and the Updates tab lists what is still queued.`;
+  $('#notice').innerHTML = `<b>Proof of concept, version ${esc(DATA.meta.version)}.</b> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The Method tab shows coverage, and the Updates tab lists what is still queued.`;
   $('#credit').textContent = DATA.meta.credit;
   if (DATA.meta.corrections_url) $('#corr').innerHTML = ` <a href="${esc(DATA.meta.corrections_url)}">Report a correction</a>.`;
   buildTabs(); fillSelects(); readHash();
