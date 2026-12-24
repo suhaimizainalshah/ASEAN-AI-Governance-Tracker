@@ -32,6 +32,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the keep step fetches the latest main before pushing
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -42,10 +44,26 @@ jobs:
           ARCHIVE_MAX_SAVES: ${{ inputs.saves || '25' }}
         run: python3 scripts/archive_sources.py
       - name: Keep the list of copies
+        # Saving takes many minutes and main can move meanwhile (weekly update
+        # merges), which made a plain rebase conflict in data/archive.json and
+        # lose the run's copies. Instead: keep the generated list aside, move
+        # to the latest main, union-merge the two lists (entries are keyed by
+        # source URL, so nothing archived is lost), commit, and retry the
+        # push if main moves again.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/archive.json
-          if git diff --cached --quiet; then echo "No new copies this time."; exit 0; fi
-          git commit -m "Archive sources in the Internet Archive"
-          git pull --rebase --autostash && git push
+          cp data/archive.json /tmp/archive-generated.json
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/merge_archive.py /tmp/archive-generated.json data/archive.json
+            git add data/archive.json
+            if git diff --cached --quiet; then echo "No new copies this time."; exit 0; fi
+            git commit -m "Archive sources in the Internet Archive"
+            if git push origin HEAD:main; then echo "Archive list kept (attempt $attempt)."; exit 0; fi
+            echo "Push raced a newer main; retrying."
+            sleep $((attempt * 5))
+          done
+          echo "Could not push the archive list after 5 attempts." >&2
+          exit 1
