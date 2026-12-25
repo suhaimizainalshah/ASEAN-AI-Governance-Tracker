@@ -10,6 +10,8 @@ on:
       - "data/**"
       - "datapackage.json"
       - "build.py"
+      - "README.md"
+      - "scripts/check_record_text.py"
   workflow_dispatch: {}
 
 jobs:
@@ -24,5 +26,9 @@ jobs:
         run: |
           pip install frictionless
           frictionless validate datapackage.json
+      - name: Flag instruction-like record text and stale README counts
+        run: |
+          python3 scripts/check_record_text.py --self-test
+          python3 scripts/check_record_text.py
       - name: Run the tracker build (cross-file checks)
         run: python3 build.py
