@@ -148,6 +148,16 @@ exclude = [
   # link-check run, 24 Dec 2026). The page was read live the same day and is
   # MY-P-03's source. Only this page is excluded. Checker limit.
   "www\\.mcmc\\.gov\\.my/en/onsa/information-hub/regulatory-legal",
+  # WIPO Lex constitution record for TL-P-01 returned 503 to the GitHub
+  # Actions checker (25 Dec 2026 run) but 200 when checked by hand the
+  # same day; primary-source record verified when the row was added.
+  # Exact page only. Checker limit, not a dead link.
+  "^https://www\\.wipo\\.int/wipolex/fr/legislation/details/7613$",
+  # Life News Agency article for MY-I-10 / MY-R-19 timed out for the
+  # GitHub Actions checker (25 Dec 2026 run) but returned 200 in about
+  # 2 seconds when checked by hand the same day. Exact page only.
+  # Checker limit, not a dead link.
+  "^https://lifenewsagency\\.com/election-deepfakes-dangerously-accessible-mcca/$",
   "PRIVACY\\.html",
 ]
 # mailto: links (the corrections address) are not checked by default
