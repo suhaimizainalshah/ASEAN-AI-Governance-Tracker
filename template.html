@@ -1623,5 +1623,206 @@ function initSearch() {
     .observe(document.documentElement, { childList: true, subtree: true });
 })();</script>
 
+<script>window.__TRK_CFG__={title:"ASEAN AI Governance and Safety Tracker",url:"https://aibenar.dev/ASEAN-AI-Governance-Tracker/"};</script>
+<!-- Tracker coverage, navigation and citation enhancements (2026-12-25).
+     Additive only: reads the data already embedded in the page, changes no
+     records, and keeps the existing layout, tabs and filters as they are. -->
+<style>
+.trk-cov{margin:1rem 0 0;padding:.8rem 1rem;border:1px solid var(--line,var(--rule,rgba(127,127,127,.35)));border-radius:10px;background:var(--surface,transparent);color:inherit}
+.trk-cov h2{font-size:.95rem;margin:0 0 .55rem}
+.trk-cov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:.7rem}
+.trk-cov .n{font-size:1.35rem;font-weight:700;line-height:1.1}
+.trk-cov .l{font-size:.8rem;opacity:.85}
+.trk-cov .note{font-size:.82rem;opacity:.85;margin:.6rem 0 0;max-width:75ch}
+.trk-bar{height:.45rem;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden;margin-top:.35rem}
+.trk-bar i{display:block;height:100%;background:currentColor;opacity:.75}
+.trk-sec{margin:2rem 0;padding-top:1rem;border-top:1px solid var(--line,var(--rule,rgba(127,127,127,.35)))}
+.trk-sec h2{font-size:1.25rem;margin:0 0 .5rem}
+.trk-sec h3{font-size:1rem;margin:1.1rem 0 .35rem}
+.trk-sec p,.trk-sec li{max-width:75ch}
+.trk-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0}
+.trk-chip{border:1px solid var(--line,var(--rule,rgba(127,127,127,.4)));border-radius:99px;padding:.25rem .65rem;font-size:.85rem;background:transparent;color:inherit}
+.trk-routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.7rem;margin:.7rem 0}
+.trk-route{border:1px solid var(--line,var(--rule,rgba(127,127,127,.35)));border-radius:10px;padding:.7rem .8rem;background:transparent;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.trk-route b{display:block;margin-bottom:.25rem}
+.trk-route span{font-size:.88rem;opacity:.88}
+.trk-cite{border:1px solid var(--line,var(--rule,rgba(127,127,127,.35)));border-radius:10px;padding:.7rem .9rem}
+.trk-btn{border:1px solid var(--line,var(--rule,rgba(127,127,127,.45)));border-radius:8px;padding:.45rem .8rem;background:transparent;color:inherit;cursor:pointer;font:inherit;margin:.4rem .4rem 0 0}
+.trk-nav{position:fixed;right:max(16px,env(safe-area-inset-right,0px) + 16px);bottom:calc(max(16px,env(safe-area-inset-bottom,0px) + 16px) + 56px);z-index:40;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--to-top-bg,var(--surface,#fff));color:var(--to-top-ink,var(--ink,#1a2b4a));border:1px solid rgba(0,0,0,.15);box-shadow:0 6px 20px -8px rgba(0,0,0,.4);cursor:pointer}
+.trk-nav[hidden]{display:none}
+.trk-nav:focus-visible{outline:3px solid #f2b33d;outline-offset:3px}
+@media print{.trk-nav{display:none!important}}
+</style>
+<script>
+(function () {
+  'use strict';
+  var CFG = window.__TRK_CFG__ || {};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function longDate(iso){if(!iso)return 'not stated';var p=String(iso).slice(0,10).split('-');if(p.length<3)return iso;var m=['January','February','March','April','May','June','July','August','September','October','November','December'];return (+p[2])+' '+m[(+p[1])-1]+' '+p[0];}
+  function pct(a,b){return b?Math.round(100*a/b):0;}
+
+  /* ---- data: reuse what the page already embeds ---- */
+  var D = null;
+  try { if (typeof DATA !== 'undefined' && DATA) D = DATA; } catch (e) {}
+  if (!D) { var el = document.getElementById('tracker-data'); if (el) { try { D = JSON.parse(el.textContent); } catch (e) {} } }
+  if (!D) return;
+  var meta = D.meta || {};
+  var rows = [], policies = [];
+  if (Array.isArray(D.records)) {
+    rows = D.records.map(function(r){return {id:r.id,type:r.type,title:r.title,date:r.date,status:r.status,themes:(r.themes||[]).join(';'),summary:r.summary,source_url:r.source&&r.source.url,source_title:r.source&&r.source.title,tier:r.source&&r.source.tier,verified_on:null,confidence:null,binding:r.force};});
+    policies = rows.filter(function(r){return r.type==='policy';});
+  } else {
+    var add=function(list,type){(list||[]).forEach(function(r){rows.push({id:r.id,type:type,title:r.title||r.short_title,date:r.date,status:r.status,themes:r.themes||'',summary:r.summary,source_url:r.source_url,source_title:r.source_title,tier:null,verified_on:r.verified_on,confidence:r.confidence,binding:r.binding,instrument_type:r.instrument_type,layer:r.layer});});};
+    add(D.incidents,'case'); add(D.responses,'response'); add(D.instruments,'policy');
+    policies = rows.filter(function(r){return r.type==='policy';});
+  }
+  if (!rows.length) return;
+  var total = rows.length;
+  var withSource = rows.filter(function(r){return r.source_url;}).length;
+  var primary = rows.filter(function(r){return r.tier==='primary';}).length;
+  var hasTier = rows.some(function(r){return r.tier;});
+  var high = rows.filter(function(r){return r.confidence==='high';}).length;
+  var hasConf = rows.some(function(r){return r.confidence;});
+  var lastFull = meta.verified || meta.checked;
+  var updated = meta.updated || meta.checked || meta.verified;
+  var version = meta.version || 'not stated';
+  var title = CFG.title || meta.title || document.title.split(':')[0];
+  var url = CFG.url || location.origin + location.pathname;
+
+  /* ---- coverage panel, directly under the header meta line ---- */
+  var cov = document.createElement('section');
+  cov.className = 'trk-cov'; cov.id = 'coverage'; cov.setAttribute('aria-label','Coverage and checking');
+  var cells = [
+    [total, 'records checked, each with a source link (' + pct(withSource,total) + '%)', pct(withSource,total)],
+    hasTier ? [pct(primary,total)+'%', 'primary source (' + primary + ' of ' + total + '); the rest cite a secondary source', pct(primary,total)]
+            : [pct(high,total)+'%', 'high confidence (' + high + ' of ' + total + '): an official or primary source, or several agreeing sources', pct(high,total)],
+    [longDate(lastFull), 'last full check; records updated ' + longDate(updated), null],
+    ['Version ' + version, 'cite the version and date so readers can check the same rows', null]
+  ];
+  cov.innerHTML = '<h2>Coverage and checking</h2><div class="trk-cov-grid">' +
+    cells.map(function(c){return '<div><div class="n">'+esc(c[0])+'</div><div class="l">'+esc(c[1])+'</div>'+(c[2]==null?'':'<div class="trk-bar" aria-hidden="true"><i style="width:'+c[2]+'%"></i></div>')+'</div>';}).join('') +
+    '</div><p class="note">' + (hasTier
+      ? 'Primary means the issuing body, the official gazette, a court or a state news agency. Secondary records are being upgraded to primary sources.'
+      : 'This tracker does not yet tag each row primary or secondary, so no primary-source percentage is claimed. Confidence is shown instead, and every row links to its source.') +
+    ' <a href="#how-to-read">How to read this tracker</a> · <a href="#gaps">Gaps and stale records</a> · <a href="#cite">Cite or download</a></p>';
+  var metaLine = document.querySelector('.meta-line');
+  if (metaLine && metaLine.parentNode) metaLine.parentNode.insertBefore(cov, metaLine.nextSibling);
+  else { var main = document.querySelector('main'); if (main) main.insertBefore(cov, main.firstChild); }
+
+  /* ---- status legend, safety tags, gaps, citation, routes ---- */
+  var STATUS = {in_force:'In force or in effect',adopted:'Adopted or passed, not yet in effect',draft:'Draft or consultation',drafting:'Being drafted',proposed:'Proposed',announced:'Announced',reported:'Reported',decided:'Decided',superseded:'Superseded',signed:'Signed',ratified:'Ratified',ongoing:'Ongoing',recorded:'Recorded',final:'Final'};
+  var statusCounts = {};
+  policies.forEach(function(r){ if(r.status) statusCounts[r.status]=(statusCounts[r.status]||0)+1; });
+  var bindingYes = policies.filter(function(r){return r.binding==='yes';}).length;
+  var TAGS = [
+    ['Evaluations and standards', /evaluat|benchmark|standard|iso\/iec|nist|testing/i],
+    ['Auditing and assurance', /audit|assurance|certif|conformity|assessment/i],
+    ['Incident reporting', /incident|reporting|notification|breach/i],
+    ['Compute governance', /compute|data cent|chip|gpu|export control/i],
+    ['Frontier lab commitments', /frontier|scaling polic|safety case|commitment/i],
+    ['Market surveillance and enforcement', /market surveillance|enforc|regulator|authority|fine|penalt/i]
+  ];
+  var tagCounts = TAGS.map(function(t){
+    var n = rows.filter(function(r){return t[1].test([r.title,r.summary,r.themes,r.instrument_type,r.layer].join(' '));}).length;
+    return [t[0], n];
+  }).filter(function(t){return t[1]>0;});
+  var backlog = Array.isArray(D.backlog) ? D.backlog.length : null;
+  var medium = rows.filter(function(r){return r.confidence==='medium';}).length;
+  var secondary = hasTier ? total - primary : null;
+  var dated = rows.filter(function(r){return r.verified_on;}).sort(function(a,b){return a.verified_on<b.verified_on?-1:1;});
+  var oldest = dated.slice(0,5);
+  var staleCut = lastFull ? new Date(new Date(lastFull).getTime() - 60*86400000).toISOString().slice(0,10) : null;
+  var stale = staleCut ? dated.filter(function(r){return r.verified_on < staleCut;}).length : null;
+  var today = new Date(); var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var retrieved = today.getDate()+' '+months[today.getMonth()]+' '+today.getFullYear();
+  var apa = 'Zainal Shah, S. (' + String(updated||'').slice(0,4) + '). ' + title + ' (Version ' + version + ') [Data set]. AI Benar Advisory. ' + url + ' (records updated ' + longDate(updated) + '; last full check ' + longDate(lastFull) + '; retrieved ' + retrieved + '). Licensed under CC BY 4.0.';
+
+  var sec = document.createElement('section');
+  sec.className = 'trk-sec wrap'; sec.id = 'how-to-read';
+  sec.innerHTML =
+    '<h2>How to read this tracker</h2>' +
+    '<p><strong>Cases</strong> are recorded incidents. <strong>Responses</strong> are official reactions to them. <strong>Policies</strong> are laws, bills, regulations, strategies, guidelines and institutions, so “policies” is broader than laws. Every record links to a source; summaries paraphrase that source. Items that cannot be verified are held back, not listed as records.</p>' +
+    '<div class="trk-routes" role="list">' +
+      '<button type="button" class="trk-route" data-go="method"><b>Researcher</b><span>Start with Method, then download the CSV and cite the version.</span></button>' +
+      '<button type="button" class="trk-route" data-go="policies"><b>Policymaker</b><span>Start with Policies and the status legend below: in force is not the same as proposed.</span></button>' +
+      '<button type="button" class="trk-route" data-go="gaps"><b>Practitioner</b><span>Check gaps, stale records and safety tags before relying on a row.</span></button>' +
+      '<button type="button" class="trk-route" data-go="coverage"><b>New to the field</b><span>Read the coverage panel, then browse cases before policies.</span></button>' +
+    '</div>' +
+    '<h3>Policy status</h3><div class="trk-chips">' +
+      Object.keys(statusCounts).sort().map(function(s){return '<span class="trk-chip">'+esc(STATUS[s]||s)+': '+statusCounts[s]+'</span>';}).join('') +
+    '</div><p>Status says where a policy sits; it does not by itself say whether it binds. ' +
+      (bindingYes ? bindingYes + ' of ' + policies.length + ' policies are marked binding. ' : '') +
+      'Check the effective date and the primary source on each row before relying on it.</p>' +
+    '<h3>Safety-adjacent tags</h3><p>Derived from record titles, summaries and themes, to help you find governance records that touch safety work. They are finding aids, not new classifications of the underlying records.</p><div class="trk-chips">' +
+      tagCounts.map(function(t){return '<span class="trk-chip">'+esc(t[0])+': '+t[1]+'</span>';}).join('') + '</div>' +
+    '<h3 id="gaps">Gaps and stale records</h3><ul>' +
+      (backlog!=null ? '<li>'+backlog+' items are queued for verification; nothing in the queue is asserted as a record.</li>' : '<li>No backlog file is kept here: unverifiable items are held back and never listed.</li>') +
+      (medium ? '<li>'+medium+' records are medium confidence: one secondary source, or sources that disagree, explained in the row notes.</li>' : '') +
+      (secondary!=null ? '<li>'+secondary+' records still cite a secondary source and are being upgraded to primary sources.</li>' : '') +
+      (stale!=null ? '<li>'+stale+' records were last verified more than 60 days before the last full check ('+esc(longDate(lastFull))+').</li>' : '') +
+      (oldest.length ? '<li>Oldest verifications: '+oldest.map(function(r){return esc(r.id)+' ('+esc(longDate(r.verified_on))+')';}).join(', ')+'.</li>' : '') +
+    '</ul>' +
+    '<h3 id="cite">Cite or download</h3><div class="trk-cite"><p id="trk-apa">'+esc(apa)+'</p>' +
+    '<button type="button" class="trk-btn" id="trk-copy">Copy APA citation</button>' +
+    '<button type="button" class="trk-btn" id="trk-csv">Download all records (CSV)</button></div>' +
+    '<p>Spotted an error or a missing source? Email <a href="mailto:hello@aibenar.dev?subject='+encodeURIComponent(title+' correction: record ID')+'">hello@aibenar.dev</a> with the record ID and a link to the source.</p>';
+  var footer = document.querySelector('footer');
+  if (footer && footer.parentNode) footer.parentNode.insertBefore(sec, footer);
+  else document.body.appendChild(sec);
+
+  /* guided routes: reuse the existing tabs where they exist */
+  sec.querySelectorAll('[data-go]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var go = btn.getAttribute('data-go');
+      if (go==='coverage' || go==='gaps') { var t=document.getElementById(go); if(t) t.scrollIntoView({behavior:'smooth'}); return; }
+      var tabs = document.querySelectorAll('#tabs [role="tab"], #tabs button, #tabs a');
+      for (var i=0;i<tabs.length;i++){ if (tabs[i].textContent.toLowerCase().indexOf(go)===-1 && !(go==='policies'&&/polic/.test(tabs[i].textContent.toLowerCase()))) continue; tabs[i].click(); tabs[i].scrollIntoView({behavior:'smooth'}); return; }
+      location.hash = go;
+    });
+  });
+  var copyBtn = document.getElementById('trk-copy');
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    var done=function(){copyBtn.textContent='Copied';};
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(apa).then(done, done);
+    else { var ta=document.createElement('textarea'); ta.value=apa; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done(); }
+  });
+  var csvBtn = document.getElementById('trk-csv');
+  if (csvBtn) csvBtn.addEventListener('click', function(){
+    var cols=['id','type','date','title','status','binding','themes','confidence','verified_on','source_title','source_url','summary'];
+    var q=function(v){return '"'+String(v==null?'':v).replace(/"/g,'""')+'"';};
+    var csv=[cols.join(',')].concat(rows.map(function(r){return cols.map(function(c){return q(r[c]);}).join(',');})).join('\n');
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+    a.download=title.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-v'+version+'.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+  });
+
+  /* ---- correction line in the footer, seamless with existing text ---- */
+  if (footer && !footer.querySelector('a[href^="mailto:hello@aibenar.dev"]')) {
+    var wrap = footer.querySelector('.wrap') || footer;
+    var p = document.createElement('p');
+    p.innerHTML = 'Corrections: <a href="mailto:hello@aibenar.dev?subject='+encodeURIComponent(title+' correction: record ID')+'">hello@aibenar.dev</a> — please include the record ID and a link to the source.';
+    wrap.appendChild(p);
+  }
+
+  /* ---- hovering arrow to the bottom, paired with back-to-top ---- */
+  var down = document.createElement('button');
+  down.type='button'; down.className='trk-nav'; down.id='trk-to-bottom';
+  down.setAttribute('aria-label','Go to bottom'); down.title='Go to bottom'; down.hidden=true;
+  down.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';
+  document.body.appendChild(down);
+  function syncDown(){
+    var max = document.documentElement.scrollHeight - innerHeight;
+    down.hidden = !(max > innerHeight*1.1 && scrollY < max - innerHeight*0.6);
+  }
+  addEventListener('scroll', syncDown, {passive:true});
+  addEventListener('resize', syncDown);
+  syncDown();
+  down.addEventListener('click', function(){
+    scrollTo({top: document.documentElement.scrollHeight, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  });
+})();
+</script>
 </body>
 </html>
