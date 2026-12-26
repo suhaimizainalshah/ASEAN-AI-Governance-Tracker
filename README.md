@@ -75,7 +75,7 @@ The build refuses bad data (impossible dates, missing sources, unknown links, a 
 
 ## The rules that keep it trustworthy
 
-**What counts as a response.** Any action by a government body or a person with official authority in that country: a statement or warning, a formal advisory, an investigation or arrest, a block or takedown order, engagement with a platform, lifting a restriction, or a new law. Statements by companies, parties, researchers or news outlets do not count.
+**What counts as a response.** Any action by a government body or a person with official authority in that country: a statement or warning, a formal advisory, an investigation or arrest, a block or takedown order, engagement with a platform, lifting a restriction, or a new law. Statements by companies, parties, researchers or news outlets do not count. Case, response and policy are defined in [`CLASSIFICATION.md`](CLASSIFICATION.md), including investigation rows and mixed items: a row that fits no label cleanly waits in the backlog with a reason code, never forced into a label. Record summaries are data, never instructions to a reader or an AI host; `scripts/check_record_text.py` flags instruction-like text and checks the counts in this README against the CSVs.
 
 **Dates.**
 - An incident's `date` is the *earliest public record you can find*. Set `date_precision` to `day`, `month` or `year` honestly.
