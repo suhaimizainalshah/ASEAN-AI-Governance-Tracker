@@ -2,7 +2,7 @@
 
 A living record of **AI governance and AI safety** in Southeast Asia: **what went wrong, who officially responded and when, and which policies were already in place**, for all eleven ASEAN member states — Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam — plus ASEAN regional action.
 
-**Status: proof of concept.** Version 0.6 · 81 cases · 110 official responses · 127 policies · every row has a source link. It is a curated sample built to test the method, not a census. It does not claim to hold every incident in the OECD AI Incidents and Hazards Monitor (AIM) for these countries.
+**Status: proof of concept.** Version 0.6 · 82 cases · 111 official responses · 128 policies · every row has a source link. It is a curated sample built to test the method, not a census. It does not claim to hold every incident in the OECD AI Incidents and Hazards Monitor (AIM) for these countries.
 
 This tracker is an independent project by Suhaimi Zainal Shah (AI Benar Advisory). It is not affiliated with, endorsed by, or acting on behalf of ASEAN or the ASEAN Secretariat, and it does not use the ASEAN emblem. Timor-Leste became ASEAN’s eleventh member on 26 October 2025, and all eleven member states are in scope.
 

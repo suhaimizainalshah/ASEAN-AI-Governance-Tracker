@@ -1456,5 +1456,23 @@
   "verified_on": "2026-12-24",
   "notes": "Dated to the police report, the earliest date confirmed; the first upload date was not found. The account handle is left out on purpose.",
   "aim_url": ""
+ },
+ {
+  "id": "SG-I-18",
+  "country": "SG",
+  "date": "2026-12",
+  "date_precision": "month",
+  "onset_certainty": "approximate",
+  "title": "Data breaches against Singapore organisations using agentic offensive frameworks such as ARTEX",
+  "themes": "general-ai;data-protection",
+  "event_id": "",
+  "summary": "The Singapore Police Force and the Cyber Security Agency of Singapore said a recent spate of data breaches against organisations in Singapore involved AI-enabled tools, in particular agentic offensive frameworks such as ARTEX, believed to have been deployed by threat actors based overseas. The frameworks were used to find and exploit exposed credentials, misconfigured systems and inadequately secured internet-facing applications. Victim organisations and a start date were not named.",
+  "source_title": "SPF and CSA joint advisory on investigations into the cyberattacks in Singapore, 27 Dec 2026",
+  "source_url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+  "more_sources": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "notes": "Dated to December 2026, the month of the official advisory, because the advisory does not state when the breaches began. Whether this spate overlaps the James Cook University breach (SG-I-15) is not stated and is not assumed.",
+  "aim_url": ""
  }
 ]
