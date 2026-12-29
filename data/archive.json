@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-26",
- "sources": 513,
- "archived": 434,
+ "updated": "2026-12-29",
+ "sources": 518,
+ "archived": 436,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -834,6 +834,12 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf": {
+   "snapshot": "https://web.archive.org/web/20261228170512/https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
+   "timestamp": "20261228170512",
+   "checked": "2026-12-29",
+   "how": "already in the archive"
+  },
   "https://luatvietnam.vn/linh-vuc-khac/thong-tu-53-2026-tt-nhnn-quy-dinh-an-toan-va-quan-ly-rui-ro-ai-trong-ngan-hang-449984-d1.html": {
    "checked": "2026-12-26",
    "attempts": 2,
@@ -1310,6 +1316,11 @@
    "checked": "2026-11-29",
    "how": "already in the archive"
   },
+  "https://pro.spf.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
   "https://production.marketing-interactive.com/halimah-yacob-files-police-report-over-deepfake-criticising-government": {
    "checked": "2026-12-17",
    "attempts": 3,
@@ -1458,6 +1469,11 @@
    "checked": "2026-12-26",
    "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://thesun.my/news/malaysia-news/crime/cybercrime-act-2026-to-take-effect-on-jan-1-replacing-1997-law/": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://thethaiger.com/news/woman-chiang-mai-ai-generated-pilot": {
    "snapshot": "https://web.archive.org/web/20261025231726/https://thethaiger.com/news/woman-chiang-mai-ai-generated-pilot",
@@ -1888,6 +1904,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/": {
+   "snapshot": "https://web.archive.org/web/20261228061159/https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+   "timestamp": "20261228061159",
+   "checked": "2026-12-29",
+   "how": "already in the archive"
+  },
   "https://www.cushmanwakefield.com/en/vietnam/news/2026/08/asia-pacific-data-centre-development-pipeline": {
    "snapshot": "https://web.archive.org/web/20261209042935/https://www.cushmanwakefield.com/en/vietnam/news/2026/08/asia-pacific-data-centre-development-pipeline",
    "timestamp": "20261209042935",
@@ -2303,6 +2325,11 @@
    "timestamp": "20261221150101",
    "checked": "2026-12-26",
    "how": "already in the archive"
+  },
+  "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804": {
    "snapshot": "https://web.archive.org/web/20261216042722/https://www.malaymail.com/news/singapore/2024/10/16/as-clock-ticks-down-to-general-election-singapore-passes-law-banning-deepfakes-of-candidates/153804",
