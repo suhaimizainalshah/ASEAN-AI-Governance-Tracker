@@ -2088,5 +2088,24 @@
   "confidence": "high",
   "verified_on": "2026-12-24",
   "notes": "State broadcaster report of a parliamentary statement; the Hansard could not be opened on 24 Dec 2026. The January 2025 start date supports the window in MY-R-17 over the January to November 2026 window reported for MY-R-23."
+ },
+ {
+  "id": "SG-R-21",
+  "incident_id": "SG-I-18",
+  "date": "2026-12-27",
+  "date_precision": "day",
+  "actor": "Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA)",
+  "actor_role": "Police and cybersecurity agency",
+  "type": "advisory",
+  "binding": "no",
+  "legal_basis": "existing_law",
+  "instrument_id": "",
+  "summary": "SPF and CSA issued a joint advisory after investigations found that cybercriminals behind the recent breaches used agentic offensive frameworks, particularly ARTEX. SPF said it had established the identity of individuals who may be linked to select attacks and had sought help from foreign law-enforcement counterparts, and the advisory set out hardening, detection and public-vigilance measures.",
+  "source_title": "SPF and CSA joint advisory on agentic offensive frameworks such as ARTEX, 27 Dec 2026",
+  "source_url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+  "more_sources": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "notes": "The advisory does not name the Group-IB Immediate Era campaign, so that backlog item stays open for a named official response."
  }
 ]

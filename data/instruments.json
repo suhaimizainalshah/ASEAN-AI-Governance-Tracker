@@ -1294,10 +1294,10 @@
   "source_url": "https://www.lexology.com/library/detail.aspx?g=36ee3f9b-5279-437a-8404-e6ca15e1ffcd",
   "more_sources": "https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/;https://bernama.com/en/region/news.php?id=2651495;https://bernama.com/en/general/news.php?id=2651534;https://www.mcmc.gov.my/en/onsa/under-16",
   "confidence": "high",
-  "verified_on": "2026-12-24",
+  "verified_on": "2026-12-29",
   "next_milestone": "Phased age verification starts 1 January 2027 and is due to be complete by 31 March 2027; platform online-safety plans due 28 December 2026",
   "next_check": "2027-01-05",
-  "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026. Update 24 Dec 2026: a joint statement by the Communications Ministry, MCMC, Google, Meta and TikTok says multi-layered age verification will be phased in from 1 Jan 2027 and completed by 31 Mar 2027, with a minimum age of 16 on YouTube, Facebook, Instagram and TikTok (Bernama). The statement was not located on the MCMC website."
+  "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026. Update 24 Dec 2026: a joint statement by the Communications Ministry, MCMC, Google, Meta and TikTok says multi-layered age verification will be phased in from 1 Jan 2027 and completed by 31 Mar 2027, with a minimum age of 16 on YouTube, Facebook, Instagram and TikTok (Bernama). The statement was not located on the MCMC website. Update 29 Dec 2026: no MCMC announcement was found confirming that platform online-safety plans were filed by the 28 Dec 2026 deadline, and none on the 1 January 2027 age-verification start beyond the 24 Dec joint statement."
  },
  {
   "id": "VN-P-04",
@@ -1519,10 +1519,10 @@
   "source_url": "https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729",
   "more_sources": "https://opendevelopmentcambodia.net/announcements/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy-2/",
   "confidence": "high",
-  "verified_on": "2026-12-15",
-  "next_milestone": "Council of Ministers plenary approval",
-  "next_check": "2027-03-01",
-  "notes": "Public consultation ran to 20 June 2025; national workshop held 1 July 2025. Formal approval not verified by October 2026 (Digital Watch Observatory) and PM Hun Manet on 17 July 2026 still described adoption as forthcoming, so status stays draft. Update 15 Dec 2026: Khmer Times (10 Dec) reports the strategy, now titled 2026-2030, was prepared by MPTC and endorsed in October 2026 by the Digital Government Committee, with six pillars and 46 measures; a 4 Dec report says a final meeting chaired by Deputy Prime Minister Vongsey Visoth left the document ready for approval by the full Council of Ministers. No Council plenary approval and no MPTC primary text were located as of 15 Dec 2026, so the status remains draft."
+  "verified_on": "2026-12-29",
+  "next_milestone": "Council of Ministers plenary approval: reported 25 Dec 2026, primary release still to locate",
+  "next_check": "2027-01-05",
+  "notes": "Public consultation ran to 20 June 2025; national workshop held 1 July 2025. Formal approval not verified by October 2026 (Digital Watch Observatory) and PM Hun Manet on 17 July 2026 still described adoption as forthcoming, so status stays draft. Update 15 Dec 2026: Khmer Times (10 Dec) reports the strategy, now titled 2026-2030, was prepared by MPTC and endorsed in October 2026 by the Digital Government Committee, with six pillars and 46 measures; a 4 Dec report says a final meeting chaired by Deputy Prime Minister Vongsey Visoth left the document ready for approval by the full Council of Ministers. No Council plenary approval and no MPTC primary text were located as of 15 Dec 2026, so the status remains draft. Update 29 Dec 2026: several reports say the Council of Ministers approved the National Strategy on Artificial Intelligence 2026-2030 at a plenary meeting chaired by Prime Minister Hun Manet on 25 Dec 2026, with five goals and six strategies. No primary release from the Council of Ministers press unit, AKP or MPTC was located, so the status stays draft until one is found; see the backlog."
  },
  {
   "id": "KH-P-02",
@@ -3173,5 +3173,30 @@
   "next_milestone": "Further series instalments or AITI agentic-AI rules",
   "next_check": "2027-03-31",
   "notes": "Promoted from the backlog after the primary AITI guidebooks page was located on 15 Dec 2026; publication dated 29-30 Sep 2026 in reporting, so month precision is used."
+ },
+ {
+  "id": "MY-P-12",
+  "jurisdiction": "MY",
+  "date": "2026-12-11",
+  "date_precision": "day",
+  "effective_date": "2027-01-01",
+  "title": "Cybercrimes Act 2026 (Act 889)",
+  "short_title": "Cybercrimes Act 2026",
+  "instrument_type": "law",
+  "layer": "Binding AI law",
+  "binding": "yes",
+  "status": "adopted",
+  "themes": "deepfake-fraud;online-safety",
+  "names_risk": "no",
+  "issuer": "Parliament of Malaysia",
+  "summary": "Act 889 replaces the Computer Crimes Act 1997 and covers offences committed by means of a computer system, including identity theft, online fraud and the distribution of manipulated digital content such as deepfakes and intimate images. It received royal assent on 1 December 2026 and was gazetted on 11 December 2026. The Prime Minister, as the minister responsible for cybercrime, appointed 1 January 2027 as the commencement date by an order gazetted on 28 December 2026.",
+  "source_title": "Attorney General's Chambers: Cybercrimes Act 2026 (Act 889), gazetted 11 Dec 2026",
+  "source_url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
+  "more_sources": "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793;https://thesun.my/news/malaysia-news/crime/cybercrime-act-2026-to-take-effect-on-jan-1-replacing-1997-law/",
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "next_milestone": "Entry into force 1 January 2027",
+  "next_check": "2027-01-05",
+  "notes": "Commencement order P.U.(B) 584/2026, gazetted 28 Dec 2026 under subsection 1(2), reported from the Prime Minister's Office statement of 28 Dec 2026. The Attorney General's Chambers principal-acts list still showed Act 889 as not yet in force when checked on 29 Dec 2026, before the 1 January commencement."
  }
 ]

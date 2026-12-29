@@ -1,10 +1,10 @@
 {
  "meta": {
   "version": "0.6",
-  "verified": "2026-12-24",
-  "checked": "2026-12-24",
+  "verified": "2026-12-29",
+  "checked": "2026-12-29",
   "update_every_days": 7,
-  "built": "2026-12-26",
+  "built": "2026-12-29",
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
   "corrections_url": "mailto:hello@aibenar.dev?subject=ASEAN%20tracker%20correction%3A%20record%20ID"
  },
@@ -1465,6 +1465,24 @@
    "confidence": "high",
    "verified_on": "2026-12-24",
    "notes": "Dated to the police report, the earliest date confirmed; the first upload date was not found. The account handle is left out on purpose.",
+   "aim_url": ""
+  },
+  {
+   "id": "SG-I-18",
+   "country": "SG",
+   "date": "2026-12",
+   "date_precision": "month",
+   "onset_certainty": "approximate",
+   "title": "Data breaches against Singapore organisations using agentic offensive frameworks such as ARTEX",
+   "themes": "general-ai;data-protection",
+   "event_id": "",
+   "summary": "The Singapore Police Force and the Cyber Security Agency of Singapore said a recent spate of data breaches against organisations in Singapore involved AI-enabled tools, in particular agentic offensive frameworks such as ARTEX, believed to have been deployed by threat actors based overseas. The frameworks were used to find and exploit exposed credentials, misconfigured systems and inadequately secured internet-facing applications. Victim organisations and a start date were not named.",
+   "source_title": "SPF and CSA joint advisory on investigations into the cyberattacks in Singapore, 27 Dec 2026",
+   "source_url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+   "more_sources": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+   "confidence": "high",
+   "verified_on": "2026-12-29",
+   "notes": "Dated to December 2026, the month of the official advisory, because the advisory does not state when the breaches began. Whether this spate overlaps the James Cook University breach (SG-I-15) is not stated and is not assumed.",
    "aim_url": ""
   }
  ],
@@ -3558,6 +3576,25 @@
    "confidence": "high",
    "verified_on": "2026-12-24",
    "notes": "State broadcaster report of a parliamentary statement; the Hansard could not be opened on 24 Dec 2026. The January 2025 start date supports the window in MY-R-17 over the January to November 2026 window reported for MY-R-23."
+  },
+  {
+   "id": "SG-R-21",
+   "incident_id": "SG-I-18",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "actor": "Singapore Police Force (SPF) and Cyber Security Agency of Singapore (CSA)",
+   "actor_role": "Police and cybersecurity agency",
+   "type": "advisory",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "SPF and CSA issued a joint advisory after investigations found that cybercriminals behind the recent breaches used agentic offensive frameworks, particularly ARTEX. SPF said it had established the identity of individuals who may be linked to select attacks and had sought help from foreign law-enforcement counterparts, and the advisory set out hardening, detection and public-vigilance measures.",
+   "source_title": "SPF and CSA joint advisory on agentic offensive frameworks such as ARTEX, 27 Dec 2026",
+   "source_url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex",
+   "more_sources": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/",
+   "confidence": "high",
+   "verified_on": "2026-12-29",
+   "notes": "The advisory does not name the Group-IB Immediate Era campaign, so that backlog item stays open for a named official response."
   }
  ],
  "instruments": [
@@ -4856,10 +4893,10 @@
    "source_url": "https://www.lexology.com/library/detail.aspx?g=36ee3f9b-5279-437a-8404-e6ca15e1ffcd",
    "more_sources": "https://www.scoop.my/news/289777/mcmc-rolls-out-codes-to-protect-children-online/;https://bernama.com/en/region/news.php?id=2651495;https://bernama.com/en/general/news.php?id=2651534;https://www.mcmc.gov.my/en/onsa/under-16",
    "confidence": "high",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-29",
    "next_milestone": "Phased age verification starts 1 January 2027 and is due to be complete by 31 March 2027; platform online-safety plans due 28 December 2026",
    "next_check": "2027-01-05",
-   "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026. Update 24 Dec 2026: a joint statement by the Communications Ministry, MCMC, Google, Meta and TikTok says multi-layered age verification will be phased in from 1 Jan 2027 and completed by 31 Mar 2027, with a minimum age of 16 on YouTube, Facebook, Instagram and TikTok (Bernama). The statement was not located on the MCMC website."
+   "notes": "Update 15 Dec 2026: at the first Malaysia-Singapore-Indonesia trilateral roundtable in Singapore on 14 Dec 2026, Google, Meta and TikTok signalled willingness to comply with the age-verification requirement targeted to begin 1 Jan 2027, and MCMC will continue technical engagement (Bernama, 14 Dec 2026). The 28 Dec 2026 platform plan deadline and MCMC's Section 30 directives to Meta, TikTok and Google were announced on 11 Nov 2026. Update 24 Dec 2026: a joint statement by the Communications Ministry, MCMC, Google, Meta and TikTok says multi-layered age verification will be phased in from 1 Jan 2027 and completed by 31 Mar 2027, with a minimum age of 16 on YouTube, Facebook, Instagram and TikTok (Bernama). The statement was not located on the MCMC website. Update 29 Dec 2026: no MCMC announcement was found confirming that platform online-safety plans were filed by the 28 Dec 2026 deadline, and none on the 1 January 2027 age-verification start beyond the 24 Dec joint statement."
   },
   {
    "id": "VN-P-04",
@@ -5081,10 +5118,10 @@
    "source_url": "https://www.lexology.com/library/detail.aspx?g=5efbb800-2588-49ce-a2f6-cdb72a50c729",
    "more_sources": "https://opendevelopmentcambodia.net/announcements/announcement-on-progress-of-preparing-and-opening-public-consultation-on-draft-national-artificial-intelligence-strategy-2/",
    "confidence": "high",
-   "verified_on": "2026-12-15",
-   "next_milestone": "Council of Ministers plenary approval",
-   "next_check": "2027-03-01",
-   "notes": "Public consultation ran to 20 June 2025; national workshop held 1 July 2025. Formal approval not verified by October 2026 (Digital Watch Observatory) and PM Hun Manet on 17 July 2026 still described adoption as forthcoming, so status stays draft. Update 15 Dec 2026: Khmer Times (10 Dec) reports the strategy, now titled 2026-2030, was prepared by MPTC and endorsed in October 2026 by the Digital Government Committee, with six pillars and 46 measures; a 4 Dec report says a final meeting chaired by Deputy Prime Minister Vongsey Visoth left the document ready for approval by the full Council of Ministers. No Council plenary approval and no MPTC primary text were located as of 15 Dec 2026, so the status remains draft."
+   "verified_on": "2026-12-29",
+   "next_milestone": "Council of Ministers plenary approval: reported 25 Dec 2026, primary release still to locate",
+   "next_check": "2027-01-05",
+   "notes": "Public consultation ran to 20 June 2025; national workshop held 1 July 2025. Formal approval not verified by October 2026 (Digital Watch Observatory) and PM Hun Manet on 17 July 2026 still described adoption as forthcoming, so status stays draft. Update 15 Dec 2026: Khmer Times (10 Dec) reports the strategy, now titled 2026-2030, was prepared by MPTC and endorsed in October 2026 by the Digital Government Committee, with six pillars and 46 measures; a 4 Dec report says a final meeting chaired by Deputy Prime Minister Vongsey Visoth left the document ready for approval by the full Council of Ministers. No Council plenary approval and no MPTC primary text were located as of 15 Dec 2026, so the status remains draft. Update 29 Dec 2026: several reports say the Council of Ministers approved the National Strategy on Artificial Intelligence 2026-2030 at a plenary meeting chaired by Prime Minister Hun Manet on 25 Dec 2026, with five goals and six strategies. No primary release from the Council of Ministers press unit, AKP or MPTC was located, so the status stays draft until one is found; see the backlog."
   },
   {
    "id": "KH-P-02",
@@ -6735,6 +6772,31 @@
    "next_milestone": "Further series instalments or AITI agentic-AI rules",
    "next_check": "2027-03-31",
    "notes": "Promoted from the backlog after the primary AITI guidebooks page was located on 15 Dec 2026; publication dated 29-30 Sep 2026 in reporting, so month precision is used."
+  },
+  {
+   "id": "MY-P-12",
+   "jurisdiction": "MY",
+   "date": "2026-12-11",
+   "date_precision": "day",
+   "effective_date": "2027-01-01",
+   "title": "Cybercrimes Act 2026 (Act 889)",
+   "short_title": "Cybercrimes Act 2026",
+   "instrument_type": "law",
+   "layer": "Binding AI law",
+   "binding": "yes",
+   "status": "adopted",
+   "themes": "deepfake-fraud;online-safety",
+   "names_risk": "no",
+   "issuer": "Parliament of Malaysia",
+   "summary": "Act 889 replaces the Computer Crimes Act 1997 and covers offences committed by means of a computer system, including identity theft, online fraud and the distribution of manipulated digital content such as deepfakes and intimate images. It received royal assent on 1 December 2026 and was gazetted on 11 December 2026. The Prime Minister, as the minister responsible for cybercrime, appointed 1 January 2027 as the commencement date by an order gazetted on 28 December 2026.",
+   "source_title": "Attorney General's Chambers: Cybercrimes Act 2026 (Act 889), gazetted 11 Dec 2026",
+   "source_url": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3865388_BI/Act%20889%20BI.pdf",
+   "more_sources": "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793;https://thesun.my/news/malaysia-news/crime/cybercrime-act-2026-to-take-effect-on-jan-1-replacing-1997-law/",
+   "confidence": "high",
+   "verified_on": "2026-12-29",
+   "next_milestone": "Entry into force 1 January 2027",
+   "next_check": "2027-01-05",
+   "notes": "Commencement order P.U.(B) 584/2026, gazetted 28 Dec 2026 under subsection 1(2), reported from the Prime Minister's Office statement of 28 Dec 2026. The Attorney General's Chambers principal-acts list still showed Act 889 as not yet in force when checked on 29 Dec 2026, before the 1 January commencement."
   }
  ],
  "events": [
@@ -6758,6 +6820,16 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "change": "Weekly update 2026-12-29 (5th Tuesday; ASEAN weekly run, covering 25 to 29 December 2026): 1 new incident (SG-I-18 data breaches using agentic offensive frameworks such as ARTEX), 1 new response (SG-R-21 SPF and CSA joint advisory, 27 Dec) and 1 new instrument (MY-P-12 Cybercrimes Act 2026, Act 889, gazetted 11 Dec 2026 and commencing 1 Jan 2027). Watch list: MY-P-10 re-checked, no MCMC announcement on the 28 Dec platform plan deadline or the 1 Jan age-verification start beyond the 24 Dec joint statement; KH-P-01 stays draft, because Cambodia's reported Council of Ministers approval of its National AI Strategy on 25 Dec could not be verified against a primary release and is queued in the backlog at high priority; ID-P-05 still unsigned on 27 Dec reporting, next check unchanged. Backlog 120 to 123: 3 added (Cambodia strategy approval, Philippines NBI Angeles City raid, Indonesia Komdigi year-end statements) and 6 high-priority items re-checked with no change (ASEAN-level and Thai Grok responses, Group-IB Immediate Era, Brunei school allegations with no school named, Timor-Leste Gusmao deepfake, Thailand Nth Room). Totals now 82 incidents, 111 responses, 128 instruments.",
+   "rows": "SG-I-18;SG-R-21;MY-P-12;KH-P-01;MY-P-10"
+  },
+  {
+   "date": "2026-12-29",
+   "change": "Sweeps this run: all 11 member states plus ASEAN regional action, through OECD AI Incidents and Hazards Monitor and AI Incident Database cross-checks by search, ministry and regulator press pages (IMDA/CSA/MDDI/MAS/SPF, MCMC, Komdigi, DICT/NTC/CICC/NPC and NBI reporting, ETDA/MDES/PDPC, MIC/MOST/SBV, MPTC and Council of Ministers reporting, MTC/KPL, GNLM/MOST, AITI/BDCB/RBPF, timor-leste.gov.tl) and ASEAN Secretariat releases for 25 to 29 Dec 2026. Nothing in-window was found for Brunei, Laos, Myanmar, Thailand, Timor-Leste, Vietnam or ASEAN regional action, which is a finding for a holiday week, not proof that nothing happened. Checked but not added: Cambodia strategy approval and the Philippines NBI raid (no primary source located, both in the backlog); Indonesia Komdigi statements (secondary only); Brunei CSB Level 4 statement of 24 Dec, Philippines PNP deepfake information drive of 23 Dec and Malaysia's 24 Dec age-verification statement (all pre-window); Vietnam's 27 Dec explainer on AI Law labelling duties (no new instrument); December-dated Grok republications of January 2026 actions. Compute tab: no new named project, capacity figure or measure with an operator or government source was announced in the window, and Greater Kuala Lumpur still has no current single-firm published market figure, so it stays in the backlog. Direct database interfaces for the OECD monitor and the AI Incident Database were not queried; coverage there is search-index only.",
+   "rows": "changelog"
+  },
   {
    "date": "2026-12-24",
    "change": "Weekly update 2026-12-24, covering 19 to 24 December 2026: 2 new incidents (SG-I-17 suspected AI image of a cyclist protest; MY-I-13 AI video of the Johor Regent), 3 new responses (SG-R-20, MY-R-25, MY-R-26) and 3 instruments updated (VN-P-12 now in force and sourced to the Official Gazette; MY-P-10 age-verification timetable; ID-P-05 still draft). MY-R-26 overlaps MY-R-17 and MY-R-23, so the figures must not be summed. Backlog 115 -> 120. Totals now 81 incidents, 110 responses, 127 instruments. Compute tab: 3 measures added (CM-15 US Entity List additions of 18 December; CM-16 Singapore inspector for Megaspeed; CM-17 Malaysian advice to data-centre operators). Two dead law-firm links replaced: MY-P-03 and MY-P-05 now cite the regulator and the ministry, and MY-P-01 has a new second source.",
@@ -6939,7 +7011,7 @@
   {
    "item": "Any ASEAN-level statement or action on Grok",
    "country": "ASEAN",
-   "why": "No ASEAN-level statement or action found as of 20 Nov 2026; all documented actions were national (ID/MY/PH). Keep as a watch item. Re-checked 1 Dec 2026: still no ASEAN-level statement or action found; all documented actions remain national (ID/MY/PH). Re-checked 15 Dec 2026: still no ASEAN-level statement or action found; December-dated Grok articles are republications of the January 2026 national actions.",
+   "why": "No ASEAN-level statement or action found as of 20 Nov 2026; all documented actions were national (ID/MY/PH). Keep as a watch item. Re-checked 1 Dec 2026: still no ASEAN-level statement or action found; all documented actions remain national (ID/MY/PH). Re-checked 15 Dec 2026: still no ASEAN-level statement or action found; December-dated Grok articles are republications of the January 2026 national actions. Re-checked 29 Dec 2026: still no ASEAN-level statement or action found; December-dated Grok items remain republications of the January 2026 national actions.",
    "priority": "high"
   },
   {
@@ -6957,7 +7029,7 @@
   {
    "item": "Thailand: did the government respond to Grok, and what existing law covers deepfakes and data protection (PDPA 2019, Computer Crime Act)?",
    "country": "TH",
-   "why": "No Thai Grok response found as of 20 Nov 2026; Grok opens in Thailand. Applicable law now covered: PDPA 2019 (TH-P-07) and Computer Crime Act (TH-P-08). Re-checked 23 Nov 2026: still no Thai Grok response found. Re-checked 1 Dec 2026: still no Thai Grok response found.",
+   "why": "No Thai Grok response found as of 20 Nov 2026; Grok opens in Thailand. Applicable law now covered: PDPA 2019 (TH-P-07) and Computer Crime Act (TH-P-08). Re-checked 23 Nov 2026: still no Thai Grok response found. Re-checked 1 Dec 2026: still no Thai Grok response found. Re-checked 29 Dec 2026: still no Thai Grok response found.",
    "priority": "high"
   },
   {
@@ -7215,7 +7287,7 @@
   {
    "item": "Alleged school sexual deepfakes — male student creating explicit AI images of female classmates",
    "country": "BN",
-   "why": "TNBD (23 Oct 2026) reports a Threads post alleging a male student at a prominent Brunei school created explicit AI images of classmates and the school told female students to 'calm down'; no school name, date, police report or official response verified, and TNBD says the matter 'quietly dropped off society's radar' with no public information on legal action. Re-checked 15 Dec 2026: no RBPF, AITI or Ministry of Education statement addressing the allegations was found; nearby items are general scam warnings. No school is named in this item.",
+   "why": "TNBD (23 Oct 2026) reports a Threads post alleging a male student at a prominent Brunei school created explicit AI images of classmates and the school told female students to 'calm down'; no school name, date, police report or official response verified, and TNBD says the matter 'quietly dropped off society's radar' with no public information on legal action. Re-checked 15 Dec 2026: no RBPF, AITI or Ministry of Education statement addressing the allegations was found; nearby items are general scam warnings. No school is named in this item. Re-checked 29 Dec 2026: still no official statement found. No school is named in this item.",
    "priority": "high"
   },
   {
@@ -7293,7 +7365,7 @@
   {
    "item": "Deepfake video impersonating PM Xanana Gusmão to promote an investment scheme (account \"Harry Murphy\"), flagged 22 Jan 2026",
    "country": "TL",
-   "why": "Single Facebook post by private individual Zevonia Vieira; AI attribution is the poster's own SORA-frame analysis (66.67% manipulation probability) with no independent verification; no official response (PM / Press Council / ANC / police) found; post calls on the Press Council and fact-checking team to verify and block. Earliest public record is the post date, 22 Jan 2026. Re-checked 1 Dec 2026: targeted search found no direct hit; the PM's 27 Oct 2026 Dili speech on combating online scams is context, not a response to a Gusmão deepfake. Re-checked 8 Dec 2026: still no official response (PM, Press Council, ANC or police) found. Re-checked 15 Dec 2026: still no official response. SEKOMS and the Press Council held a national AI and journalism workshop on 9 Dec 2026, but it is general capacity work, not a response to the impersonation video.",
+   "why": "Single Facebook post by private individual Zevonia Vieira; AI attribution is the poster's own SORA-frame analysis (66.67% manipulation probability) with no independent verification; no official response (PM / Press Council / ANC / police) found; post calls on the Press Council and fact-checking team to verify and block. Earliest public record is the post date, 22 Jan 2026. Re-checked 1 Dec 2026: targeted search found no direct hit; the PM's 27 Oct 2026 Dili speech on combating online scams is context, not a response to a Gusmão deepfake. Re-checked 8 Dec 2026: still no official response (PM, Press Council, ANC or police) found. Re-checked 15 Dec 2026: still no official response. SEKOMS and the Press Council held a national AI and journalism workshop on 9 Dec 2026, but it is general capacity work, not a response to the impersonation video. Re-checked 29 Dec 2026: still no official response found.",
    "priority": "high"
   },
   {
@@ -7383,7 +7455,7 @@
   {
    "item": "Thailand 'Nth Room' Facebook group sharing AI-generated nude images of women (OECD AIM 2026-10-31-7f1b)",
    "country": "TH",
-   "why": "Whistleblower on X (28 Oct 2026) alleged a private Facebook group with up to 230,000 members shared photographs, videos and AI-generated nude images of female celebrities, students and ordinary women without consent, operating since April 2025; reported by Malay Mail (3 Nov 2026) and Sports Chosun (1 Nov 2026). The claims — including the membership figure (another source says 130,000) and the identities of alleged members — remain unverified, and no Thai police, MDES or ETDA response was found as of 1 Dec 2026. Re-check for an official investigation or takedown before adding. Re-checked 8 Dec 2026: still no Thai police, MDES or ETDA response found; allegations remain unverified. Re-checked 15 Dec 2026: still no Thai police, MDES or ETDA response found; the 2 Dec CCIB-Facebook meeting concerned gambling, scams and illegal posts generally, not this group. Membership figures and alleged members remain unverified.",
+   "why": "Whistleblower on X (28 Oct 2026) alleged a private Facebook group with up to 230,000 members shared photographs, videos and AI-generated nude images of female celebrities, students and ordinary women without consent, operating since April 2025; reported by Malay Mail (3 Nov 2026) and Sports Chosun (1 Nov 2026). The claims — including the membership figure (another source says 130,000) and the identities of alleged members — remain unverified, and no Thai police, MDES or ETDA response was found as of 1 Dec 2026. Re-check for an official investigation or takedown before adding. Re-checked 8 Dec 2026: still no Thai police, MDES or ETDA response found; allegations remain unverified. Re-checked 15 Dec 2026: still no Thai police, MDES or ETDA response found; the 2 Dec CCIB-Facebook meeting concerned gambling, scams and illegal posts generally, not this group. Membership figures and alleged members remain unverified. Re-checked 29 Dec 2026: still no Thai police, MDES or ETDA response found.",
    "priority": "high"
   },
   {
@@ -7449,7 +7521,7 @@
   {
    "item": "Group-IB report: deepfake videos of PM Lawrence Wong and Minister K Shanmugam promote the \"Immediate Era\" investment platform via Google Ads (2 Dec 2026)",
    "country": "SG",
-   "why": "Group-IB reported 3,808 Singaporeans clicked the ads in the prior month, with 685 redirected to scam sites; 28 verified advertiser accounts and 119 domains mimicking news sites. No Singapore official response (SPF, MAS or CSA) found as of 8 Dec 2026. Hold until an official response appears. Re-checked 15 Dec 2026: still no SPF, MAS, CSA or MDDI statement naming the campaign. SPF's 3 Dec 2026 islandwide operation release covers impersonation and investment scams generally and does not name Immediate Era, so it is not recorded as a response.",
+   "why": "Group-IB reported 3,808 Singaporeans clicked the ads in the prior month, with 685 redirected to scam sites; 28 verified advertiser accounts and 119 domains mimicking news sites. No Singapore official response (SPF, MAS or CSA) found as of 8 Dec 2026. Hold until an official response appears. Re-checked 15 Dec 2026: still no SPF, MAS, CSA or MDDI statement naming the campaign. SPF's 3 Dec 2026 islandwide operation release covers impersonation and investment scams generally and does not name Immediate Era, so it is not recorded as a response. Re-checked 29 Dec 2026: the SPF and CSA joint advisory of 27 Dec 2026 on agentic offensive frameworks (SG-R-21) responds to the same phenomenon but does not name Group-IB or Immediate Era, so this stays open for a named response.",
    "priority": "high"
   },
   {
@@ -7649,6 +7721,24 @@
    "country": "MM",
    "why": "Search listing only; the article was not opened and no official response is known: https://factcheck.afp.com/doc.afp.com.D94Y8G3",
    "priority": "low"
+  },
+  {
+   "item": "Cambodia National Strategy on Artificial Intelligence 2026-2030 approved by the Council of Ministers, 25 Dec 2026",
+   "country": "KH",
+   "why": "Widely and consistently reported from the Council of Ministers press unit summary (five goals, six strategies, MPTC-drafted, no budget or full text published), but no primary URL from the press unit, AKP or MPTC was located on 29 Dec 2026. KH-P-01 stays draft until a primary release is found, then it moves to adopted.",
+   "priority": "high"
+  },
+  {
+   "item": "Philippines NBI raid on an Angeles City AI-deepfake scam hub, 22 Dec 2026",
+   "country": "PH",
+   "why": "Reported 25 Dec 2026 and confirmed 29 Dec 2026 by Taiwan's representative office via CNA: six Taiwanese nationals arrested, more than 22 workers rescued, AI face and voice impersonation of United States law enforcement alleged. No NBI, PNA or Department of Justice primary statement was located on 29 Dec 2026, so no incident or response row yet.",
+   "priority": "medium"
+  },
+  {
+   "item": "Indonesia Komdigi year-end statements, 28 Dec 2026 (hoax and disinformation issues; PP TUNAS self-assessments)",
+   "country": "ID",
+   "why": "Secondary reporting only (Antara via other outlets): 1,490 hoax and disinformation issues from January to November 2026 and 266 PP TUNAS self-assessments filed. No Komdigi primary release was located on 29 Dec 2026. The PP TUNAS self-assessment deadline of 31 Dec 2026 is a near-term watch point.",
+   "priority": "medium"
   }
  ],
  "compute": {
