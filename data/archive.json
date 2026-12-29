@@ -2,7 +2,7 @@
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
  "updated": "2026-12-29",
  "sources": 518,
- "archived": 436,
+ "archived": 432,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -14,24 +14,6 @@
    "checked": "2026-12-17",
    "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  "https://www.legal500.com/intelligence/thailand/privacy/myanmar-amends-legislation-on-the-privacy-and-security-of-citizens-amid-state-of-emergency": {
-   "snapshot": "https://web.archive.org/web/20261202051921/https://www.legal500.com/intelligence/thailand/privacy/myanmar-amends-legislation-on-the-privacy-and-security-of-citizens-amid-state-of-emergency",
-   "timestamp": "20261202051921",
-   "checked": "2026-12-02",
-   "how": "saved by this tracker"
-  },
-  "https://www.multilaw.com/Multilaw/Data_Protection_Laws_Guide/DataProtection_Guide_Laos.aspx": {
-   "snapshot": "https://web.archive.org/web/20260903101810/https://www.multilaw.com/Multilaw/Data_Protection_Laws_Guide/DataProtection_Guide_Laos.aspx",
-   "timestamp": "20260903101810",
-   "checked": "2026-11-29",
-   "how": "already in the archive"
-  },
-  "https://www.usasean.org/article/brunei-releases-voluntary-ai-guidelines-enhance-responsibility-and-trust": {
-   "snapshot": "https://web.archive.org/web/20260517172701/https://www.usasean.org/article/brunei-releases-voluntary-ai-guidelines-enhance-responsibility-and-trust",
-   "timestamp": "20260517172701",
-   "checked": "2026-11-29",
-   "how": "already in the archive"
   },
   "http://www.usasean.org/article/recent-developments-myanmars-cybersecurity-and-citizens-privacy-law": {
    "snapshot": "https://web.archive.org/web/20260516022605/http://www.usasean.org/article/recent-developments-myanmars-cybersecurity-and-citizens-privacy-law",
@@ -49,12 +31,6 @@
    "snapshot": "https://web.archive.org/web/20261017043724/https://78460737.flowpaper.com/AITIGuideonAIGovernanceandEthicsforBruneiDarussalam/#page=1",
    "timestamp": "20261017043724",
    "checked": "2026-11-29",
-   "how": "already in the archive"
-  },
-  "https://www.abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018": {
-   "snapshot": "https://web.archive.org/web/20261008081932/https://www.abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018",
-   "timestamp": "20261008081932",
-   "checked": "2026-11-26",
    "how": "already in the archive"
   },
   "https://aipasecretariat-dms.org/documents/2026/Women%20Parliamentarians%20of%20AIPA%20(WAIPA)/resolution-on-wppl-in-responsible-safe-inclusive-and-human-centred-ai-governance-in-asean.pdf": {
@@ -1633,6 +1609,12 @@
    "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018": {
+   "snapshot": "https://web.archive.org/web/20261008081932/https://www.abs-cbn.com/news/2024/4/23/pco-refutes-audio-deep-fake-of-marcos-jr-018",
+   "timestamp": "20261008081932",
+   "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
   "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/": {
    "snapshot": "https://web.archive.org/web/20261122145847/https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/",
    "timestamp": "20261122145847",
@@ -2223,6 +2205,18 @@
    "checked": "2026-12-09",
    "how": "already in the archive"
   },
+  "https://www.legal500.com/intelligence/thailand/privacy/myanmar-amends-legislation-on-the-privacy-and-security-of-citizens-amid-state-of-emergency": {
+   "snapshot": "https://web.archive.org/web/20261202051921/https://www.legal500.com/intelligence/thailand/privacy/myanmar-amends-legislation-on-the-privacy-and-security-of-citizens-amid-state-of-emergency",
+   "timestamp": "20261202051921",
+   "checked": "2026-12-02",
+   "how": "saved by this tracker"
+  },
+  "https://www.legal500.com/intelligence/thailand/technology/comprehensive-policy-thailand%E2%80%99s-ai-governance-framework": {
+   "snapshot": "https://web.archive.org/web/20260609205353/https://www.legal500.com/intelligence/thailand/technology/comprehensive-policy-thailand%E2%80%99s-ai-governance-framework",
+   "timestamp": "20260609205353",
+   "checked": "2026-11-29",
+   "how": "already in the archive"
+  },
   "https://www.lexology.com/library/detail.aspx?g=36ee3f9b-5279-437a-8404-e6ca15e1ffcd": {
    "checked": "2026-12-17",
    "attempts": 3,
@@ -2520,12 +2514,6 @@
    "snapshot": "https://web.archive.org/web/20261216043419/https://www.mofa.go.jp/a_o/rp/pageite_000001_00010.html",
    "timestamp": "20261216043419",
    "checked": "2026-12-17",
-   "how": "already in the archive"
-  },
-  "https://www.legal500.com/intelligence/thailand/technology/comprehensive-policy-thailand%E2%80%99s-ai-governance-framework": {
-   "snapshot": "https://web.archive.org/web/20260609205353/https://www.legal500.com/intelligence/thailand/technology/comprehensive-policy-thailand%E2%80%99s-ai-governance-framework",
-   "timestamp": "20260609205353",
-   "checked": "2026-11-29",
    "how": "already in the archive"
   },
   "https://www.morganlewis.com/pubs/2024/07/singapore-expands-its-ai-governance-approach-to-include-generative-ai": {
@@ -2968,18 +2956,6 @@
    "timestamp": "20260814221145",
    "checked": "2026-11-29",
    "how": "already in the archive"
-  },
-  "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/": {
-   "snapshot": "https://web.archive.org/web/20261129112258/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
-   "timestamp": "20261129112258",
-   "checked": "2026-11-29",
-   "how": "saved by this tracker"
-  },
-  "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/": {
-   "snapshot": "https://web.archive.org/web/20261129112222/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
-   "timestamp": "20261129112222",
-   "checked": "2026-11-29",
-   "how": "saved by this tracker"
   },
   "https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/": {
    "snapshot": "https://web.archive.org/web/20261129112405/https://www.tilleke.com/insights/thailand-releases-new-draft-artificial-intelligence-act/",
