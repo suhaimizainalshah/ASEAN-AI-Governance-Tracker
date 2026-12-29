@@ -387,6 +387,12 @@ table.live tr.lead th,table.live tr.lead td{font-weight:700}
 .mast-title .emblem{flex:none;margin-top:.2rem}.mast-title .emblem svg{width:3.5rem;height:3.5rem;display:block}
 .masthead h1{font:700 clamp(1.6rem,3.4vw,2.25rem)/1.15 "Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,"URW Palladio L",Georgia,serif;letter-spacing:-.005em}
 @media (max-width:600px){.mast-title .emblem svg{width:2.75rem;height:2.75rem}}
+
+/* Visible jump buttons in both themes: explicit colours, never inherited dark-on-dark. */
+.to-top,.trk-nav{background:#ffffff!important;color:#10231c!important;border:2px solid #10231c!important;opacity:1!important;visibility:visible}
+.to-top svg,.trk-nav svg{stroke:currentColor}
+html[data-theme="dark"] .to-top,html[data-theme="dark"] .trk-nav,[data-theme="dark"] .to-top,[data-theme="dark"] .trk-nav{background:#f4fbf7!important;color:#10231c!important;border-color:#7cc4a8!important}
+.to-top:hover,.trk-nav:hover{background:#dff3e8!important;color:#071711!important}
 </style>
 <link rel="stylesheet" href="map.css">
 </head>
