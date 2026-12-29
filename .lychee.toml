@@ -14,6 +14,11 @@ retry_wait_time = 5
 # (curl with a browser user-agent); a 403 from these hosts is bot protection,
 # not a dead link — the rows were verified against these sources when added.
 exclude = [
+  # Weekly check issues #25 and #29, reviewed 29 Dec 2026: slow or bot-blocking hosts, hand-verified rows kept.
+  "bworldonline\\.com",
+  "lawnet\\.vn",
+  "kpl\\.gov\\.la/en/detail\\.aspx\\?id=110247",
+  "timor-leste\\.gov\\.tl",
   # Our own address. aibenar.dev is the tracker's canonical address and link-preview image. Until the
   # custom domain is connected it cannot answer (seen 26 Nov 2026 as "UnrecognisedName"), and once it
   # is, the tracker's own links are checked locally instead (see the root folder in links.yml).
