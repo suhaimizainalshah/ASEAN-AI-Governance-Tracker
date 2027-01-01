@@ -16,6 +16,7 @@ The build STOPS if a row is invalid, so mistakes never reach the page.
 Python 3.8+ standard library only.
 """
 import csv, json, os, re, sys, datetime, pathlib
+from urllib.parse import quote as urlquote, urlsplit
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = pathlib.Path(__file__).parent
@@ -115,15 +116,26 @@ def valid_date(s, prec):
         datetime.date(y, m, d); return True
     except ValueError: return False
 
+ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]*$")
+
+def safe_url(u):
+    """Return u only if it is a plain http(s) URL, else a dead link."""
+    u = (u or "").strip()
+    if not u or any(c in u for c in '"<>\\ \t\r\n') or any(ord(c) < 32 for c in u):
+        return "#"
+    parts = urlsplit(u)
+    return u if parts.scheme in ("http", "https") and parts.netloc else "#"
+
 def check_url(t, i, field, u, required):
     if not u:
         if required: err(t, i, f"{field} is required (every row needs a source)")
         return
-    if not re.match(r"^https?://\S+$", u): err(t, i, f"{field} is not a valid http(s) URL: {u!r}")
+    if safe_url(u) == "#": err(t, i, f"{field} is not a valid http(s) URL: {u!r}")
 
 def check_common(t, r, ids):
     i = r.get("id", "?")
     if not i: err(t, "?", "missing id"); return
+    if not ID_RE.match(i): err(t, i, "id must be letters, digits, hyphens or underscores")
     if i in ids: err(t, i, "duplicate id")
     ids.add(i)
     if r.get("confidence") not in CONF: err(t, i, f"confidence must be one of {sorted(CONF)}")
@@ -342,20 +354,20 @@ def static_rows():
                      f'<h3>{esc(i["title"])}</h3>'
                      f'<p>{esc(i["summary"])}</p>'
                      f'<p class="src">Case {esc(i["id"])} · {esc(i["country"])} · {esc(i["date"])} · '
-                     f'<a href="{esc(i["source_url"])}">{esc(i["source_title"])}</a></p></article>')
+                     f'<a href="{esc(safe_url(i["source_url"]))}">{esc(i["source_title"])}</a></p></article>')
     for r in responses:
         title = f"{r['actor']} — {RT_LABEL.get(r['type'], r['type'])} on {r['incident_id']}"
         parts.append(f'<article id="s-{esc(r["id"])}" data-pagefind-title="{esc(title)}">'
                      f'<h3>{esc(title)}</h3>'
                      f'<p>{esc(r["summary"])}</p>'
                      f'<p class="src">Response {esc(r["id"])} · {esc(r["date"])} · '
-                     f'<a href="{esc(r["source_url"])}">{esc(r["source_title"])}</a></p></article>')
+                     f'<a href="{esc(safe_url(r["source_url"]))}">{esc(r["source_title"])}</a></p></article>')
     for p in instruments:
         parts.append(f'<article id="s-{esc(p["id"])}" data-pagefind-title="{esc(p["title"])}">'
                      f'<h3>{esc(p["title"])}</h3>'
                      f'<p>{esc(p["summary"])}</p>'
                      f'<p class="src">Policy {esc(p["id"])} · {esc(p["jurisdiction"])} · {esc(p["date"])} · '
-                     f'<a href="{esc(p["source_url"])}">{esc(p["source_title"])}</a></p></article>')
+                     f'<a href="{esc(safe_url(p["source_url"]))}">{esc(p["source_title"])}</a></p></article>')
     parts.append('</div>')
     parts.append('<noscript><style>#static-rows{display:block}</style></noscript>')
     return "\n".join(parts)
@@ -373,19 +385,19 @@ def write_rows():
     def art(rid, title, meta, body, src_url, src_title, back, back_text):
         arts.append(f'<article id="{esc(rid)}"><h2>{esc(title)}</h2>'
                     f'<p><strong>{esc(meta)}</strong></p><p>{esc(body)}</p>'
-                    f'<p>Source: <a href="{esc(src_url)}">{esc(src_title or src_url)}</a></p>'
+                    f'<p>Source: <a href="{esc(safe_url(src_url))}">{esc(src_title or src_url)}</a></p>'
                     f'<p><a href="{esc(back)}">{esc(back_text)}</a></p></article>')
     for i in incidents:
         art(i["id"], i["title"], f'Case · {i["country"]} · {i["date"]}', i["summary"],
-            i["source_url"], i["source_title"], f'index.html#{i["id"]}', "Open this case in the tracker")
+            i["source_url"], i["source_title"], f'index.html#{urlquote(i["id"], safe="-._~")}', "Open this case in the tracker")
     for r in responses:
         art(r["id"], f'{r["actor"]} — {RT_LABEL.get(r["type"], r["type"])} on {r["incident_id"]}',
             f'Official response · {r["date"]} · binding: {r["binding"]}', r["summary"],
-            r["source_url"], r["source_title"], f'index.html#{r["incident_id"]}',
+            r["source_url"], r["source_title"], f'index.html#{urlquote(r["incident_id"], safe="-._~")}',
             f'Open the case it responds to ({r["incident_id"]}) in the tracker')
     for pol in instruments:
         art(pol["id"], pol["title"], f'Policy · {pol["jurisdiction"]} · {pol["date"]} · {pol["status"].replace("_", " ")}',
-            pol["summary"], pol["source_url"], pol["source_title"], f'index.html#{pol["id"]}',
+            pol["summary"], pol["source_url"], pol["source_title"], f'index.html#{urlquote(pol["id"], safe="-._~")}',
             "Open this policy in the tracker")
     for site in compute_sites:
         art(site["id"], site["name"], f'Compute site · {site["place"]}, {site["country"]} · {site["status"].replace("_", " ")}',
