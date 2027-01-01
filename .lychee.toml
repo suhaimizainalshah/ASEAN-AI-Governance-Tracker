@@ -163,6 +163,10 @@ exclude = [
   # 2 seconds when checked by hand the same day. Exact page only.
   # Checker limit, not a dead link.
   "^https://lifenewsagency\\.com/election-deepfakes-dangerously-accessible-mcca/$",
+  # Campaign Asia Grok article returned 503 to lychee on 2027-01-01;
+  # article hand-verified live the same day. Exact page only. Checker
+  # limit, not a dead link.
+  "^https://aws2\\.campaignasia\\.com/article/philippines-follows-indonesia-malaysia-to-ban-grok-over-ai-deepfakes/507070$",
   "PRIVACY\\.html",
 ]
 # mailto: links (the corrections address) are not checked by default
