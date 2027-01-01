@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "sources": 518,
- "archived": 432,
+ "archived": 434,
  "links": {
   "http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar": {
    "snapshot": "https://web.archive.org/web/20260508142109/http://lawgratis.com/blog-detail/artificial-intelligence-law-at-myanmar",
@@ -164,9 +164,9 @@
    "how": "already in the archive"
   },
   "https://bappeda.jabarprov.go.id/kdm-hentikan-sementara-pusat-data-ai-di-kawasan-jatiluhur-karena-belum-ada-amdal-dan-pbg/": {
-   "checked": "2026-12-24",
-   "attempts": 2,
-   "error": "The target server blocks access to https://bappeda.jabarprov.go.id/kdm-hentikan-sementara-pusat-data-ai-di-kawasan-jatiluhur-karena-belum-ada-amdal-dan-pbg/. (HTTP status=403)"
+   "checked": "2027-01-01",
+   "attempts": 3,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://bappeda.jabarprov.go.id/kdm-hentikan-sementara-pusat-data-ai-di-kawasan-jatiluhur-karena-belum-ada-amdal-dan-pbg/\",\"job_id\":null,\"message\":\"The "
   },
   "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/14201-kandungan-deepfake-diturunkan-sejak-2024/": {
    "checked": "2026-12-26",
@@ -1437,9 +1437,9 @@
    "how": "already in the archive"
   },
   "https://themalaysianreserve.com/2026/12/08/us-chip-export-restrictions-miti-awaits-additional-information-ready-to-cooperate-in-enforcement/": {
-   "checked": "2026-12-24",
-   "attempts": 2,
-   "error": "The target server blocks access to https://themalaysianreserve.com/2026/12/08/us-chip-export-restrictions-miti-awaits-additional-information-ready-to-cooperate-in-enforcement/. (HTTP status=403)"
+   "checked": "2027-01-01",
+   "attempts": 3,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://themalaysianreserve.com/2026/12/08/us-chip-export-restrictions-miti-awaits-additional-information-ready-to-cooperate-in-enforcement/\",\"job_id\":n"
   },
   "https://themalaysianreserve.com/2026/12/09/over-14000-deepfake-posts-removed-following-mcmc-requests-since-2024/": {
    "checked": "2026-12-26",
@@ -1634,9 +1634,9 @@
    "how": "already in the archive"
   },
   "https://www.aims.com.my/media-centre/aims-continues-to-power-malaysias-digital-growth-with-200mw-ai-data-centre-in-cyberjaya/": {
-   "checked": "2026-12-24",
-   "attempts": 2,
-   "error": "Unknown error. (HTTP status=468)"
+   "checked": "2027-01-01",
+   "attempts": 3,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.airegulationmap.org/country/vietnam/": {
    "snapshot": "https://web.archive.org/web/20261224162639/https://www.airegulationmap.org/country/vietnam/",
@@ -2421,6 +2421,12 @@
    "checked": "2026-12-02",
    "how": "already in the archive"
   },
+  "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-safeguards-to-prevent-harm-to-vulnerable-users-of-gen-ai-chatbot-app/": {
+   "snapshot": "https://web.archive.org/web/20260618135850/https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-safeguards-to-prevent-harm-to-vulnerable-users-of-gen-ai-chatbot-app/",
+   "timestamp": "20260618135850",
+   "checked": "2027-01-01",
+   "how": "already in the archive"
+  },
   "https://www.mddi.gov.sg/newsroom/national-artificial-intelligence-strategy-unveiled/": {
    "snapshot": "https://web.archive.org/web/20260715160858/https://www.mddi.gov.sg/newsroom/national-artificial-intelligence-strategy-unveiled/",
    "timestamp": "20260715160858",
@@ -2431,6 +2437,12 @@
    "snapshot": "https://web.archive.org/web/20261109110934/https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--",
    "timestamp": "20261109110934",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/": {
+   "snapshot": "https://web.archive.org/web/20261213213130/https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/",
+   "timestamp": "20261213213130",
+   "checked": "2027-01-01",
    "how": "already in the archive"
   },
   "https://www.medianama.com/2026/02/223-grok-x-account-undressing-women/": {
